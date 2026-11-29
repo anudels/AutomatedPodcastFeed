@@ -6,7 +6,7 @@
   <link>https://www.ahavatachim.org/</link>
   <language>en</language>
   <copyright>Ahavat Achim</copyright>
-  <lastBuildDate>Fri, 27 Nov 2026 05:00:02 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 05:00:02 +0000</lastBuildDate>
   <atom:link href="https://aa-podcast.ahavat-achim.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://aa-podcast.ahavat-achim.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Ahavat Achim</itunes:author>
@@ -26,6 +26,20 @@
    <title>Torah Podcast for Your Commute</title>
    <link>https://www.ahavatachim.org/</link>
   </image>
+  <item>
+   <title>Daily Halacha: Shabbat State of Mind #5</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Daily Halacha: Shabbat State of Mind #5&lt;/p&gt;</description>
+   <guid isPermaLink="false">e720661c-cc9d-4b6f-ba3b-58af87ccade4</guid>
+   <pubDate>Sun, 29 Nov 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-11-29-daily-halacha-shabbat-state-of-mind-5-e720661c.mp3" length="1138855" type="audio/mpeg" />
+   <itunes:duration>00:02:22</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>439</itunes:episode>
+  </item>
   <item>
    <title>Daily Halacha: Cooking on Shabbat #28</title>
    <link>https://www.ahavatachim.org/</link>
