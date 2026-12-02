@@ -6,7 +6,7 @@
   <link>https://www.ahavatachim.org/</link>
   <language>en</language>
   <copyright>Ahavat Achim</copyright>
-  <lastBuildDate>Tue, 01 Dec 2026 05:00:02 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 05:00:02 +0000</lastBuildDate>
   <atom:link href="https://aa-podcast.ahavat-achim.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://aa-podcast.ahavat-achim.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Ahavat Achim</itunes:author>
@@ -26,6 +26,48 @@
    <title>Torah Podcast for Your Commute</title>
    <link>https://www.ahavatachim.org/</link>
   </image>
+  <item>
+   <title>Tzurba: Marabanan: Tochein #1</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Tzurba: Marabanan: Tochein #1&lt;/p&gt;</description>
+   <guid isPermaLink="false">11eec260-7b06-49eb-a5cc-44de01850aa8</guid>
+   <pubDate>Wed, 02 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-02-tzurba-marabanan-tochein-1-11eec260.mp3" length="4359882" type="audio/mpeg" />
+   <itunes:duration>00:09:05</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>442</itunes:episode>
+  </item>
+  <item>
+   <title>Daily Halacha: Cooking on Shabbat #31</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Daily Halacha: Cooking on Shabbat #31&lt;/p&gt;</description>
+   <guid isPermaLink="false">85073360-80bb-4d52-b065-9a71e1a58864</guid>
+   <pubDate>Wed, 02 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-02-daily-halacha-cooking-on-shabbat-31-85073360.mp3" length="708773" type="audio/mpeg" />
+   <itunes:duration>00:01:29</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>443</itunes:episode>
+  </item>
+  <item>
+   <title>New Facets on Vayeishev: The Jealousy &amp; Hatred of the Brother's of Yosef</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;New Facets on Vayeishev: The Jealousy &amp;amp; Hatred of the Brother&amp;#x27;s of Yosef&lt;/p&gt;</description>
+   <guid isPermaLink="false">d3e98987-f6bc-45ee-9f70-be19c3f36b4c</guid>
+   <pubDate>Wed, 02 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-02-new-facets-on-vayeishev-the-jealousy-hatred-of-the-brother-s-d3e98987.mp3" length="14168348" type="audio/mpeg" />
+   <itunes:duration>00:29:31</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>265</itunes:episode>
+  </item>
   <item>
    <title>Daily Halacha: Cooking on Shabbat #30</title>
    <link>https://www.ahavatachim.org/</link>
