@@ -6,7 +6,7 @@
   <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
   <language>en</language>
   <copyright>Rabbi Bergstein</copyright>
-  <lastBuildDate>Thu, 03 Dec 2026 04:37:16 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 04:42:40 +0000</lastBuildDate>
   <atom:link href="https://anshei.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://anshei.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Bergstein</itunes:author>
@@ -459,6 +459,20 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>3</itunes:season>
    <itunes:episode>3</itunes:episode>
+  </item>
+  <item>
+   <title>Yud Tes Kislev Farbrengen</title>
+   <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
+   <itunes:author>Rabbi Bergstein</itunes:author>
+   <description>&lt;p&gt;Yud Tes Kislev Farbrengen 5786&lt;/p&gt;</description>
+   <guid isPermaLink="false">5266245b-fa23-454e-9f18-53e5afe9f019</guid>
+   <pubDate>Sun, 08 Feb 2026 04:22:40 +0000</pubDate>
+   <enclosure url="https://anshei.nudeltech-torah.workers.dev/ep/2026-02-07-yud-tes-kislev-farbrengen-f2f4d188.mp3" length="60516936" type="audio/mpeg" />
+   <itunes:duration>02:06:05</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>1</itunes:episode>
   </item>
   <item>
    <title>Halacha: Physical Therapy on Shabbos #2</title>
