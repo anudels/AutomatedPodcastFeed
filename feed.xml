@@ -6,7 +6,7 @@
   <link>https://www.ahavatachim.org/</link>
   <language>en</language>
   <copyright>Ahavat Achim</copyright>
-  <lastBuildDate>Wed, 02 Dec 2026 05:00:02 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 05:00:02 +0000</lastBuildDate>
   <atom:link href="https://aa-podcast.ahavat-achim.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://aa-podcast.ahavat-achim.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Ahavat Achim</itunes:author>
@@ -26,6 +26,34 @@
    <title>Torah Podcast for Your Commute</title>
    <link>https://www.ahavatachim.org/</link>
   </image>
+  <item>
+   <title>Daily Halacha: Cooking on Shabbat #32</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Daily Halacha: Cooking on Shabbat #32&lt;/p&gt;</description>
+   <guid isPermaLink="false">e2757d35-4c82-4623-8ee4-519329a4c25b</guid>
+   <pubDate>Thu, 03 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-03-daily-halacha-cooking-on-shabbat-32-e2757d35.mp3" length="1695575" type="audio/mpeg" />
+   <itunes:duration>00:03:32</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>444</itunes:episode>
+  </item>
+  <item>
+   <title>Tzurba: Marabanan: Tochein #2</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Tzurba: Marabanan: Tochein #2&lt;/p&gt;</description>
+   <guid isPermaLink="false">b4880002-8a64-4260-b8ec-c4bf4eff2619</guid>
+   <pubDate>Thu, 03 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-03-tzurba-marabanan-tochein-2-b4880002.mp3" length="4579519" type="audio/mpeg" />
+   <itunes:duration>00:09:32</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>445</itunes:episode>
+  </item>
   <item>
    <title>Tzurba: Marabanan: Tochein #1</title>
    <link>https://www.ahavatachim.org/</link>
