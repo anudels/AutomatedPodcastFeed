@@ -6,7 +6,7 @@
   <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
   <language>en</language>
   <copyright>Rabbi Bergstein</copyright>
-  <lastBuildDate>Thu, 03 Dec 2026 04:42:40 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 05:02:01 +0000</lastBuildDate>
   <atom:link href="https://anshei.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://anshei.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Bergstein</itunes:author>
@@ -26,6 +26,20 @@
    <title>Torah Classes @ Anshei Lubavitch Fair Lawn with Rabbi Bergstein</title>
    <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
   </image>
+  <item>
+   <title>Chassidus: The importance of intention in prayer</title>
+   <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
+   <itunes:author>Rabbi Bergstein</itunes:author>
+   <description>&lt;p&gt;The importance of intention in prayer: seeking divine blessing through the correct channel makes for a successful prayer. Example: the mystical function of the “patach” vowel is to “open” the first of the ten attributes—“chochmah” (wisdom), and is thus the appropriate vowelization for the blessing of אתה חונן לאדם דעת — “You confer wisdom upon manking”.&lt;/p&gt;</description>
+   <guid isPermaLink="false">8c4f2ed8-9336-4dc8-bbd2-dea673531603</guid>
+   <pubDate>Thu, 03 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://anshei.nudeltech-torah.workers.dev/ep/2026-12-03-chassidus-the-importance-of-intention-in-prayer-8c4f2ed8.mp3" length="10639775" type="audio/mpeg" />
+   <itunes:duration>00:22:10</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>15</itunes:episode>
+  </item>
   <item>
    <title>Chassidus: Prayer must be directed to Hashem and not to His attributes</title>
    <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
