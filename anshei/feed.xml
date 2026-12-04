@@ -6,7 +6,7 @@
   <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
   <language>en</language>
   <copyright>Rabbi Bergstein</copyright>
-  <lastBuildDate>Thu, 03 Dec 2026 05:02:01 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 05:02:01 +0000</lastBuildDate>
   <atom:link href="https://anshei.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://anshei.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Bergstein</itunes:author>
@@ -26,6 +26,20 @@
    <title>Torah Classes @ Anshei Lubavitch Fair Lawn with Rabbi Bergstein</title>
    <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
   </image>
+  <item>
+   <title>Chassidus: The medieval debate on whether to have mystical intentions while davening</title>
+   <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
+   <itunes:author>Rabbi Bergstein</itunes:author>
+   <description>&lt;p&gt;The medieval debate on whether to have mystical intentions while davening. Rabbi Yitzchak bar Sheishes vs. Mekubal Rav Yosef and Rav Shimshon of Kinon. The latter would “pray like a child” with no particular mystical intention.&lt;/p&gt;</description>
+   <guid isPermaLink="false">667d1f60-7a55-4d82-89ea-7f250eb30c04</guid>
+   <pubDate>Fri, 04 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://anshei.nudeltech-torah.workers.dev/ep/2026-12-04-chassidus-the-medieval-debate-on-whether-to-have-mystical-in-667d1f60.mp3" length="10259677" type="audio/mpeg" />
+   <itunes:duration>00:21:22</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>16</itunes:episode>
+  </item>
   <item>
    <title>Chassidus: The importance of intention in prayer</title>
    <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
