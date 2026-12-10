@@ -6,7 +6,7 @@
   <link>https://www.sephardicteaneck.org</link>
   <language>en</language>
   <copyright>Rabbi Chaim Jachter</copyright>
-  <lastBuildDate>Thu, 10 Dec 2026 02:06:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 02:33:43 +0000</lastBuildDate>
   <atom:link href="https://rashi-to-go.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://rashi-to-go.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Chaim Jachter</itunes:author>
@@ -37,8 +37,6 @@
    <itunes:duration>00:01:35</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>5</itunes:episode>
   </item>
   <item>
    <title>Miketz: Great answer to the Bet Yosef’s famous Hanukkah question</title>
@@ -51,8 +49,6 @@
    <itunes:duration>00:01:05</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>4</itunes:episode>
   </item>
   <item>
    <title>Miketz: טמאים ביד טהורים</title>
@@ -65,8 +61,6 @@
    <itunes:duration>00:01:39</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>3</itunes:episode>
   </item>
   <item>
    <title>Vayeishev: Low morality threatens society!</title>
@@ -79,8 +73,6 @@
    <itunes:duration>00:01:02</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>2</itunes:episode>
   </item>
   <item>
    <title>Vayeishev: Asur to be oblivious to another's suffering!</title>
@@ -93,8 +85,6 @@
    <itunes:duration>00:01:30</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>1</itunes:episode>
   </item>
  </channel>
 </rss>
