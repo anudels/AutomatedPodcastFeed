@@ -6,7 +6,7 @@
   <link>https://www.sephardicteaneck.org</link>
   <language>en</language>
   <copyright>Rabbi Chaim Jachter</copyright>
-  <lastBuildDate>Thu, 10 Dec 2026 02:33:43 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 05:01:02 +0000</lastBuildDate>
   <atom:link href="https://rashi-to-go.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://rashi-to-go.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Chaim Jachter</itunes:author>
@@ -26,6 +26,18 @@
    <title>Rashi Highlight To Go</title>
    <link>https://www.sephardicteaneck.org</link>
   </image>
+  <item>
+   <title>Miketz: Honoring Shabbat and Yom Tov with a fresh haircut</title>
+   <link>https://www.sephardicteaneck.org</link>
+   <itunes:author>Rabbi Chaim Jachter</itunes:author>
+   <description>&lt;p&gt;Honoring Shabbat and Yom Tov with a fresh haircut&lt;/p&gt;</description>
+   <guid isPermaLink="false">4b0dc7be-bbd0-45ad-963a-5505a8ea57df</guid>
+   <pubDate>Thu, 10 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://rashi-to-go.nudeltech-torah.workers.dev/ep/2026-12-10-miketz-honoring-shabbat-and-yom-tov-with-a-fresh-haircut-4b0dc7be.mp3" length="664940" type="audio/mpeg" />
+   <itunes:duration>00:01:23</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Miketz: Torah idea of beauty</title>
    <link>https://www.sephardicteaneck.org</link>
