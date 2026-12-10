@@ -6,7 +6,7 @@
   <link>https://www.sephardicteaneck.org</link>
   <language>en</language>
   <copyright>Rabbi Chaim Jachter</copyright>
-  <lastBuildDate>Thu, 10 Dec 2026 02:06:12 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 02:33:02 +0000</lastBuildDate>
   <atom:link href="https://halacha-to-go.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://halacha-to-go.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Chaim Jachter</itunes:author>
@@ -37,8 +37,6 @@
    <itunes:duration>00:01:17</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>4</itunes:episode>
   </item>
   <item>
    <title>Great Houston eruv story</title>
@@ -51,8 +49,6 @@
    <itunes:duration>00:03:03</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>5</itunes:episode>
   </item>
   <item>
    <title>Bracha without lighting Ner Hanuka?</title>
@@ -65,8 +61,6 @@
    <itunes:duration>00:01:02</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>2</itunes:episode>
   </item>
   <item>
    <title>The shift to Barech Alenu</title>
@@ -79,8 +73,6 @@
    <itunes:duration>00:06:58</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>3</itunes:episode>
   </item>
   <item>
    <title>Minha before ner Hanukkah?</title>
@@ -93,8 +85,6 @@
    <itunes:duration>00:01:58</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>1</itunes:episode>
   </item>
  </channel>
 </rss>
