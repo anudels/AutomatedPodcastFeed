@@ -6,7 +6,7 @@
   <link>https://www.sephardicteaneck.org</link>
   <language>en</language>
   <copyright>Rabbi Chaim Jachter</copyright>
-  <lastBuildDate>Thu, 10 Dec 2026 02:33:02 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 05:03:01 +0000</lastBuildDate>
   <atom:link href="https://halacha-to-go.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://halacha-to-go.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Chaim Jachter</itunes:author>
@@ -26,6 +26,18 @@
    <title>R' Jachter Halacha To Go</title>
    <link>https://www.sephardicteaneck.org</link>
   </image>
+  <item>
+   <title>Nerot Hanukkah in flight</title>
+   <link>https://www.sephardicteaneck.org</link>
+   <itunes:author>Rabbi Chaim Jachter</itunes:author>
+   <description>&lt;p&gt;Nerot Hanukkah in flight&lt;/p&gt;</description>
+   <guid isPermaLink="false">894af1d0-5ed9-4aa8-96cf-fb367545e5d7</guid>
+   <pubDate>Thu, 10 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2026-12-10-nerot-hanukkah-in-flight-894af1d0.mp3" length="612456" type="audio/mpeg" />
+   <itunes:duration>00:01:17</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Two great Hanukkah sheilot</title>
    <link>https://www.sephardicteaneck.org</link>
