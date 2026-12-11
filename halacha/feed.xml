@@ -6,7 +6,7 @@
   <link>https://www.sephardicteaneck.org</link>
   <language>en</language>
   <copyright>Rabbi Chaim Jachter</copyright>
-  <lastBuildDate>Thu, 10 Dec 2026 05:03:01 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 05:03:01 +0000</lastBuildDate>
   <atom:link href="https://halacha-to-go.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://halacha-to-go.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Chaim Jachter</itunes:author>
@@ -26,6 +26,18 @@
    <title>R' Jachter Halacha To Go</title>
    <link>https://www.sephardicteaneck.org</link>
   </image>
+  <item>
+   <title>Report on religious conditions in Tzahal from my talmid currently serving in a hesder unit in tanks</title>
+   <link>https://www.sephardicteaneck.org</link>
+   <itunes:author>Rabbi Chaim Jachter</itunes:author>
+   <description>&lt;p&gt;Report on religious conditions in Tzahal from my talmid currently serving in a hesder unit in tanks&lt;br&gt;&lt;br&gt;Sponsored by Susan and Cesare Pinto to thank Rabbi Jachter for lighting the Hanukkiah in their house while they were traveling.&lt;/p&gt;</description>
+   <guid isPermaLink="false">f21143da-4ca1-4b5d-b8a4-e8072c1a7ed8</guid>
+   <pubDate>Fri, 11 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2026-12-11-report-on-religious-conditions-in-tzahal-from-my-talmud-curr-f21143da.mp3" length="1929729" type="audio/mpeg" />
+   <itunes:duration>00:04:01</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Nerot Hanukkah in flight</title>
    <link>https://www.sephardicteaneck.org</link>
