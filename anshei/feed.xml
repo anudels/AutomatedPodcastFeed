@@ -6,7 +6,7 @@
   <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
   <language>en</language>
   <copyright>Rabbi Bergstein</copyright>
-  <lastBuildDate>Fri, 11 Dec 2026 05:02:01 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 17:02:01 +0000</lastBuildDate>
   <atom:link href="https://anshei.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://anshei.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Bergstein</itunes:author>
@@ -26,6 +26,20 @@
    <title>Torah Classes @ Anshei Lubavitch Fair Lawn with Rabbi Bergstein</title>
    <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
   </image>
+  <item>
+   <title>Chassidus: Understanding the concept יחוד קודשא בריך הוא, the fusion of divine transcendence and immanence</title>
+   <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
+   <itunes:author>Rabbi Bergstein</itunes:author>
+   <description>&lt;p&gt;Understanding the concept יחוד קודשא בריך הוא, the fusion of divine transcendence and immanence&lt;/p&gt;</description>
+   <guid isPermaLink="false">7b6463d8-cfd6-4186-87f2-275d46f351c3</guid>
+   <pubDate>Fri, 11 Dec 2026 17:00:00 +0000</pubDate>
+   <enclosure url="https://anshei.nudeltech-torah.workers.dev/ep/2026-12-11-chassidus-understanding-the-concept-the-fusion-of-divine-tra-7b6463d8.mp3" length="10363044" type="audio/mpeg" />
+   <itunes:duration>00:21:35</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>21</itunes:episode>
+  </item>
   <item>
    <title>Chassidus: The system Hashem set up requires us to work within the system</title>
    <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
