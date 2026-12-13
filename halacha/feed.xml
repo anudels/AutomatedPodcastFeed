@@ -6,7 +6,7 @@
   <link>https://www.sephardicteaneck.org</link>
   <language>en</language>
   <copyright>Rabbi Chaim Jachter</copyright>
-  <lastBuildDate>Fri, 11 Dec 2026 05:03:01 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 05:03:02 +0000</lastBuildDate>
   <atom:link href="https://halacha-to-go.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://halacha-to-go.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Chaim Jachter</itunes:author>
@@ -26,6 +26,18 @@
    <title>R' Jachter Halacha To Go</title>
    <link>https://www.sephardicteaneck.org</link>
   </image>
+  <item>
+   <title>Winter light show in the Bronx zoo</title>
+   <link>https://www.sephardicteaneck.org</link>
+   <itunes:author>Rabbi Chaim Jachter</itunes:author>
+   <description>&lt;p&gt;Winter light show in the Bronx zoo&lt;/p&gt;</description>
+   <guid isPermaLink="false">61e4cb9f-8c23-4a31-9aba-7dcbd0ba8aa8</guid>
+   <pubDate>Sun, 13 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2026-12-13-winter-light-show-in-the-bronx-zoo-61e4cb9f.mp3" length="349987" type="audio/mpeg" />
+   <itunes:duration>00:00:44</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Report on religious conditions in Tzahal from my talmid currently serving in a hesder unit in tanks</title>
    <link>https://www.sephardicteaneck.org</link>
