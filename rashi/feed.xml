@@ -6,7 +6,7 @@
   <link>https://www.sephardicteaneck.org</link>
   <language>en</language>
   <copyright>Rabbi Chaim Jachter</copyright>
-  <lastBuildDate>Sun, 13 Dec 2026 05:01:02 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 05:01:01 +0000</lastBuildDate>
   <atom:link href="https://rashi-to-go.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://rashi-to-go.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Chaim Jachter</itunes:author>
@@ -26,6 +26,18 @@
    <title>Rashi Highlight To Go</title>
    <link>https://www.sephardicteaneck.org</link>
   </image>
+  <item>
+   <title>Vayigash: צרת לבן וצרת עשו</title>
+   <link>https://www.sephardicteaneck.org</link>
+   <itunes:author>Rabbi Chaim Jachter</itunes:author>
+   <description>&lt;p&gt;צרת לבן וצרת עשו&lt;/p&gt;</description>
+   <guid isPermaLink="false">54439868-c15a-4d21-93ff-02694ba65704</guid>
+   <pubDate>Mon, 14 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://rashi-to-go.nudeltech-torah.workers.dev/ep/2026-12-14-vayigash-54439868.mp3" length="1373169" type="audio/mpeg" />
+   <itunes:duration>00:02:52</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Vayigash: Respect for others begins with respect for yourself</title>
    <link>https://www.sephardicteaneck.org</link>
