@@ -6,7 +6,7 @@
   <link>https://www.ahavatachim.org/</link>
   <language>en</language>
   <copyright>Ahavat Achim</copyright>
-  <lastBuildDate>Fri, 11 Dec 2026 17:00:01 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 05:00:02 +0000</lastBuildDate>
   <atom:link href="https://aa-podcast.ahavat-achim.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://aa-podcast.ahavat-achim.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Ahavat Achim</itunes:author>
@@ -26,6 +26,20 @@
    <title>Torah Podcast for Your Commute</title>
    <link>https://www.ahavatachim.org/</link>
   </image>
+  <item>
+   <title>Daily Halacha: Cooking on Shabbat #34: in a kli rishon off the fire</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Daily Halacha: Cooking on Shabbat #34: in a kli rishon off the fire&lt;/p&gt;</description>
+   <guid isPermaLink="false">586b6e96-07b5-47aa-be68-70e88e615403</guid>
+   <pubDate>Mon, 14 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-14-daily-halacha-cooking-on-shabbat-34-in-a-kli-rishon-off-the--586b6e96.mp3" length="1857355" type="audio/mpeg" />
+   <itunes:duration>00:03:52</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>449</itunes:episode>
+  </item>
   <item>
    <title>Daily Halacha: Chanuka vs. Shabbat Candles #5</title>
    <link>https://www.ahavatachim.org/</link>
