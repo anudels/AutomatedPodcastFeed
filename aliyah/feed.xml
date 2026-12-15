@@ -6,7 +6,7 @@
   <link>https://dailyaliyah.org</link>
   <language>en</language>
   <copyright>Rabbi Shlomo Ressler</copyright>
-  <lastBuildDate>Tue, 15 Dec 2026 06:51:40 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 17:04:02 +0000</lastBuildDate>
   <atom:link href="https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
@@ -26,6 +26,18 @@
    <title>Daily Aliyah</title>
    <link>https://dailyaliyah.org</link>
   </image>
+  <item>
+   <title>Vayigash: 3rd Aliyah</title>
+   <link>https://dailyaliyah.org</link>
+   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
+   <description>&lt;p&gt;When Yosef finally reveals himself to his brothers, the Torah shares that the news of their reunion travels across Egypt and attests “it pleased Pharaoh and his servants” (45:16). Why does the Torah explicitly mention that Pharaoh and his servants were pleased with Yosef’s family reunion?&lt;br&gt;&lt;br&gt;Rav Samson Raphael Hirsch suggests that everyone’s happiness for Yosef attested to the high virtues that Yosef had attained, to the point where no one was jealous of him or his successes. Yosef served as an exemplar that united Egypt and, eventually, his own family. Yosef teaches us that speaking with honesty and acting with integrity reflects positively on ourselves, our families, and our people.&lt;br&gt;&lt;br&gt;The text of the aliyah: https://tinyurl.com/2z6y5t56&lt;/p&gt;</description>
+   <guid isPermaLink="false">557e917a-b10c-4ca0-b976-537c5e8ebc13</guid>
+   <pubDate>Tue, 15 Dec 2026 17:00:00 +0000</pubDate>
+   <enclosure url="https://daily-aliyah.nudeltech-torah.workers.dev/ep/2026-12-15-vayigash-3rd-aliyah-557e917a.mp3" length="442331" type="audio/mpeg" />
+   <itunes:duration>00:00:55</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Vayigash: 2nd Aliyah</title>
    <link>https://dailyaliyah.org</link>
