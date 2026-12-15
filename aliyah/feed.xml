@@ -6,7 +6,7 @@
   <link>https://dailyaliyah.org</link>
   <language>en</language>
   <copyright>Rabbi Shlomo Ressler</copyright>
-  <lastBuildDate>Tue, 15 Dec 2026 05:28:16 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 06:35:19 +0000</lastBuildDate>
   <atom:link href="https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
@@ -26,5 +26,17 @@
    <title>Daily Aliyah</title>
    <link>https://dailyaliyah.org</link>
   </image>
+  <item>
+   <title>Vayigash: 2nd Aliyah</title>
+   <link>https://dailyaliyah.org</link>
+   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
+   <description>&lt;p&gt;When Yosef finally reveals his identity to his brothers, they are shocked and speechless. Yosef implores his brothers to be neither sad nor angry for selling him (45:5). As Rabbi Yochanan Zweig asks, why would they be both sad and angry? We can perhaps understand the sadness associated with causing your father’s depression for so many years, but what would cause them to feel angry?&lt;br&gt;&lt;br&gt;The text of the aliyah: https://tinyurl.com/dmttc5px&lt;/p&gt;</description>
+   <guid isPermaLink="false">28e4d75d-d23e-445a-9035-4dff27326578</guid>
+   <pubDate>Tue, 15 Dec 2026 06:34:00 +0000</pubDate>
+   <enclosure url="https://daily-aliyah.nudeltech-torah.workers.dev/ep/2026-12-15-vayigash-2nd-aliyah-28e4d75d.mp3" length="806792" type="audio/mpeg" />
+   <itunes:duration>00:01:41</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
  </channel>
 </rss>
