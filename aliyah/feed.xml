@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+ <channel>
+  <title>Daily Aliyah</title>
+  <description>A short, meaningful lesson from each aliyah of the weekly parashah, by Rabbi Shlomo Ressler. One a day, about a minute each. More at dailyaliyah.org. Cover: The Daily Aliyah (Mosaica Press).</description>
+  <link>https://dailyaliyah.org</link>
+  <language>en</language>
+  <copyright>Rabbi Shlomo Ressler</copyright>
+  <lastBuildDate>Tue, 15 Dec 2026 05:28:16 +0000</lastBuildDate>
+  <atom:link href="https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
+  <itunes:new-feed-url>https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
+  <itunes:author>Rabbi Shlomo Ressler</itunes:author>
+  <itunes:summary>A short, meaningful lesson from each aliyah of the weekly parashah, by Rabbi Shlomo Ressler. One a day, about a minute each. More at dailyaliyah.org. Cover: The Daily Aliyah (Mosaica Press).</itunes:summary>
+  <itunes:type>episodic</itunes:type>
+  <itunes:owner>
+   <itunes:name>Rabbi Shlomo Ressler</itunes:name>
+   <itunes:email>nudeltechpodcasts@gmail.com</itunes:email>
+  </itunes:owner>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:category text="Religion &amp; Spirituality">
+   <itunes:category text="Judaism" />
+  </itunes:category>
+  <itunes:image href="https://daily-aliyah.nudeltech-torah.workers.dev/cover.jpg" />
+  <image>
+   <url>https://daily-aliyah.nudeltech-torah.workers.dev/cover.jpg</url>
+   <title>Daily Aliyah</title>
+   <link>https://dailyaliyah.org</link>
+  </image>
+ </channel>
+</rss>
