@@ -6,7 +6,7 @@
   <link>https://www.ahavatachim.org/</link>
   <language>en</language>
   <copyright>Ahavat Achim</copyright>
-  <lastBuildDate>Mon, 14 Dec 2026 05:00:02 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 05:00:02 +0000</lastBuildDate>
   <atom:link href="https://aa-podcast.ahavat-achim.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://aa-podcast.ahavat-achim.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Ahavat Achim</itunes:author>
@@ -26,6 +26,20 @@
    <title>Torah Podcast for Your Commute</title>
    <link>https://www.ahavatachim.org/</link>
   </image>
+  <item>
+   <title>Daily Halacha: Cooking on Shabbat #35</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Daily Halacha: Cooking on Shabbat #35&lt;/p&gt;</description>
+   <guid isPermaLink="false">e41a6818-a11f-4817-9d6d-8363e8ab06d6</guid>
+   <pubDate>Tue, 15 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-15-daily-halacha-cooking-on-shabbat-35-e41a6818.mp3" length="1562037" type="audio/mpeg" />
+   <itunes:duration>00:03:15</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>450</itunes:episode>
+  </item>
   <item>
    <title>Daily Halacha: Cooking on Shabbat #34: in a kli rishon off the fire</title>
    <link>https://www.ahavatachim.org/</link>
