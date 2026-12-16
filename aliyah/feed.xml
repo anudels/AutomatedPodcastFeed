@@ -6,7 +6,7 @@
   <link>https://dailyaliyah.org</link>
   <language>en</language>
   <copyright>Rabbi Shlomo Ressler</copyright>
-  <lastBuildDate>Tue, 15 Dec 2026 17:04:02 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 17:04:02 +0000</lastBuildDate>
   <atom:link href="https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
@@ -26,6 +26,18 @@
    <title>Daily Aliyah</title>
    <link>https://dailyaliyah.org</link>
   </image>
+  <item>
+   <title>Vayigash: 4th Aliyah</title>
+   <link>https://dailyaliyah.org</link>
+   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
+   <description>&lt;p&gt;After Yosef reveals himself to his brothers, they return to Yaakov with the good news. After initial disbelief, Yaakov’s spirits are lifted (45:27), and in the very next pasuk, Yisrael declares that he will go see Yosef before he dies (45:28). Why is he called Yaakov in one verse and Yisrael in the next? Furthermore, in pesukim 46:2, 46:5, and 46:8, both names are used. Why the variation?&lt;br&gt;&lt;br&gt;Rabbi Shimon Klein explains that the name “Yaakov” reflects a human perspective—natural, grounded interactions—while “Yisrael” expresses higher destiny, meaning, and divine purpose, a name given by God Himself. Once Yaakov realizes Yosef is alive, he understands that a higher plan is unfolding: the formation of “B’nei Yisrael.” God then addresses Yaakov’s mortal concerns about leaving the land he had once been told not to leave, reassuring him that a great nation will emerge (46:3). The newly unified nation then carries Yaakov to Egypt for the next stage of their journey (46:5).&lt;br&gt;&lt;br&gt;The whole is always greater than the sum of its parts, and a group often accomplishes more than individuals acting alone. Our parashah takes this further: a higher purpose not only transforms us collectively but also elevates us individually. God told Yaakov not to fear the challenges ahead (46:3), and we too can face life’s challenges with courage when we are strengthened by a shared, higher purpose.&lt;br&gt;&lt;br&gt;The text of the aliyah: https://tinyurl.com/mr4yxnah&lt;/p&gt;</description>
+   <guid isPermaLink="false">66bd631a-4325-434f-9565-d470dd79848e</guid>
+   <pubDate>Wed, 16 Dec 2026 17:00:00 +0000</pubDate>
+   <enclosure url="https://daily-aliyah.nudeltech-torah.workers.dev/ep/2026-12-16-vayigash-4th-aliyah-66bd631a.mp3" length="953286" type="audio/mpeg" />
+   <itunes:duration>00:01:59</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Vayigash: 3rd Aliyah</title>
    <link>https://dailyaliyah.org</link>
