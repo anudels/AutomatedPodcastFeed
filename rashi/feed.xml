@@ -6,7 +6,7 @@
   <link>https://www.sephardicteaneck.org</link>
   <language>en</language>
   <copyright>Rabbi Chaim Jachter</copyright>
-  <lastBuildDate>Tue, 15 Dec 2026 07:38:43 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 05:01:03 +0000</lastBuildDate>
   <atom:link href="https://rashi-to-go.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://rashi-to-go.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Chaim Jachter</itunes:author>
@@ -26,6 +26,19 @@
    <title>Rashi Highlight To Go</title>
    <link>https://www.sephardicteaneck.org</link>
   </image>
+  <item>
+   <title>Vayigash: Eretz Yisrael praises</title>
+   <link>https://www.sephardicteaneck.org</link>
+   <itunes:author>Rabbi Chaim Jachter</itunes:author>
+   <description>&lt;p&gt;Eretz Yisrael praises&lt;br&gt;&lt;br&gt;Sponsored by Joel Mizrahi in honor of Ouri Cohen.&lt;/p&gt;&lt;p&gt;Rabbi Jachter's new sefer, &lt;a href="https://www.amazon.com/dp/B0HVW8G9T1"&gt;Torat Chaim Dov: Shemot&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
+   <guid isPermaLink="false">f437f5bc-79fa-4f3e-b1ab-f64b74e43014</guid>
+   <pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://rashi-to-go.nudeltech-torah.workers.dev/ep/2026-12-16-vayigash-eretz-yisrael-praises-f437f5bc.mp3" length="541407" type="audio/mpeg" />
+   <itunes:duration>00:01:08</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://rashi-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
+  </item>
   <item>
    <title>Vayigash: אזניים להם ולא ישמעו</title>
    <link>https://www.sephardicteaneck.org</link>
