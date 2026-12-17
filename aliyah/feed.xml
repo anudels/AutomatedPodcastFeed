@@ -6,7 +6,7 @@
   <link>https://dailyaliyah.org</link>
   <language>en</language>
   <copyright>Rabbi Shlomo Ressler</copyright>
-  <lastBuildDate>Wed, 16 Dec 2026 17:04:02 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 17:04:02 +0000</lastBuildDate>
   <atom:link href="https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
@@ -26,6 +26,18 @@
    <title>Daily Aliyah</title>
    <link>https://dailyaliyah.org</link>
   </image>
+  <item>
+   <title>Vayigash: 5th Aliyah</title>
+   <link>https://dailyaliyah.org</link>
+   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
+   <description>&lt;p&gt;As Yaakov takes his family and travels to see Yosef for the first time in over twenty years, he stops in Be’er Sheva and “offers a zevach (meal-offering) to the God of his father, Yitzchak” (46:1). This is the first time a meal offering is brought. Why is this an appropriate time for the first meal-offering?&lt;br&gt;&lt;br&gt;Rav Shamshon Raphael Hirsch explains that the zevach offering is unique in that it is eaten by its donors and their family, and thereby consecrates their home and table. As Yaakov basks in the happiness of his family’s imminent reunion, he takes this opportunity to reinforce the family’s united commitment to God. By focusing on gratitude, Yaakov teaches his family the importance of acknowledging the source of the good in one’s life. Whether happiness leads to gratitude or vice versa, the two states of being are linked to, and dependent upon, each other.&lt;br&gt;&lt;br&gt;The text of the aliyah: https://tinyurl.com/2h9yaavb&lt;/p&gt;</description>
+   <guid isPermaLink="false">1fcd8db3-c29d-4fc4-83d8-e5e1390e74b6</guid>
+   <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+   <enclosure url="https://daily-aliyah.nudeltech-torah.workers.dev/ep/2026-12-17-vayigash-5th-aliyah-1fcd8db3.mp3" length="536163" type="audio/mpeg" />
+   <itunes:duration>00:01:07</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Vayigash: 4th Aliyah</title>
    <link>https://dailyaliyah.org</link>
