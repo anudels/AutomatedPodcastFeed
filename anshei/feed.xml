@@ -6,7 +6,7 @@
   <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
   <language>en</language>
   <copyright>Rabbi Bergstein</copyright>
-  <lastBuildDate>Tue, 15 Dec 2026 05:02:01 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 05:02:02 +0000</lastBuildDate>
   <atom:link href="https://anshei.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://anshei.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Bergstein</itunes:author>
@@ -26,6 +26,20 @@
    <title>Torah Classes @ Anshei Lubavitch Fair Lawn with Rabbi Bergstein</title>
    <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
   </image>
+  <item>
+   <title>Chassidus: A miniature Rosh Hashanah takes place each day in the recital of Shema and Shemoneh Esreh</title>
+   <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
+   <itunes:author>Rabbi Bergstein</itunes:author>
+   <description>&lt;p&gt;A miniature Rosh Hashanah takes place each day in the recital of Shema and Shemoneh Esreh, whereby a Jew accepts the yoke of heaven and commits himself entirely to G-d. This triggers a fresh flow of blessing from on High. The Shemoneh Esreh provides the spiritual mechanism to channel the blessing into specific areas of life&lt;/p&gt;</description>
+   <guid isPermaLink="false">3067f5fa-1a57-42ce-9ec0-9f3e7eac489b</guid>
+   <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://anshei.nudeltech-torah.workers.dev/ep/2026-12-17-chassidus-a-miniature-rosh-hashanah-takes-place-each-day-in--3067f5fa.mp3" length="9996796" type="audio/mpeg" />
+   <itunes:duration>00:20:50</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>23</itunes:episode>
+  </item>
   <item>
    <title>Chassidus: The sequence of the mainstays of prayer, the Shema and the Shemoneh Esrei</title>
    <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
