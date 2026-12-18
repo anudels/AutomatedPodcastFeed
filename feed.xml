@@ -6,7 +6,7 @@
   <link>https://www.ahavatachim.org/</link>
   <language>en</language>
   <copyright>Ahavat Achim</copyright>
-  <lastBuildDate>Wed, 16 Dec 2026 05:00:02 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 17:00:02 +0000</lastBuildDate>
   <atom:link href="https://aa-podcast.ahavat-achim.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://aa-podcast.ahavat-achim.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Ahavat Achim</itunes:author>
@@ -26,6 +26,20 @@
    <title>Torah Podcast for Your Commute</title>
    <link>https://www.ahavatachim.org/</link>
   </image>
+  <item>
+   <title>Tzurba: Marabanan: Tochein #5</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Tzurba: Marabanan: Tochein #5&lt;/p&gt;</description>
+   <guid isPermaLink="false">ce398466-78f1-425a-b403-cf631f048f54</guid>
+   <pubDate>Fri, 18 Dec 2026 17:00:00 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-18-tzurba-marabanan-tochein-5-ce398466.mp3" length="4802501" type="audio/mpeg" />
+   <itunes:duration>00:10:00</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>452</itunes:episode>
+  </item>
   <item>
    <title>Tzurba: Marabanan: Tochein #4</title>
    <link>https://www.ahavatachim.org/</link>
