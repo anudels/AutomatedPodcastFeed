@@ -6,7 +6,7 @@
   <link>https://www.sephardicteaneck.org</link>
   <language>en</language>
   <copyright>Rabbi Chaim Jachter</copyright>
-  <lastBuildDate>Fri, 18 Dec 2026 05:03:02 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 17:23:04 +0000</lastBuildDate>
   <atom:link href="https://halacha-to-go.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://halacha-to-go.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Chaim Jachter</itunes:author>
@@ -89,6 +89,7 @@
    <itunes:duration>00:26:01</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
   </item>
   <item>
    <title>Winter light show in the Bronx zoo</title>
@@ -101,6 +102,7 @@
    <itunes:duration>00:00:44</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
   </item>
   <item>
    <title>Report on religious conditions in Tzahal from my talmid currently serving in a hesder unit in tanks</title>
@@ -113,6 +115,7 @@
    <itunes:duration>00:04:01</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
   </item>
   <item>
    <title>Nerot Hanukkah in flight</title>
@@ -125,6 +128,7 @@
    <itunes:duration>00:01:17</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
   </item>
   <item>
    <title>Two great Hanukkah sheilot</title>
@@ -137,6 +141,7 @@
    <itunes:duration>00:01:17</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
   </item>
   <item>
    <title>Great Houston eruv story</title>
@@ -149,6 +154,7 @@
    <itunes:duration>00:03:03</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
   </item>
   <item>
    <title>Bracha without lighting Ner Hanuka?</title>
@@ -161,6 +167,7 @@
    <itunes:duration>00:01:02</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
   </item>
   <item>
    <title>The shift to Barech Alenu</title>
@@ -173,6 +180,7 @@
    <itunes:duration>00:06:58</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
   </item>
   <item>
    <title>Minha before ner Hanukkah?</title>
@@ -185,6 +193,7 @@
    <itunes:duration>00:01:58</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
   </item>
  </channel>
 </rss>
