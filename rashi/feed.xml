@@ -6,7 +6,7 @@
   <link>https://www.sephardicteaneck.org</link>
   <language>en</language>
   <copyright>Rabbi Chaim Jachter</copyright>
-  <lastBuildDate>Fri, 18 Dec 2026 05:01:02 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 17:21:09 +0000</lastBuildDate>
   <atom:link href="https://rashi-to-go.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://rashi-to-go.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Chaim Jachter</itunes:author>
@@ -89,6 +89,7 @@
    <itunes:duration>00:02:52</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://rashi-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
   </item>
   <item>
    <title>Vayigash: Respect for others begins with respect for yourself</title>
@@ -101,6 +102,7 @@
    <itunes:duration>00:00:53</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://rashi-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
   </item>
   <item>
    <title>Miketz: Etnach after the first word in the pasuk</title>
@@ -113,6 +115,7 @@
    <itunes:duration>00:00:41</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://rashi-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
   </item>
   <item>
    <title>Miketz: Honoring Shabbat and Yom Tov with a fresh haircut</title>
@@ -125,6 +128,7 @@
    <itunes:duration>00:01:23</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://rashi-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
   </item>
   <item>
    <title>Miketz: Torah idea of beauty</title>
@@ -137,6 +141,7 @@
    <itunes:duration>00:01:35</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://rashi-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
   </item>
   <item>
    <title>Miketz: Great answer to the Bet Yosef’s famous Hanukkah question</title>
@@ -149,6 +154,7 @@
    <itunes:duration>00:01:05</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://rashi-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
   </item>
   <item>
    <title>Miketz: טמאים ביד טהורים</title>
@@ -161,6 +167,7 @@
    <itunes:duration>00:01:39</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://rashi-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
   </item>
   <item>
    <title>Vayeishev: Low morality threatens society!</title>
@@ -173,6 +180,7 @@
    <itunes:duration>00:01:02</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://rashi-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
   </item>
   <item>
    <title>Vayeishev: Asur to be oblivious to another's suffering!</title>
@@ -185,6 +193,7 @@
    <itunes:duration>00:01:30</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://rashi-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
   </item>
  </channel>
 </rss>
