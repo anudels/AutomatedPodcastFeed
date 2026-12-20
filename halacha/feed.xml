@@ -6,7 +6,7 @@
   <link>https://www.sephardicteaneck.org</link>
   <language>en</language>
   <copyright>Rabbi Chaim Jachter</copyright>
-  <lastBuildDate>Fri, 18 Dec 2026 17:27:12 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 05:03:02 +0000</lastBuildDate>
   <atom:link href="https://halacha-to-go.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://halacha-to-go.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Chaim Jachter</itunes:author>
@@ -26,6 +26,19 @@
    <title>R' Jachter Halacha To Go</title>
    <link>https://www.sephardicteaneck.org</link>
   </image>
+  <item>
+   <title>A little contribution to Tzahal</title>
+   <link>https://www.sephardicteaneck.org</link>
+   <itunes:author>Rabbi Chaim Jachter</itunes:author>
+   <description>&lt;p&gt;A little contribution to Tzahal&lt;/p&gt;&lt;p&gt;Rabbi Jachter's new sefer, &lt;a href="https://www.amazon.com/dp/B0HVW8G9T1"&gt;Torat Chaim Dov: Shemot&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
+   <guid isPermaLink="false">d4dfef17-cb49-45bb-8a2c-e77716487bb6</guid>
+   <pubDate>Sun, 20 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2026-12-20-a-little-contribution-to-tzahal-d4dfef17.mp3" length="570876" type="audio/mpeg" />
+   <itunes:duration>00:01:11</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
+  </item>
   <item>
    <title>Hilchot Taanit halachot</title>
    <link>https://www.sephardicteaneck.org</link>
@@ -2071,7 +2084,7 @@
    <title>Adding time to Shabbat doesn't always happen automatically</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Adding time to Shabbat doesn&amp;#x27;t always happen automatically&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Adding time to Shabbat doesn&amp;#x27;t always happen automatically&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">4a2c1cf7-21d9-56de-838a-651ee52b35d7</guid>
    <pubDate>Wed, 06 May 2026 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2026-05-06-adding-time-to-shabbat-doesn-t-always-happen-automatically-4a2c1cf7.mp3" length="804333" type="audio/mpeg" />
@@ -2084,7 +2097,7 @@
    <title>Forever young? The Torah's view of every stage of life</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Forever young? The Torah&amp;#x27;s view of every stage of life&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Forever young? The Torah&amp;#x27;s view of every stage of life&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">7c70db9c-b54d-5d70-9429-ffeeed38f520</guid>
    <pubDate>Tue, 05 May 2026 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2026-05-05-forever-young-the-torah-s-view-of-every-stage-of-life-7c70db9c.mp3" length="1243395" type="audio/mpeg" />
@@ -2097,7 +2110,7 @@
    <title>Why did our generation merit the miracles of the State?</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Why did our generation merit the miracles of the State?&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Why did our generation merit the miracles of the State?&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">cdc6b7af-69f6-5f5f-b1d1-89783ddb6e46</guid>
    <pubDate>Mon, 04 May 2026 16:01:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2026-05-04-why-did-our-generation-merit-the-miracles-of-the-state-cdc6b7af.mp3" length="2933414" type="audio/mpeg" />
@@ -2110,7 +2123,7 @@
    <title>The music playing in kosher restaurants</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;The music playing in kosher restaurants&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;The music playing in kosher restaurants&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">3ee1ff11-f8c5-5687-a559-c6261cb7de47</guid>
    <pubDate>Mon, 04 May 2026 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2026-05-04-the-music-playing-in-kosher-restaurants-3ee1ff11.mp3" length="855932" type="audio/mpeg" />
@@ -2123,7 +2136,7 @@
    <title>Why Ashkenazi Glatt differs, and the Moroccan practice</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Why Ashkenazi Glatt differs, and the Moroccan practice&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Why Ashkenazi Glatt differs, and the Moroccan practice&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">9936c066-4def-5d75-99c7-ee2ca8c8cc9b</guid>
    <pubDate>Fri, 01 May 2026 14:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2026-05-01-why-ashkenazi-glatt-differs-and-the-moroccan-practice-9936c066.mp3" length="1748290" type="audio/mpeg" />
@@ -2136,7 +2149,7 @@
    <title>A visit to the Kof-K: Kashrut agencies working together</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;A visit to the Kof-K: Kashrut agencies working together&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;A visit to the Kof-K: Kashrut agencies working together&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">1f420dbb-40b7-5773-b6a3-f84e80ee3743</guid>
    <pubDate>Thu, 30 Apr 2026 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2026-04-30-a-visit-to-the-kof-k-kashrut-agencies-working-together-1f420dbb.mp3" length="514475" type="audio/mpeg" />
@@ -2149,7 +2162,7 @@
    <title>A class visit to the Teaneck mikveh</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;A class visit to the Teaneck mikveh&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;A class visit to the Teaneck mikveh&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">59570a92-6f39-5532-8b88-b86a0108a97a</guid>
    <pubDate>Wed, 29 Apr 2026 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2026-04-29-a-class-visit-to-the-teaneck-mikveh-59570a92.mp3" length="597211" type="audio/mpeg" />
@@ -4164,7 +4177,7 @@
    <title>Putting on a tallit for Yom Kippur night</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Putting on a tallit for Yom Kippur night&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Putting on a tallit for Yom Kippur night&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">b99669c7-67ce-5340-a7b3-00958eb496da</guid>
    <pubDate>Sun, 28 Sep 2025 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2025-09-28-putting-on-a-tallit-for-yom-kippur-night-b99669c7.mp3" length="665553" type="audio/mpeg" />
@@ -4177,7 +4190,7 @@
    <title>Rabbi Adler and the Sephardim of Teaneck</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Rabbi Adler and the Sephardim of Teaneck&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Rabbi Adler and the Sephardim of Teaneck&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">dc25f13d-1fa4-5e6f-a0eb-2fa3718ef647</guid>
    <pubDate>Fri, 26 Sep 2025 14:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2025-09-26-rabbi-adler-and-the-sephardim-of-teaneck-dc25f13d.mp3" length="1661549" type="audio/mpeg" />
@@ -4190,7 +4203,7 @@
    <title>Reheating sesame chicken on Shabbat</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Reheating sesame chicken on Shabbat&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Reheating sesame chicken on Shabbat&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">a5a7d88a-3cfa-5cbd-8ec4-3cb12f0d36be</guid>
    <pubDate>Thu, 25 Sep 2025 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2025-09-25-reheating-sesame-chicken-on-shabbat-a5a7d88a.mp3" length="1271588" type="audio/mpeg" />
@@ -4203,7 +4216,7 @@
    <title>A new suit on the second night of Rosh Hashana</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;A new suit on the second night of Rosh Hashana&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;A new suit on the second night of Rosh Hashana&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">2c0a4722-a31e-5e55-8e74-7cbff5731df7</guid>
    <pubDate>Mon, 22 Sep 2025 14:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2025-09-22-a-new-suit-on-the-second-night-of-rosh-hashana-2c0a4722.mp3" length="965862" type="audio/mpeg" />
@@ -4216,7 +4229,7 @@
    <title>Additions to the Amida for Rosh Hashana</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Additions to the Amida for Rosh Hashana&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Additions to the Amida for Rosh Hashana&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">d9982e50-1cc0-5abe-99b3-f00f30d7e41d</guid>
    <pubDate>Sun, 21 Sep 2025 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2025-09-21-additions-to-the-amida-for-rosh-hashana-d9982e50.mp3" length="998665" type="audio/mpeg" />
@@ -4229,7 +4242,7 @@
    <title>A dream that the eruv was down</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;A dream that the eruv was down&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;A dream that the eruv was down&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">01ed8f25-a643-5155-8d62-287a7ebf4c1d</guid>
    <pubDate>Fri, 19 Sep 2025 14:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2025-09-19-a-dream-that-the-eruv-was-down-01ed8f25.mp3" length="507136" type="audio/mpeg" />
@@ -4242,7 +4255,7 @@
    <title>Plan ahead: No laundry or haircuts on Hol HaMoed</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Plan ahead: No laundry or haircuts on Hol HaMoed&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Plan ahead: No laundry or haircuts on Hol HaMoed&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">32060454-a07b-5bf1-b108-1606454fd2f5</guid>
    <pubDate>Thu, 18 Sep 2025 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2025-09-18-plan-ahead-no-laundry-or-haircuts-on-hol-hamoed-32060454.mp3" length="816444" type="audio/mpeg" />
@@ -6257,7 +6270,7 @@
    <title>Washing hands after a haircut</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Washing hands after a haircut&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Washing hands after a haircut&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">537cb38e-49c5-5aac-91d9-ede794f8c744</guid>
    <pubDate>Fri, 28 Feb 2025 15:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2025-02-28-washing-hands-after-a-haircut-537cb38e.mp3" length="374642" type="audio/mpeg" />
@@ -6270,7 +6283,7 @@
    <title>The beracha on seeing a Torah scholar</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;The beracha on seeing a Torah scholar&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;The beracha on seeing a Torah scholar&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">0381a0a4-765e-5c85-b23f-5d8a5c5ea295</guid>
    <pubDate>Thu, 27 Feb 2025 17:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2025-02-27-the-beracha-on-seeing-a-torah-scholar-0381a0a4.mp3" length="1168354" type="audio/mpeg" />
@@ -6283,7 +6296,7 @@
    <title>The beracha on seeing the sea</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;The beracha on seeing the sea&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;The beracha on seeing the sea&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">a8e4c9bb-9de2-5b22-aecf-43e11c5febd1</guid>
    <pubDate>Wed, 26 Feb 2025 17:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2025-02-26-the-beracha-on-seeing-the-sea-a8e4c9bb.mp3" length="1125506" type="audio/mpeg" />
@@ -6296,7 +6309,7 @@
    <title>When in doubt about Shehehiyanu, buy a new fruit</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;When in doubt about Shehehiyanu, buy a new fruit&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;When in doubt about Shehehiyanu, buy a new fruit&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">255f3358-81ee-5840-b3a9-7ee257dd35ca</guid>
    <pubDate>Tue, 25 Feb 2025 17:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2025-02-25-when-in-doubt-about-shehehiyanu-buy-a-new-fruit-255f3358.mp3" length="1753926" type="audio/mpeg" />
@@ -6309,7 +6322,7 @@
    <title>Shehehiyanu on new clothes and cars</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Shehehiyanu on new clothes and cars&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Shehehiyanu on new clothes and cars&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">92936250-3786-5dd0-b2d7-2664d0250602</guid>
    <pubDate>Mon, 24 Feb 2025 17:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2025-02-24-shehehiyanu-on-new-clothes-and-cars-92936250.mp3" length="1557054" type="audio/mpeg" />
@@ -6322,7 +6335,7 @@
    <title>Berachot on the birth of a child or grandchild</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Berachot on the birth of a child or grandchild&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Berachot on the birth of a child or grandchild&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">bca618f1-b72d-568a-9dcb-1c8ae3cc7f00</guid>
    <pubDate>Sun, 23 Feb 2025 17:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2025-02-23-berachot-on-the-birth-of-a-child-or-grandchild-bca618f1.mp3" length="1321545" type="audio/mpeg" />
@@ -6335,7 +6348,7 @@
    <title>Purim on Friday: When to eat the meal</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Purim on Friday: When to eat the meal&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Purim on Friday: When to eat the meal&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">a51b6f3e-e637-53b4-a83d-94d47da0fbb1</guid>
    <pubDate>Fri, 21 Feb 2025 15:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2025-02-21-purim-on-friday-when-to-eat-the-meal-a51b6f3e.mp3" length="1451940" type="audio/mpeg" />
@@ -8350,7 +8363,7 @@
    <title>Nursing mothers and Tisha B'Av</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Nursing mothers and Tisha B&amp;#x27;Av&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Nursing mothers and Tisha B&amp;#x27;Av&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">52509065-838e-5d63-9f51-2d2210f2c641</guid>
    <pubDate>Mon, 05 Aug 2024 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2024-08-05-nursing-mothers-and-tisha-b-av-52509065.mp3" length="655094" type="audio/mpeg" />
@@ -8363,7 +8376,7 @@
    <title>Meat on Rosh Hodesh Av</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Meat on Rosh Hodesh Av&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Meat on Rosh Hodesh Av&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">b71d197e-7687-5452-92b8-3ab9b6dbb499</guid>
    <pubDate>Sun, 04 Aug 2024 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2024-08-04-meat-on-rosh-hodesh-av-b71d197e.mp3" length="1671771" type="audio/mpeg" />
@@ -8376,7 +8389,7 @@
    <title>How much bread at a Shabbat meal?</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;How much bread at a Shabbat meal?&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;How much bread at a Shabbat meal?&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">a7c42fc0-a842-56cf-b8f0-7b0a7c75442e</guid>
    <pubDate>Fri, 02 Aug 2024 14:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2024-08-02-how-much-bread-at-a-shabbat-meal-a7c42fc0.mp3" length="1384226" type="audio/mpeg" />
@@ -8389,7 +8402,7 @@
    <title>Singing Shalom Alechem on Friday night</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Singing Shalom Alechem on Friday night&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Singing Shalom Alechem on Friday night&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">7855c94d-c1ce-56b9-8800-ae51fd25d40e</guid>
    <pubDate>Thu, 01 Aug 2024 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2024-08-01-singing-shalom-alechem-on-friday-night-7855c94d.mp3" length="1648800" type="audio/mpeg" />
@@ -8402,7 +8415,7 @@
    <title>If you forget to light Shabbat candles</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;If you forget to light Shabbat candles&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;If you forget to light Shabbat candles&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">190d5f81-8b28-511e-9ece-7e1ba9040daa</guid>
    <pubDate>Wed, 31 Jul 2024 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2024-07-31-if-you-forget-to-light-shabbat-candles-190d5f81.mp3" length="697733" type="audio/mpeg" />
@@ -8415,7 +8428,7 @@
    <title>Mazal tov to Rav Ezra Wiener on his aliyah</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Mazal tov to Rav Ezra Wiener on his aliyah&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Mazal tov to Rav Ezra Wiener on his aliyah&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">41522e02-0127-5b92-93b1-7de41f185480</guid>
    <pubDate>Tue, 30 Jul 2024 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2024-07-30-mazal-tov-to-rav-ezra-wiener-on-his-aliyah-41522e02.mp3" length="867638" type="audio/mpeg" />
@@ -8428,7 +8441,7 @@
    <title>Slurpees from a non-kosher store</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Slurpees from a non-kosher store&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Slurpees from a non-kosher store&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">fc1522e9-17e3-5027-bdce-844c9d629d63</guid>
    <pubDate>Sun, 28 Jul 2024 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2024-07-28-slurpees-from-a-non-kosher-store-fc1522e9.mp3" length="500869" type="audio/mpeg" />
@@ -10443,7 +10456,7 @@
    <title>A knife on the neck at a haircut</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;A knife on the neck at a haircut&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;A knife on the neck at a haircut&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">cb8a9eb6-b03b-5465-969d-898e7b95b316</guid>
    <pubDate>Tue, 09 Jan 2024 17:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2024-01-09-a-knife-on-the-neck-at-a-haircut-cb8a9eb6.mp3" length="1167931" type="audio/mpeg" />
@@ -10456,7 +10469,7 @@
    <title>Separating challah from batter</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Separating challah from batter&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Separating challah from batter&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">74af5bbd-cda7-5fd9-86fb-3f877dbf0ad7</guid>
    <pubDate>Mon, 08 Jan 2024 17:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2024-01-08-separating-challah-from-batter-74af5bbd.mp3" length="653840" type="audio/mpeg" />
@@ -10469,7 +10482,7 @@
    <title>How pizza shops separate challah</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;How pizza shops separate challah&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;How pizza shops separate challah&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">fe664c80-a4bf-5ab6-af26-c9a11c2997a9</guid>
    <pubDate>Sun, 07 Jan 2024 17:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2024-01-07-how-pizza-shops-separate-challah-fe664c80.mp3" length="1165424" type="audio/mpeg" />
@@ -10482,7 +10495,7 @@
    <title>Don't make less dough to avoid challah</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Don&amp;#x27;t make less dough to avoid challah&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Don&amp;#x27;t make less dough to avoid challah&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">726f0573-76c7-59d0-8fc2-c8387025e7bf</guid>
    <pubDate>Fri, 05 Jan 2024 15:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2024-01-05-don-t-make-less-dough-to-avoid-challah-726f0573.mp3" length="746426" type="audio/mpeg" />
@@ -10495,7 +10508,7 @@
    <title>Separating challah when doughs touch</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Separating challah when doughs touch&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Separating challah when doughs touch&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">c15ae4b1-46fc-5dbb-ba8a-8c34eccd7757</guid>
    <pubDate>Thu, 04 Jan 2024 17:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2024-01-04-separating-challah-when-doughs-touch-c15ae4b1.mp3" length="802639" type="audio/mpeg" />
@@ -10508,7 +10521,7 @@
    <title>Separating challah: Five cases</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Separating challah: Five cases&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Separating challah: Five cases&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">c747e344-5fce-556a-9696-85cc50490af9</guid>
    <pubDate>Wed, 03 Jan 2024 17:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2024-01-03-separating-challah-five-cases-c747e344.mp3" length="1408465" type="audio/mpeg" />
@@ -10521,7 +10534,7 @@
    <title>When to say a beracha on separating challah</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;When to say a beracha on separating challah&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;When to say a beracha on separating challah&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">70bec871-4f7f-51d0-950b-c558920de7d2</guid>
    <pubDate>Mon, 01 Jan 2024 17:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2024-01-01-when-to-say-a-beracha-on-separating-challah-70bec871.mp3" length="930960" type="audio/mpeg" />
@@ -12536,7 +12549,7 @@
    <title>Muktzeh: Broken items</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Muktzeh: Broken items&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Muktzeh: Broken items&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">323ba303-059f-5ce0-a826-b8ff922afe8a</guid>
    <pubDate>Sun, 21 May 2023 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2023-05-21-muktzeh-broken-items-323ba303.mp3" length="1128005" type="audio/mpeg" />
@@ -12549,7 +12562,7 @@
    <title>Muktzeh: Making a container unusable</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Muktzeh: Making a container unusable&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Muktzeh: Making a container unusable&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">2eb29a49-9742-5b3a-ba91-7deda52ac8ea</guid>
    <pubDate>Fri, 19 May 2023 14:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2023-05-19-muktzeh-making-a-container-unusable-2eb29a49.mp3" length="1380677" type="audio/mpeg" />
@@ -12562,7 +12575,7 @@
    <title>Muktzeh at sunset, muktzeh all Shabbat</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Muktzeh at sunset, muktzeh all Shabbat&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Muktzeh at sunset, muktzeh all Shabbat&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">e938b92d-f334-5508-873a-18e6e9085b76</guid>
    <pubDate>Thu, 18 May 2023 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2023-05-18-muktzeh-at-sunset-muktzeh-all-shabbat-e938b92d.mp3" length="1467196" type="audio/mpeg" />
@@ -12575,7 +12588,7 @@
    <title>Muktzeh: Money and sand</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Muktzeh: Money and sand&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Muktzeh: Money and sand&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">94d316f1-237e-5e68-a4fb-2e0eb74cb506</guid>
    <pubDate>Wed, 17 May 2023 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2023-05-17-muktzeh-money-and-sand-94d316f1.mp3" length="1510022" type="audio/mpeg" />
@@ -12588,7 +12601,7 @@
    <title>Muktzeh: Animals and pets</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Muktzeh: Animals and pets&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Muktzeh: Animals and pets&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">f5661d9f-6fb8-5eba-90cd-7d42b916b525</guid>
    <pubDate>Tue, 16 May 2023 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2023-05-16-muktzeh-animals-and-pets-f5661d9f.mp3" length="1662788" type="audio/mpeg" />
@@ -12601,7 +12614,7 @@
    <title>Muktzeh: Something newly created</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Muktzeh: Something newly created&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Muktzeh: Something newly created&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">6eacc3ab-9c4d-554f-b374-cbad140ed354</guid>
    <pubDate>Mon, 15 May 2023 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2023-05-15-muktzeh-something-newly-created-6eacc3ab.mp3" length="1722772" type="audio/mpeg" />
@@ -12614,7 +12627,7 @@
    <title>Muktzeh: A base, concluded</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Muktzeh: A base, concluded&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Muktzeh: A base, concluded&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">d1a17f61-ddf9-5db4-aee4-3a8cfcfbe96e</guid>
    <pubDate>Sun, 14 May 2023 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2023-05-14-muktzeh-a-base-concluded-d1a17f61.mp3" length="1859230" type="audio/mpeg" />
@@ -14629,7 +14642,7 @@
    <title>Taking out the Sefer Torah</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Taking out the Sefer Torah&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Taking out the Sefer Torah&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">76bdd545-d009-59de-a8d9-009db1982ea1</guid>
    <pubDate>Thu, 07 Jul 2022 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2022-07-07-taking-out-the-sefer-torah-76bdd545.mp3" length="1565614" type="audio/mpeg" />
@@ -14642,7 +14655,7 @@
    <title>Selling aliyot</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Selling aliyot&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Selling aliyot&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">322bc314-2ab1-5de9-922b-36ecddb157d5</guid>
    <pubDate>Wed, 06 Jul 2022 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2022-07-06-selling-aliyot-322bc314.mp3" length="1650865" type="audio/mpeg" />
@@ -14655,7 +14668,7 @@
    <title>Saying Shema on time on Shabbat morning</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Saying Shema on time on Shabbat morning&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Saying Shema on time on Shabbat morning&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">a91e84c6-4aaf-5ce4-8c75-612f129f2f45</guid>
    <pubDate>Tue, 05 Jul 2022 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2022-07-05-saying-shema-on-time-on-shabbat-morning-a91e84c6.mp3" length="1649218" type="audio/mpeg" />
@@ -14668,7 +14681,7 @@
    <title>Shabbat morning prayers</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Shabbat morning prayers&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Shabbat morning prayers&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">32e54a0a-4563-53f9-991c-25b1f6cfe563</guid>
    <pubDate>Mon, 04 Jul 2022 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2022-07-04-shabbat-morning-prayers-32e54a0a.mp3" length="1707717" type="audio/mpeg" />
@@ -14681,7 +14694,7 @@
    <title>Eating before prayers on Shabbat</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Eating before prayers on Shabbat&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Eating before prayers on Shabbat&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">16fa27fc-d780-5464-b247-e0a9406d0787</guid>
    <pubDate>Sun, 03 Jul 2022 16:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2022-07-03-eating-before-prayers-on-shabbat-16fa27fc.mp3" length="1531765" type="audio/mpeg" />
@@ -14694,7 +14707,7 @@
    <title>The end of Arvit on Friday night</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;The end of Arvit on Friday night&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;The end of Arvit on Friday night&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">981caf45-a37f-5574-8c84-bbd2a89378a6</guid>
    <pubDate>Fri, 01 Jul 2022 14:01:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2022-07-01-the-end-of-arvit-on-friday-night-981caf45.mp3" length="1173365" type="audio/mpeg" />
@@ -14707,7 +14720,7 @@
    <title>The special beracha on Friday night</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;The special beracha on Friday night&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;The special beracha on Friday night&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">226cfa2e-b4fd-5ec2-b16a-e8c8ffcd76b2</guid>
    <pubDate>Fri, 01 Jul 2022 14:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2022-07-01-the-special-beracha-on-friday-night-226cfa2e.mp3" length="1641273" type="audio/mpeg" />
@@ -16722,7 +16735,7 @@
    <title>Praying at a Chabad in Stamford</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Praying at a Chabad in Stamford&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Praying at a Chabad in Stamford&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">f656de37-2bd9-59c0-8231-12c72c9d08ad</guid>
    <pubDate>Sun, 14 Nov 2021 17:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2021-11-14-praying-at-a-chabad-in-stamford-f656de37.mp3" length="1569171" type="audio/mpeg" />
@@ -16735,7 +16748,7 @@
    <title>Reading two parashiyot on one Shabbat</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Reading two parashiyot on one Shabbat&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Reading two parashiyot on one Shabbat&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">c2a4b395-5969-559d-89f2-9d2aaa927104</guid>
    <pubDate>Fri, 12 Nov 2021 15:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2021-11-12-reading-two-parashiyot-on-one-shabbat-c2a4b395.mp3" length="1617870" type="audio/mpeg" />
@@ -16748,7 +16761,7 @@
    <title>If you find out a product wasn't kosher</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;If you find out a product wasn&amp;#x27;t kosher&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;If you find out a product wasn&amp;#x27;t kosher&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">02e56df8-9d08-527b-b9ee-9e874ff19272</guid>
    <pubDate>Thu, 11 Nov 2021 17:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2021-11-11-if-you-find-out-a-product-wasn-t-kosher-02e56df8.mp3" length="1350169" type="audio/mpeg" />
@@ -16761,7 +16774,7 @@
    <title>Saying Shema early in the morning</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Saying Shema early in the morning&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Saying Shema early in the morning&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">c722af19-b7a0-5eee-abec-3de650d2a610</guid>
    <pubDate>Wed, 10 Nov 2021 17:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2021-11-10-saying-shema-early-in-the-morning-c722af19.mp3" length="1398437" type="audio/mpeg" />
@@ -16774,7 +16787,7 @@
    <title>Fear Heaven in private and in public</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Fear Heaven in private and in public&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Fear Heaven in private and in public&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">c3e841a5-2596-52d9-aecd-258f2f9eefd7</guid>
    <pubDate>Tue, 09 Nov 2021 17:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2021-11-09-fear-heaven-in-private-and-in-public-c3e841a5.mp3" length="1548696" type="audio/mpeg" />
@@ -16787,7 +16800,7 @@
    <title>Why not recite the Ten Commandments every day?</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Why not recite the Ten Commandments every day?&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;Why not recite the Ten Commandments every day?&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">79034b48-73ae-5824-9be3-fd6f69b42b0b</guid>
    <pubDate>Mon, 08 Nov 2021 17:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2021-11-08-why-not-recite-the-ten-commandments-every-day-79034b48.mp3" length="1775240" type="audio/mpeg" />
@@ -16800,7 +16813,7 @@
    <title>The wording of a morning prayer</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;The wording of a morning prayer&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.blurb.com/b/8881674-depths-of-yonah"&gt;Depths of Yonah&lt;/a&gt;, is available online.&lt;/p&gt;</description>
+   <description>&lt;p&gt;The wording of a morning prayer&lt;/p&gt;&lt;p&gt;Rabbi Jachter's sefer, &lt;a href="https://www.amazon.com/dp/B0HTDZL6JZ"&gt;Depths of Yonah&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
    <guid isPermaLink="false">a2de660e-d2bb-5fe9-974f-17b87982eaa9</guid>
    <pubDate>Sun, 07 Nov 2021 17:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2021-11-07-the-wording-of-a-morning-prayer-a2de660e.mp3" length="922170" type="audio/mpeg" />
