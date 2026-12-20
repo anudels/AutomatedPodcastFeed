@@ -6,7 +6,7 @@
   <link>https://www.sephardicteaneck.org</link>
   <language>en</language>
   <copyright>Rabbi Chaim Jachter</copyright>
-  <lastBuildDate>Sun, 20 Dec 2026 05:03:02 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 05:04:37 +0000</lastBuildDate>
   <atom:link href="https://halacha-to-go.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://halacha-to-go.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Chaim Jachter</itunes:author>
@@ -40,6 +40,19 @@
    <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
   </item>
   <item>
+   <title>More Hilchot Taanit</title>
+   <link>https://www.sephardicteaneck.org</link>
+   <itunes:author>Rabbi Chaim Jachter</itunes:author>
+   <description>&lt;p&gt;More Hilchot Taanit&lt;/p&gt;&lt;p&gt;Rabbi Jachter's new sefer, &lt;a href="https://www.amazon.com/dp/B0HVW8G9T1"&gt;Torat Chaim Dov: Shemot&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
+   <guid isPermaLink="false">a8cb4140-5cdf-41d9-8377-79e1d2e48317</guid>
+   <pubDate>Fri, 18 Dec 2026 05:00:01 +0000</pubDate>
+   <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2026-12-18-more-hilchot-taanit-a8cb4140.mp3" length="1017871" type="audio/mpeg" />
+   <itunes:duration>00:02:07</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
+  </item>
+  <item>
    <title>Hilchot Taanit halachot</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
@@ -48,19 +61,6 @@
    <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2026-12-18-hilchot-taanit-halachot-44170550.mp3" length="2104569" type="audio/mpeg" />
    <itunes:duration>00:04:23</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
-  </item>
-  <item>
-   <title>More Hilchot Taanit</title>
-   <link>https://www.sephardicteaneck.org</link>
-   <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;More Hilchot Taanit&lt;/p&gt;&lt;p&gt;Rabbi Jachter's new sefer, &lt;a href="https://www.amazon.com/dp/B0HVW8G9T1"&gt;Torat Chaim Dov: Shemot&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
-   <guid isPermaLink="false">a8cb4140-5cdf-41d9-8377-79e1d2e48317</guid>
-   <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
-   <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2026-12-18-more-hilchot-taanit-a8cb4140.mp3" length="1017871" type="audio/mpeg" />
-   <itunes:duration>00:02:07</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
@@ -144,6 +144,19 @@
    <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
   </item>
   <item>
+   <title>Great Houston eruv story</title>
+   <link>https://www.sephardicteaneck.org</link>
+   <itunes:author>Rabbi Chaim Jachter</itunes:author>
+   <description>&lt;p&gt;Great Houston eruv story&lt;br&gt;&lt;br&gt;Sponsored by the Pinto family in loving memory of Cesare&amp;#x27;s uncle, Gavriel ben Shelomo V&amp;#x27;Mazal.&lt;/p&gt;&lt;p&gt;Rabbi Jachter's new sefer, &lt;a href="https://www.amazon.com/dp/B0HVW8G9T1"&gt;Torat Chaim Dov: Shemot&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
+   <guid isPermaLink="false">ccbed486-a4e4-4d37-b541-096dacab9ebe</guid>
+   <pubDate>Tue, 08 Dec 2026 05:00:01 +0000</pubDate>
+   <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2026-12-08-great-houston-eruv-story-ccbed486.mp3" length="1467391" type="audio/mpeg" />
+   <itunes:duration>00:03:03</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
+  </item>
+  <item>
    <title>Two great Hanukkah sheilot</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
@@ -157,14 +170,14 @@
    <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
   </item>
   <item>
-   <title>Great Houston eruv story</title>
+   <title>The shift to Barech Alenu</title>
    <link>https://www.sephardicteaneck.org</link>
    <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;Great Houston eruv story&lt;br&gt;&lt;br&gt;Sponsored by the Pinto family in loving memory of Cesare&amp;#x27;s uncle, Gavriel ben Shelomo V&amp;#x27;Mazal.&lt;/p&gt;&lt;p&gt;Rabbi Jachter's new sefer, &lt;a href="https://www.amazon.com/dp/B0HVW8G9T1"&gt;Torat Chaim Dov: Shemot&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
-   <guid isPermaLink="false">ccbed486-a4e4-4d37-b541-096dacab9ebe</guid>
-   <pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
-   <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2026-12-08-great-houston-eruv-story-ccbed486.mp3" length="1467391" type="audio/mpeg" />
-   <itunes:duration>00:03:03</itunes:duration>
+   <description>&lt;p&gt;The shift to Barech Alenu&lt;/p&gt;&lt;p&gt;Rabbi Jachter's new sefer, &lt;a href="https://www.amazon.com/dp/B0HVW8G9T1"&gt;Torat Chaim Dov: Shemot&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
+   <guid isPermaLink="false">86db0273-dda5-48d9-ab2d-816c8b784eca</guid>
+   <pubDate>Sun, 06 Dec 2026 05:00:01 +0000</pubDate>
+   <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2026-12-06-the-shift-to-barech-alenu-86db0273.mp3" length="3340894" type="audio/mpeg" />
+   <itunes:duration>00:06:58</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
@@ -178,19 +191,6 @@
    <pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
    <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2026-12-06-bracha-without-lighting-ner-hanuka-dfec38e7.mp3" length="497110" type="audio/mpeg" />
    <itunes:duration>00:01:02</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
-  </item>
-  <item>
-   <title>The shift to Barech Alenu</title>
-   <link>https://www.sephardicteaneck.org</link>
-   <itunes:author>Rabbi Chaim Jachter</itunes:author>
-   <description>&lt;p&gt;The shift to Barech Alenu&lt;/p&gt;&lt;p&gt;Rabbi Jachter's new sefer, &lt;a href="https://www.amazon.com/dp/B0HVW8G9T1"&gt;Torat Chaim Dov: Shemot&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
-   <guid isPermaLink="false">86db0273-dda5-48d9-ab2d-816c8b784eca</guid>
-   <pubDate>Sun, 06 Dec 2026 05:00:00 +0000</pubDate>
-   <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2026-12-06-the-shift-to-barech-alenu-86db0273.mp3" length="3340894" type="audio/mpeg" />
-   <itunes:duration>00:06:58</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
