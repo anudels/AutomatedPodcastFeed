@@ -6,7 +6,7 @@
   <link>https://www.ahavatachim.org/</link>
   <language>en</language>
   <copyright>Ahavat Achim</copyright>
-  <lastBuildDate>Fri, 18 Dec 2026 17:00:02 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 05:05:02 +0000</lastBuildDate>
   <atom:link href="https://aa-podcast.ahavat-achim.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://aa-podcast.ahavat-achim.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Ahavat Achim</itunes:author>
@@ -125,6 +125,20 @@
    <itunes:episode>141</itunes:episode>
   </item>
   <item>
+   <title>New Facets on Miketz: Yaakov's Growing Suspicion</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;New Facets on Miketz: Yaakov's Growing Suspicion&lt;/p&gt;</description>
+   <guid isPermaLink="false">88b1dbb0-2759-495e-9143-75e33461e049</guid>
+   <pubDate>Wed, 09 Dec 2026 05:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-09-new-facets-on-miketz-panim-chadashot-on-parshat-miketz-yaako-88b1dbb0.mp3" length="12670606" type="audio/mpeg" />
+   <itunes:duration>00:26:24</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>266</itunes:episode>
+  </item>
+  <item>
    <title>Daily Halacha: Chanuka vs. Shabbat Candles #2</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -137,20 +151,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>5</itunes:season>
    <itunes:episode>140</itunes:episode>
-  </item>
-  <item>
-   <title>New Facets on Miketz: Yaakov's Growing Suspicion</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;New Facets on Miketz: Yaakov's Growing Suspicion&lt;/p&gt;</description>
-   <guid isPermaLink="false">88b1dbb0-2759-495e-9143-75e33461e049</guid>
-   <pubDate>Wed, 09 Dec 2026 05:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-09-new-facets-on-miketz-panim-chadashot-on-parshat-miketz-yaako-88b1dbb0.mp3" length="12670606" type="audio/mpeg" />
-   <itunes:duration>00:26:24</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>266</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: Chanuka vs. Shabbat Candles #1</title>
@@ -167,6 +167,20 @@
    <itunes:episode>139</itunes:episode>
   </item>
   <item>
+   <title>Tzurba: Marabanan: Tochein #3</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Tzurba: Marabanan: Tochein #3&lt;/p&gt;</description>
+   <guid isPermaLink="false">6c005535-7ccd-4eff-993e-9cb03bed8660</guid>
+   <pubDate>Fri, 04 Dec 2026 17:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-04-tzurba-marabanan-tochein-3-6c005535.mp3" length="5450964" type="audio/mpeg" />
+   <itunes:duration>00:11:21</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>448</itunes:episode>
+  </item>
+  <item>
    <title>Daily Halacha: Shabbat State of Mind #6</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -179,20 +193,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>447</itunes:episode>
-  </item>
-  <item>
-   <title>Tzurba: Marabanan: Tochein #3</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Tzurba: Marabanan: Tochein #3&lt;/p&gt;</description>
-   <guid isPermaLink="false">6c005535-7ccd-4eff-993e-9cb03bed8660</guid>
-   <pubDate>Fri, 04 Dec 2026 17:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-04-tzurba-marabanan-tochein-3-6c005535.mp3" length="5450964" type="audio/mpeg" />
-   <itunes:duration>00:11:21</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>448</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: Cooking on Shabbat #33</title>
@@ -209,6 +209,20 @@
    <itunes:episode>446</itunes:episode>
   </item>
   <item>
+   <title>Tzurba: Marabanan: Tochein #2</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Tzurba: Marabanan: Tochein #2&lt;/p&gt;</description>
+   <guid isPermaLink="false">b4880002-8a64-4260-b8ec-c4bf4eff2619</guid>
+   <pubDate>Thu, 03 Dec 2026 05:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-03-tzurba-marabanan-tochein-2-b4880002.mp3" length="4579519" type="audio/mpeg" />
+   <itunes:duration>00:09:32</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>445</itunes:episode>
+  </item>
+  <item>
    <title>Daily Halacha: Cooking on Shabbat #32</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -223,18 +237,18 @@
    <itunes:episode>444</itunes:episode>
   </item>
   <item>
-   <title>Tzurba: Marabanan: Tochein #2</title>
+   <title>New Facets on Vayeishev: The Jealousy &amp; Hatred of the Brother's of Yosef</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Tzurba: Marabanan: Tochein #2&lt;/p&gt;</description>
-   <guid isPermaLink="false">b4880002-8a64-4260-b8ec-c4bf4eff2619</guid>
-   <pubDate>Thu, 03 Dec 2026 05:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-03-tzurba-marabanan-tochein-2-b4880002.mp3" length="4579519" type="audio/mpeg" />
-   <itunes:duration>00:09:32</itunes:duration>
+   <description>&lt;p&gt;New Facets on Vayeishev: The Jealousy &amp;amp; Hatred of the Brother&amp;#x27;s of Yosef&lt;/p&gt;</description>
+   <guid isPermaLink="false">d3e98987-f6bc-45ee-9f70-be19c3f36b4c</guid>
+   <pubDate>Wed, 02 Dec 2026 05:00:02 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-02-new-facets-on-vayeishev-the-jealousy-hatred-of-the-brother-s-d3e98987.mp3" length="14168348" type="audio/mpeg" />
+   <itunes:duration>00:29:31</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>445</itunes:episode>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>265</itunes:episode>
   </item>
   <item>
    <title>Tzurba: Marabanan: Tochein #1</title>
@@ -242,7 +256,7 @@
    <itunes:author>Ahavat Achim</itunes:author>
    <description>&lt;p&gt;Tzurba: Marabanan: Tochein #1&lt;/p&gt;</description>
    <guid isPermaLink="false">11eec260-7b06-49eb-a5cc-44de01850aa8</guid>
-   <pubDate>Wed, 02 Dec 2026 05:00:00 +0000</pubDate>
+   <pubDate>Wed, 02 Dec 2026 05:00:01 +0000</pubDate>
    <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-02-tzurba-marabanan-tochein-1-11eec260.mp3" length="4359882" type="audio/mpeg" />
    <itunes:duration>00:09:05</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
@@ -263,20 +277,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>443</itunes:episode>
-  </item>
-  <item>
-   <title>New Facets on Vayeishev: The Jealousy &amp; Hatred of the Brother's of Yosef</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;New Facets on Vayeishev: The Jealousy &amp;amp; Hatred of the Brother&amp;#x27;s of Yosef&lt;/p&gt;</description>
-   <guid isPermaLink="false">d3e98987-f6bc-45ee-9f70-be19c3f36b4c</guid>
-   <pubDate>Wed, 02 Dec 2026 05:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-02-new-facets-on-vayeishev-the-jealousy-hatred-of-the-brother-s-d3e98987.mp3" length="14168348" type="audio/mpeg" />
-   <itunes:duration>00:29:31</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>265</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: Cooking on Shabbat #30</title>
@@ -340,7 +340,7 @@
    <itunes:author>Ahavat Achim</itunes:author>
    <description>&lt;p&gt;Tzurba: Defining terms of shabbat #2&lt;/p&gt;</description>
    <guid isPermaLink="false">87971c31-74fe-49d9-bbb9-ff815a8008bd</guid>
-   <pubDate>Thu, 26 Nov 2026 05:00:00 +0000</pubDate>
+   <pubDate>Thu, 26 Nov 2026 05:00:01 +0000</pubDate>
    <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-11-26-tzurba-defining-terms-of-shabbat-2-87971c31.mp3" length="5252232" type="audio/mpeg" />
    <itunes:duration>00:10:56</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
@@ -363,12 +363,26 @@
    <itunes:episode>437</itunes:episode>
   </item>
   <item>
+   <title>New Facets on Vayishlach: Yaakov's Subconscious Preference</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;New Facets on Vayishlach: Yaakov&amp;#x27;s Subconscious Preference&lt;/p&gt;</description>
+   <guid isPermaLink="false">317ea3bb-6526-4476-9d00-42b5825b2513</guid>
+   <pubDate>Wed, 25 Nov 2026 05:00:02 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-11-25-new-facets-on-vayishlach-yaakov-s-subconscious-preference-317ea3bb.mp3" length="13628331" type="audio/mpeg" />
+   <itunes:duration>00:28:23</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>264</itunes:episode>
+  </item>
+  <item>
    <title>Tzurba: Defining terms in learning about Shabbat</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
    <description>&lt;p&gt;Tzurba: Defining terms in learning about Shabbat&lt;/p&gt;</description>
    <guid isPermaLink="false">cca7cac5-6751-4a7c-8d18-1abe019fd0be</guid>
-   <pubDate>Wed, 25 Nov 2026 05:00:00 +0000</pubDate>
+   <pubDate>Wed, 25 Nov 2026 05:00:01 +0000</pubDate>
    <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-11-25-tzurba-defining-terms-in-learning-about-shabbat-cca7cac5.mp3" length="4183522" type="audio/mpeg" />
    <itunes:duration>00:08:43</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
@@ -389,20 +403,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>435</itunes:episode>
-  </item>
-  <item>
-   <title>New Facets on Vayishlach: Yaakov's Subconscious Preference</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;New Facets on Vayishlach: Yaakov&amp;#x27;s Subconscious Preference&lt;/p&gt;</description>
-   <guid isPermaLink="false">317ea3bb-6526-4476-9d00-42b5825b2513</guid>
-   <pubDate>Wed, 25 Nov 2026 05:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-11-25-new-facets-on-vayishlach-yaakov-s-subconscious-preference-317ea3bb.mp3" length="13628331" type="audio/mpeg" />
-   <itunes:duration>00:28:23</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>264</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: Cooking on Shabbat #25</title>
@@ -461,6 +461,20 @@
    <itunes:episode>430</itunes:episode>
   </item>
   <item>
+   <title>New Facets on Vayeitzei: If You Will It, It _Is_ a Dream</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;New Facets on Vayeitzei: If You Will It, It _Is_ a Dream&lt;/p&gt;</description>
+   <guid isPermaLink="false">8f35c6db-f9a1-4042-8f81-e13032acfcd2</guid>
+   <pubDate>Wed, 18 Nov 2026 05:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-11-18-new-facets-on-vayeitzei-if-you-will-it-it-is-a-dream-8f35c6db.mp3" length="11290056" type="audio/mpeg" />
+   <itunes:duration>00:23:31</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>263</itunes:episode>
+  </item>
+  <item>
    <title>Daily Halacha: Cooking on Shabbat #22</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -473,20 +487,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>429</itunes:episode>
-  </item>
-  <item>
-   <title>New Facets on Vayeitzei: If You Will It, It _Is_ a Dream</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;New Facets on Vayeitzei: If You Will It, It _Is_ a Dream&lt;/p&gt;</description>
-   <guid isPermaLink="false">8f35c6db-f9a1-4042-8f81-e13032acfcd2</guid>
-   <pubDate>Wed, 18 Nov 2026 05:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-11-18-new-facets-on-vayeitzei-if-you-will-it-it-is-a-dream-8f35c6db.mp3" length="11290056" type="audio/mpeg" />
-   <itunes:duration>00:23:31</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>263</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: Cooking on Shabbat #21</title>
@@ -559,6 +559,20 @@
    <itunes:episode>424</itunes:episode>
   </item>
   <item>
+   <title>New Facets on Toldot: The Best Laid Schemes &amp; What's in a Name (Yaakov's Freakeconomics)</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;New Facets on Toldot: The Best Laid Schemes &amp; What's in a Name (Yaakov's Freakeconomics)&lt;/p&gt;</description>
+   <guid isPermaLink="false">02896301-dad1-489c-9f2a-110b9c2187ec</guid>
+   <pubDate>Wed, 11 Nov 2026 05:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-11-11-new-facets-on-toldot-panim-chadashot-on-parshat-toldot-the-b-02896301.mp3" length="14260563" type="audio/mpeg" />
+   <itunes:duration>00:29:42</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>262</itunes:episode>
+  </item>
+  <item>
    <title>Daily Halacha: Cooking on Shabbat #17</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -571,20 +585,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>423</itunes:episode>
-  </item>
-  <item>
-   <title>New Facets on Toldot: The Best Laid Schemes &amp; What's in a Name (Yaakov's Freakeconomics)</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;New Facets on Toldot: The Best Laid Schemes &amp; What's in a Name (Yaakov's Freakeconomics)&lt;/p&gt;</description>
-   <guid isPermaLink="false">02896301-dad1-489c-9f2a-110b9c2187ec</guid>
-   <pubDate>Wed, 11 Nov 2026 05:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-11-11-new-facets-on-toldot-panim-chadashot-on-parshat-toldot-the-b-02896301.mp3" length="14260563" type="audio/mpeg" />
-   <itunes:duration>00:29:42</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>262</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: Cooking on Shabbat #16</title>
@@ -937,6 +937,20 @@
    <itunes:episode>402</itunes:episode>
   </item>
   <item>
+   <title>Daily Halacha: Intro to Shabbat #1</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Daily Halacha: Intro to Shabbat #1&lt;/p&gt;</description>
+   <guid isPermaLink="false">297e80cc-e898-484b-8785-cb0343ae2be0</guid>
+   <pubDate>Fri, 09 Oct 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-10-09-daily-halacha-intro-to-shabbat-1-297e80cc.mp3" length="3571043" type="audio/mpeg" />
+   <itunes:duration>00:03:43</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>400</itunes:episode>
+  </item>
+  <item>
    <title>Daily Halacha: Intro to Shabbat #2: Who's included</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -949,20 +963,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>401</itunes:episode>
-  </item>
-  <item>
-   <title>Daily Halacha: Intro to Shabbat #1</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Daily Halacha: Intro to Shabbat #1&lt;/p&gt;</description>
-   <guid isPermaLink="false">297e80cc-e898-484b-8785-cb0343ae2be0</guid>
-   <pubDate>Fri, 09 Oct 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-10-09-daily-halacha-intro-to-shabbat-1-297e80cc.mp3" length="3571043" type="audio/mpeg" />
-   <itunes:duration>00:03:43</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>400</itunes:episode>
   </item>
   <item>
    <title>"New Faces" of Breishit: "Interpreting Darkness in Light of Shadows"</title>
@@ -1203,6 +1203,20 @@
    <itunes:episode>95</itunes:episode>
   </item>
   <item>
+   <title>Rav Asher Weiss on aseret yimei teshuva 3</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Rav Asher Weiss on aseret yimei teshuva 3&lt;/p&gt;</description>
+   <guid isPermaLink="false">ebe9316a-ec7e-422e-b752-89738dd20f5c</guid>
+   <pubDate>Sun, 20 Sep 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-20-rav-asher-weiss-on-aseret-yimei-teshuva-3-ebe9316a.mp3" length="2037133" type="audio/mpeg" />
+   <itunes:duration>00:02:07</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>8</itunes:season>
+   <itunes:episode>93</itunes:episode>
+  </item>
+  <item>
    <title>Rav Asher Weiss on aseret yimei teshuva 4</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -1217,18 +1231,18 @@
    <itunes:episode>94</itunes:episode>
   </item>
   <item>
-   <title>Rav Asher Weiss on aseret yimei teshuva 3</title>
+   <title>Rav Asher Weiss on Elul 17</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Rav Asher Weiss on aseret yimei teshuva 3&lt;/p&gt;</description>
-   <guid isPermaLink="false">ebe9316a-ec7e-422e-b752-89738dd20f5c</guid>
-   <pubDate>Sun, 20 Sep 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-20-rav-asher-weiss-on-aseret-yimei-teshuva-3-ebe9316a.mp3" length="2037133" type="audio/mpeg" />
-   <itunes:duration>00:02:07</itunes:duration>
+   <description>&lt;p&gt;Rav Asher Weiss on Elul 17&lt;/p&gt;</description>
+   <guid isPermaLink="false">d3f00fbc-2ecf-461a-856d-cf8a321b5c4d</guid>
+   <pubDate>Fri, 18 Sep 2026 15:00:05 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-18-rav-asher-weiss-on-elul-17-d3f00fbc.mp3" length="2598870" type="audio/mpeg" />
+   <itunes:duration>00:02:42</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>8</itunes:season>
-   <itunes:episode>93</itunes:episode>
+   <itunes:episode>90</itunes:episode>
   </item>
   <item>
    <title>Rav Asher Weiss on aseret yimei teshuva 2</title>
@@ -1236,7 +1250,7 @@
    <itunes:author>Ahavat Achim</itunes:author>
    <description>&lt;p&gt;Rav Asher Weiss on aseret yimei teshuva 2&lt;/p&gt;</description>
    <guid isPermaLink="false">8adb834a-0cca-4bbd-9a74-18f97f4f5cc5</guid>
-   <pubDate>Fri, 18 Sep 2026 15:00:01 +0000</pubDate>
+   <pubDate>Fri, 18 Sep 2026 15:00:04 +0000</pubDate>
    <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-18-rav-asher-weiss-on-aseret-yimei-teshuva-2-8adb834a.mp3" length="3940519" type="audio/mpeg" />
    <itunes:duration>00:04:06</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
@@ -1245,18 +1259,46 @@
    <itunes:episode>92</itunes:episode>
   </item>
   <item>
-   <title>Rav Asher Weiss on Elul 17</title>
+   <title>Rav Asher Weiss on Elul 14</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Rav Asher Weiss on Elul 17&lt;/p&gt;</description>
-   <guid isPermaLink="false">d3f00fbc-2ecf-461a-856d-cf8a321b5c4d</guid>
-   <pubDate>Fri, 18 Sep 2026 15:00:01 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-18-rav-asher-weiss-on-elul-17-d3f00fbc.mp3" length="2598870" type="audio/mpeg" />
-   <itunes:duration>00:02:42</itunes:duration>
+   <description>&lt;p&gt;Rav Asher Weiss on Elul 14&lt;/p&gt;</description>
+   <guid isPermaLink="false">e7e2b055-a1e9-43f6-8f0f-ef51488f416e</guid>
+   <pubDate>Fri, 18 Sep 2026 15:00:03 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-18-rav-asher-weiss-on-elul-14-e7e2b055.mp3" length="1539343" type="audio/mpeg" />
+   <itunes:duration>00:01:36</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>8</itunes:season>
-   <itunes:episode>90</itunes:episode>
+   <itunes:episode>87</itunes:episode>
+  </item>
+  <item>
+   <title>Rav Asher Weiss on Elul 15: Joy of Love and Joy of Fear</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Rav Asher Weiss on Elul 15: Joy of Love and Joy of Fear&lt;/p&gt;</description>
+   <guid isPermaLink="false">22d1182a-b366-4274-8d7c-dcd12413b001</guid>
+   <pubDate>Fri, 18 Sep 2026 15:00:02 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-18-rav-asher-weiss-on-elul-15-joy-of-love-and-joy-of-fear-22d1182a.mp3" length="4272378" type="audio/mpeg" />
+   <itunes:duration>00:04:27</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>8</itunes:season>
+   <itunes:episode>88</itunes:episode>
+  </item>
+  <item>
+   <title>Rav Asher Weiss on Elul 16</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Rav Asher Weiss on Elul 16&lt;/p&gt;</description>
+   <guid isPermaLink="false">86d01ade-4bcc-441a-983d-205aa3246a65</guid>
+   <pubDate>Fri, 18 Sep 2026 15:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-18-rav-asher-weiss-on-elul-16-86d01ade.mp3" length="3905410" type="audio/mpeg" />
+   <itunes:duration>00:04:04</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>8</itunes:season>
+   <itunes:episode>89</itunes:episode>
   </item>
   <item>
    <title>Rav Asher Weiss on a aseret yimei teshuva 1</title>
@@ -1271,48 +1313,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>8</itunes:season>
    <itunes:episode>91</itunes:episode>
-  </item>
-  <item>
-   <title>Rav Asher Weiss on Elul 16</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Rav Asher Weiss on Elul 16&lt;/p&gt;</description>
-   <guid isPermaLink="false">86d01ade-4bcc-441a-983d-205aa3246a65</guid>
-   <pubDate>Fri, 18 Sep 2026 15:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-18-rav-asher-weiss-on-elul-16-86d01ade.mp3" length="3905410" type="audio/mpeg" />
-   <itunes:duration>00:04:04</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>8</itunes:season>
-   <itunes:episode>89</itunes:episode>
-  </item>
-  <item>
-   <title>Rav Asher Weiss on Elul 15: Joy of Love and Joy of Fear</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Rav Asher Weiss on Elul 15: Joy of Love and Joy of Fear&lt;/p&gt;</description>
-   <guid isPermaLink="false">22d1182a-b366-4274-8d7c-dcd12413b001</guid>
-   <pubDate>Fri, 18 Sep 2026 15:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-18-rav-asher-weiss-on-elul-15-joy-of-love-and-joy-of-fear-22d1182a.mp3" length="4272378" type="audio/mpeg" />
-   <itunes:duration>00:04:27</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>8</itunes:season>
-   <itunes:episode>88</itunes:episode>
-  </item>
-  <item>
-   <title>Rav Asher Weiss on Elul 14</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Rav Asher Weiss on Elul 14&lt;/p&gt;</description>
-   <guid isPermaLink="false">e7e2b055-a1e9-43f6-8f0f-ef51488f416e</guid>
-   <pubDate>Fri, 18 Sep 2026 15:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-18-rav-asher-weiss-on-elul-14-e7e2b055.mp3" length="1539343" type="audio/mpeg" />
-   <itunes:duration>00:01:36</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>8</itunes:season>
-   <itunes:episode>87</itunes:episode>
   </item>
   <item>
    <title>Pshat on Parshat Haazinu: "Monday Morning Quarterback: Closing the Narrative Loop on the Torah"</title>
@@ -1371,6 +1371,20 @@
    <itunes:episode>86</itunes:episode>
   </item>
   <item>
+   <title>Birchas Hagomel #10</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Birchas Hagomel #10&lt;/p&gt;</description>
+   <guid isPermaLink="false">947a9779-113f-446d-ae49-5819faa83861</guid>
+   <pubDate>Wed, 16 Sep 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-16-birchas-hagomel-10-947a9779.m4a" length="9435043" type="audio/mp4" />
+   <itunes:duration>00:09:43</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>395</itunes:episode>
+  </item>
+  <item>
    <title>Rav Asher Weiss on Elul 12</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -1383,20 +1397,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>8</itunes:season>
    <itunes:episode>85</itunes:episode>
-  </item>
-  <item>
-   <title>Birchas Hagomel #10</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Birchas Hagomel #10&lt;/p&gt;</description>
-   <guid isPermaLink="false">947a9779-113f-446d-ae49-5819faa83861</guid>
-   <pubDate>Wed, 16 Sep 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-16-birchas-hagomel-10-947a9779.m4a" length="9435043" type="audio/mp4" />
-   <itunes:duration>00:09:43</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>395</itunes:episode>
   </item>
   <item>
    <title>Rav Asher Weiss on Elul 11</title>
@@ -1413,6 +1413,20 @@
    <itunes:episode>84</itunes:episode>
   </item>
   <item>
+   <title>Birchas Hagomel #9</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Birchas Hagomel #9&lt;/p&gt;</description>
+   <guid isPermaLink="false">30e1a924-7131-4400-81be-3bf3ee8ad45e</guid>
+   <pubDate>Mon, 14 Sep 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-14-birchas-hagomel-9-30e1a924.m4a" length="9889801" type="audio/mp4" />
+   <itunes:duration>00:10:11</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>394</itunes:episode>
+  </item>
+  <item>
    <title>Rav Asher Weiss on Elul 10</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -1425,20 +1439,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>8</itunes:season>
    <itunes:episode>83</itunes:episode>
-  </item>
-  <item>
-   <title>Birchas Hagomel #9</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Birchas Hagomel #9&lt;/p&gt;</description>
-   <guid isPermaLink="false">30e1a924-7131-4400-81be-3bf3ee8ad45e</guid>
-   <pubDate>Mon, 14 Sep 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-14-birchas-hagomel-9-30e1a924.m4a" length="9889801" type="audio/mp4" />
-   <itunes:duration>00:10:11</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>394</itunes:episode>
   </item>
   <item>
    <title>Rav Asher Weiss on Elul 9: baby naming of the daughter of Jake and Abigail Salner</title>
@@ -1455,6 +1455,20 @@
    <itunes:episode>82</itunes:episode>
   </item>
   <item>
+   <title>Rav Asher Weiss on Elul 8</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Rav Asher Weiss on Elul 8&lt;/p&gt;</description>
+   <guid isPermaLink="false">c26b649e-3ef3-4ceb-9cb0-aca91ae410cd</guid>
+   <pubDate>Fri, 11 Sep 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-11-rav-asher-weiss-on-elul-8-c26b649e.mp3" length="2571284" type="audio/mpeg" />
+   <itunes:duration>00:02:40</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>8</itunes:season>
+   <itunes:episode>81</itunes:episode>
+  </item>
+  <item>
    <title>Birchas Hagomel #8</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -1469,20 +1483,6 @@
    <itunes:episode>393</itunes:episode>
   </item>
   <item>
-   <title>Rav Asher Weiss on Elul 8</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Rav Asher Weiss on Elul 8&lt;/p&gt;</description>
-   <guid isPermaLink="false">c26b649e-3ef3-4ceb-9cb0-aca91ae410cd</guid>
-   <pubDate>Fri, 11 Sep 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-11-rav-asher-weiss-on-elul-8-c26b649e.mp3" length="2571284" type="audio/mpeg" />
-   <itunes:duration>00:02:40</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>8</itunes:season>
-   <itunes:episode>81</itunes:episode>
-  </item>
-  <item>
    <title>Rav Asher Weiss on Elul 7</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -1491,6 +1491,20 @@
    <pubDate>Thu, 10 Sep 2026 12:00:00 +0000</pubDate>
    <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-10-rav-asher-weiss-on-elul-7-863c6bbe.mp3" length="3134693" type="audio/mpeg" />
    <itunes:duration>00:03:15</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>8</itunes:season>
+   <itunes:episode>80</itunes:episode>
+  </item>
+  <item>
+   <title>Rav Asher Weiss on Elul: why is rosh hashana before yom Kippur and why have elul before that?</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Rav Asher Weiss on Elul: why is rosh hashana before yom Kippur and why have elul before that?&lt;/p&gt;</description>
+   <guid isPermaLink="false">46105c4e-9372-4a4e-8e01-ced410c17897</guid>
+   <pubDate>Wed, 09 Sep 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-09-rav-asher-weiss-on-elul-why-is-rosh-hashana-before-yom-kippu-46105c4e.mp3" length="2917773" type="audio/mpeg" />
+   <itunes:duration>00:03:02</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>8</itunes:season>
@@ -1511,20 +1525,6 @@
    <itunes:episode>392</itunes:episode>
   </item>
   <item>
-   <title>Rav Asher Weiss on Elul: why is rosh hashana before yom Kippur and why have elul before that?</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Rav Asher Weiss on Elul: why is rosh hashana before yom Kippur and why have elul before that?&lt;/p&gt;</description>
-   <guid isPermaLink="false">46105c4e-9372-4a4e-8e01-ced410c17897</guid>
-   <pubDate>Wed, 09 Sep 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-09-rav-asher-weiss-on-elul-why-is-rosh-hashana-before-yom-kippu-46105c4e.mp3" length="2917773" type="audio/mpeg" />
-   <itunes:duration>00:03:02</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>8</itunes:season>
-   <itunes:episode>80</itunes:episode>
-  </item>
-  <item>
    <title>Daily Halacha: Rav Asher Weiss on Elul 5</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -1539,6 +1539,20 @@
    <itunes:episode>78</itunes:episode>
   </item>
   <item>
+   <title>Daily Halacha: Rav Asher Weiss on Elul 4</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Daily Halacha: Rav Asher Weiss on Elul 4&lt;/p&gt;</description>
+   <guid isPermaLink="false">54fa2a6a-c058-471e-b899-2b9873f1db87</guid>
+   <pubDate>Mon, 07 Sep 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-07-daily-halacha-rav-asher-weiss-on-elul-4-54fa2a6a.mp3" length="2942432" type="audio/mpeg" />
+   <itunes:duration>00:03:03</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>8</itunes:season>
+   <itunes:episode>77</itunes:episode>
+  </item>
+  <item>
    <title>Birchas Hagomel #6</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -1551,20 +1565,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>391</itunes:episode>
-  </item>
-  <item>
-   <title>Daily Halacha: Rav Asher Weiss on Elul 4</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Daily Halacha: Rav Asher Weiss on Elul 4&lt;/p&gt;</description>
-   <guid isPermaLink="false">54fa2a6a-c058-471e-b899-2b9873f1db87</guid>
-   <pubDate>Mon, 07 Sep 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-07-daily-halacha-rav-asher-weiss-on-elul-4-54fa2a6a.mp3" length="2942432" type="audio/mpeg" />
-   <itunes:duration>00:03:03</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>8</itunes:season>
-   <itunes:episode>77</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: Rav Asher Weiss on Elul 3</title>
@@ -1595,6 +1595,20 @@
    <itunes:episode>252</itunes:episode>
   </item>
   <item>
+   <title>Daily Halacha: Rav Asher Weiss on Elul 2</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Daily Halacha: Rav Asher Weiss on Elul 2&lt;/p&gt;</description>
+   <guid isPermaLink="false">fdf9dc3e-509f-4197-bd86-0b16441983d9</guid>
+   <pubDate>Thu, 03 Sep 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-03-daily-halacha-rav-asher-weiss-on-elul-2-fdf9dc3e.mp3" length="3420995" type="audio/mpeg" />
+   <itunes:duration>00:03:33</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>8</itunes:season>
+   <itunes:episode>75</itunes:episode>
+  </item>
+  <item>
    <title>Tzurba: Birchas Hagomel #5</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -1607,20 +1621,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>390</itunes:episode>
-  </item>
-  <item>
-   <title>Daily Halacha: Rav Asher Weiss on Elul 2</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Daily Halacha: Rav Asher Weiss on Elul 2&lt;/p&gt;</description>
-   <guid isPermaLink="false">fdf9dc3e-509f-4197-bd86-0b16441983d9</guid>
-   <pubDate>Thu, 03 Sep 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-09-03-daily-halacha-rav-asher-weiss-on-elul-2-fdf9dc3e.mp3" length="3420995" type="audio/mpeg" />
-   <itunes:duration>00:03:33</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>8</itunes:season>
-   <itunes:episode>75</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: Rav Asher Weiss on Elul 1</title>
@@ -1679,6 +1679,20 @@
    <itunes:episode>387</itunes:episode>
   </item>
   <item>
+   <title>Daily Halacha: Positive electricity 6</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Daily Halacha: Positive electricity 6&lt;/p&gt;</description>
+   <guid isPermaLink="false">3557fce9-eb62-44eb-ba3a-faf656905d12</guid>
+   <pubDate>Fri, 28 Aug 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-08-28-daily-halacha-positive-electricity-6-3557fce9.mp3" length="3007634" type="audio/mpeg" />
+   <itunes:duration>00:03:07</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>385</itunes:episode>
+  </item>
+  <item>
    <title>Tzurba: Birchas hagomel #3</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -1691,20 +1705,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>386</itunes:episode>
-  </item>
-  <item>
-   <title>Daily Halacha: Positive electricity 6</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Daily Halacha: Positive electricity 6&lt;/p&gt;</description>
-   <guid isPermaLink="false">3557fce9-eb62-44eb-ba3a-faf656905d12</guid>
-   <pubDate>Fri, 28 Aug 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-08-28-daily-halacha-positive-electricity-6-3557fce9.mp3" length="3007634" type="audio/mpeg" />
-   <itunes:duration>00:03:07</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>385</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: Positive electricity 5</title>
@@ -1735,6 +1735,20 @@
    <itunes:episode>383</itunes:episode>
   </item>
   <item>
+   <title>Daily Halacha: Positive electricity 3</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Daily Halacha: Positive electricity 3&lt;/p&gt;</description>
+   <guid isPermaLink="false">005b3722-be85-47f9-b767-16c023a1b4af</guid>
+   <pubDate>Tue, 25 Aug 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-08-25-daily-halacha-positive-electricity-3-005b3722.mp3" length="2760620" type="audio/mpeg" />
+   <itunes:duration>00:02:52</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>381</itunes:episode>
+  </item>
+  <item>
    <title>Tzurba: Birchas Hagomel #2</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -1747,20 +1761,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>382</itunes:episode>
-  </item>
-  <item>
-   <title>Daily Halacha: Positive electricity 3</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Daily Halacha: Positive electricity 3&lt;/p&gt;</description>
-   <guid isPermaLink="false">005b3722-be85-47f9-b767-16c023a1b4af</guid>
-   <pubDate>Tue, 25 Aug 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-08-25-daily-halacha-positive-electricity-3-005b3722.mp3" length="2760620" type="audio/mpeg" />
-   <itunes:duration>00:02:52</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>381</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: Positive electricity 2</title>
@@ -1805,6 +1805,20 @@
    <itunes:episode>378</itunes:episode>
   </item>
   <item>
+   <title>Daily Halacha: Electric Grid 7</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Daily Halacha: Electric Grid 7&lt;/p&gt;</description>
+   <guid isPermaLink="false">b1ec1ba3-c9b9-430a-9b33-603a235eaf0e</guid>
+   <pubDate>Thu, 20 Aug 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-08-20-daily-halacha-electric-grid-7-b1ec1ba3.mp3" length="3451506" type="audio/mpeg" />
+   <itunes:duration>00:03:35</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>377</itunes:episode>
+  </item>
+  <item>
    <title>Pshat on Parshat Ki Teitzei: "Exodus Way"</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -1817,20 +1831,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>2</itunes:season>
    <itunes:episode>252</itunes:episode>
-  </item>
-  <item>
-   <title>Daily Halacha: Electric Grid 7</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Daily Halacha: Electric Grid 7&lt;/p&gt;</description>
-   <guid isPermaLink="false">b1ec1ba3-c9b9-430a-9b33-603a235eaf0e</guid>
-   <pubDate>Thu, 20 Aug 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-08-20-daily-halacha-electric-grid-7-b1ec1ba3.mp3" length="3451506" type="audio/mpeg" />
-   <itunes:duration>00:03:35</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>377</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: Electric Grid 6</title>
@@ -1903,6 +1903,20 @@
    <itunes:episode>372</itunes:episode>
   </item>
   <item>
+   <title>Tzurba: Tefilas Haderech # 10 (multi-day and multi-stop trips)</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Tzurba: Tefilas Haderech # 10 (multi-day and multi-stop trips)&lt;/p&gt;</description>
+   <guid isPermaLink="false">005e23ab-a2d1-4f86-87d7-2b7421b8fe46</guid>
+   <pubDate>Thu, 13 Aug 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-08-13-tzurba-tefilas-haderech-10-multi-day-and-multi-stop-trips-005e23ab.m4a" length="12198886" type="audio/mp4" />
+   <itunes:duration>00:12:34</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>371</itunes:episode>
+  </item>
+  <item>
    <title>Pshat on Parshat Shoftim: What we Remove and What it Makes Us</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -1915,20 +1929,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>2</itunes:season>
    <itunes:episode>251</itunes:episode>
-  </item>
-  <item>
-   <title>Tzurba: Tefilas Haderech # 10 (multi-day and multi-stop trips)</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Tzurba: Tefilas Haderech # 10 (multi-day and multi-stop trips)&lt;/p&gt;</description>
-   <guid isPermaLink="false">005e23ab-a2d1-4f86-87d7-2b7421b8fe46</guid>
-   <pubDate>Thu, 13 Aug 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-08-13-tzurba-tefilas-haderech-10-multi-day-and-multi-stop-trips-005e23ab.m4a" length="12198886" type="audio/mp4" />
-   <itunes:duration>00:12:34</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>371</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: Electric Grid 2</title>
@@ -2001,6 +2001,20 @@
    <itunes:episode>250</itunes:episode>
   </item>
   <item>
+   <title>Tzurba: Tefilas haderech #8</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Tzurba: Tefilas haderech #8&lt;/p&gt;</description>
+   <guid isPermaLink="false">759c43ad-b16d-4095-a05a-e438973f8cb7</guid>
+   <pubDate>Fri, 07 Aug 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-08-07-tzurba-tefilas-haderech-8-759c43ad.m4a" length="10730617" type="audio/mp4" />
+   <itunes:duration>00:11:03</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>364</itunes:episode>
+  </item>
+  <item>
    <title>Daily Halacha: IDF Public Relations on Shabbat 2</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -2013,20 +2027,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>366</itunes:episode>
-  </item>
-  <item>
-   <title>Tzurba: Tefilas haderech #8</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Tzurba: Tefilas haderech #8&lt;/p&gt;</description>
-   <guid isPermaLink="false">759c43ad-b16d-4095-a05a-e438973f8cb7</guid>
-   <pubDate>Fri, 07 Aug 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-08-07-tzurba-tefilas-haderech-8-759c43ad.m4a" length="10730617" type="audio/mp4" />
-   <itunes:duration>00:11:03</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>364</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: IDF Public Relations on Shabbat 1</title>
@@ -2113,6 +2113,20 @@
    <itunes:episode>359</itunes:episode>
   </item>
   <item>
+   <title>Daily Halacha: Milking cows 11</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Daily Halacha: Milking cows 11&lt;/p&gt;</description>
+   <guid isPermaLink="false">09f76796-5132-43d7-b7c6-e7a1d0e0916c</guid>
+   <pubDate>Thu, 30 Jul 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-07-30-daily-halacha-milking-cows-11-09f76796.mp3" length="3906664" type="audio/mpeg" />
+   <itunes:duration>00:04:04</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>358</itunes:episode>
+  </item>
+  <item>
    <title>Pshat on Parshat Eikev: Mapping our Relationship with Hashem - Conditionally and Unconditionally</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -2125,20 +2139,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>2</itunes:season>
    <itunes:episode>249</itunes:episode>
-  </item>
-  <item>
-   <title>Daily Halacha: Milking cows 11</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Daily Halacha: Milking cows 11&lt;/p&gt;</description>
-   <guid isPermaLink="false">09f76796-5132-43d7-b7c6-e7a1d0e0916c</guid>
-   <pubDate>Thu, 30 Jul 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-07-30-daily-halacha-milking-cows-11-09f76796.mp3" length="3906664" type="audio/mpeg" />
-   <itunes:duration>00:04:04</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>358</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: Milking cows 10</title>
@@ -2365,6 +2365,20 @@
    <itunes:episode>344</itunes:episode>
   </item>
   <item>
+   <title>Tzurba: Tefilas Haderech #1 (in the morning)</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Tzurba: Tefilas Haderech #1 (in the morning)&lt;/p&gt;</description>
+   <guid isPermaLink="false">852d3b9b-8ac3-4b15-9678-7953ce395aa5</guid>
+   <pubDate>Thu, 09 Jul 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-07-09-tzurba-tefilas-haderech-1-in-the-morning-852d3b9b.m4a" length="11044205" type="audio/mp4" />
+   <itunes:duration>00:11:22</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>343</itunes:episode>
+  </item>
+  <item>
    <title>Pshat on Parshat Matot &amp; Masei: "My Judaism: TransJordan &amp; Subjective Religious Experience"</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -2377,20 +2391,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>2</itunes:season>
    <itunes:episode>246</itunes:episode>
-  </item>
-  <item>
-   <title>Tzurba: Tefilas Haderech #1 (in the morning)</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Tzurba: Tefilas Haderech #1 (in the morning)&lt;/p&gt;</description>
-   <guid isPermaLink="false">852d3b9b-8ac3-4b15-9678-7953ce395aa5</guid>
-   <pubDate>Thu, 09 Jul 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-07-09-tzurba-tefilas-haderech-1-in-the-morning-852d3b9b.m4a" length="11044205" type="audio/mp4" />
-   <itunes:duration>00:11:22</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>343</itunes:episode>
   </item>
   <item>
    <title>Brain controlled technology</title>
@@ -2449,6 +2449,20 @@
    <itunes:episode>339</itunes:episode>
   </item>
   <item>
+   <title>Daily Halacha: Bedwetting alarms 4</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Daily Halacha: Bedwetting alarms 4&lt;/p&gt;</description>
+   <guid isPermaLink="false">9c5906cd-8491-439a-898d-2ed7d2750ab0</guid>
+   <pubDate>Wed, 01 Jul 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-07-01-daily-halacha-bedwetting-alarms-4-9c5906cd.mp3" length="2942850" type="audio/mpeg" />
+   <itunes:duration>00:03:03</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>338</itunes:episode>
+  </item>
+  <item>
    <title>Tzurba: Tefilas haderech #1 (Important announcement at the end)</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -2461,20 +2475,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>336</itunes:episode>
-  </item>
-  <item>
-   <title>Daily Halacha: Bedwetting alarms 4</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Daily Halacha: Bedwetting alarms 4&lt;/p&gt;</description>
-   <guid isPermaLink="false">9c5906cd-8491-439a-898d-2ed7d2750ab0</guid>
-   <pubDate>Wed, 01 Jul 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-07-01-daily-halacha-bedwetting-alarms-4-9c5906cd.mp3" length="2942850" type="audio/mpeg" />
-   <itunes:duration>00:03:03</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>338</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: Bedwetting alarms 3</title>
@@ -2519,6 +2519,20 @@
    <itunes:episode>334</itunes:episode>
   </item>
   <item>
+   <title>Daily Halacha: Timers 11</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Daily Halacha: Timers 11&lt;/p&gt;</description>
+   <guid isPermaLink="false">bb96d834-b02b-49a5-87d7-7ca22d5df0d0</guid>
+   <pubDate>Fri, 26 Jun 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-06-26-daily-halacha-timers-11-bb96d834.mp3" length="4098089" type="audio/mpeg" />
+   <itunes:duration>00:04:16</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>333</itunes:episode>
+  </item>
+  <item>
    <title>Pshat on Parshat Chukat: Hitting the Rock: The Inherent Irony of Jewish Human Leadership</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -2531,20 +2545,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>2</itunes:season>
    <itunes:episode>245</itunes:episode>
-  </item>
-  <item>
-   <title>Daily Halacha: Timers 11</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Daily Halacha: Timers 11&lt;/p&gt;</description>
-   <guid isPermaLink="false">bb96d834-b02b-49a5-87d7-7ca22d5df0d0</guid>
-   <pubDate>Fri, 26 Jun 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-06-26-daily-halacha-timers-11-bb96d834.mp3" length="4098089" type="audio/mpeg" />
-   <itunes:duration>00:04:16</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>333</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: Timers 10: clock radios</title>
@@ -2659,6 +2659,20 @@
    <itunes:episode>325</itunes:episode>
   </item>
   <item>
+   <title>Tzurba: Birya</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Tzurba: Birya&lt;/p&gt;</description>
+   <guid isPermaLink="false">484fa7ab-3861-4b8e-b9e8-4473313a0a41</guid>
+   <pubDate>Wed, 17 Jun 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-06-17-tzurba-birya-484fa7ab.m4a" length="13421596" type="audio/mp4" />
+   <itunes:duration>00:13:49</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>330</itunes:episode>
+  </item>
+  <item>
    <title>Daily Halacha: Timers 4</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -2671,20 +2685,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>324</itunes:episode>
-  </item>
-  <item>
-   <title>Tzurba: Birya</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Tzurba: Birya&lt;/p&gt;</description>
-   <guid isPermaLink="false">484fa7ab-3861-4b8e-b9e8-4473313a0a41</guid>
-   <pubDate>Wed, 17 Jun 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-06-17-tzurba-birya-484fa7ab.m4a" length="13421596" type="audio/mp4" />
-   <itunes:duration>00:13:49</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>330</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: Timers 3</title>
@@ -3021,6 +3021,20 @@
    <itunes:episode>303</itunes:episode>
   </item>
   <item>
+   <title>Daily Halacha: Electricity on Shabbat applications: websites 7</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Daily Halacha: Electricity on Shabbat applications: websites 7&lt;/p&gt;</description>
+   <guid isPermaLink="false">74fb764d-e644-4e63-9c98-7376727eea7b</guid>
+   <pubDate>Wed, 20 May 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-05-20-daily-halacha-electricity-on-shabbat-applications-websites-7-74fb764d.mp3" length="4051278" type="audio/mpeg" />
+   <itunes:duration>00:04:13</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>302</itunes:episode>
+  </item>
+  <item>
    <title>Tzurba: Al hamichya #4</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -3033,20 +3047,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>304</itunes:episode>
-  </item>
-  <item>
-   <title>Daily Halacha: Electricity on Shabbat applications: websites 7</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Daily Halacha: Electricity on Shabbat applications: websites 7&lt;/p&gt;</description>
-   <guid isPermaLink="false">74fb764d-e644-4e63-9c98-7376727eea7b</guid>
-   <pubDate>Wed, 20 May 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-05-20-daily-halacha-electricity-on-shabbat-applications-websites-7-74fb764d.mp3" length="4051278" type="audio/mpeg" />
-   <itunes:duration>00:04:13</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>302</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: Electricity on Shabbat applications: websites 6</title>
@@ -3399,6 +3399,20 @@
    <itunes:episode>286</itunes:episode>
   </item>
   <item>
+   <title>Daily Halacha: Electricity on Shabbat applications 1</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Daily Halacha: Electricity on Shabbat applications 1&lt;/p&gt;</description>
+   <guid isPermaLink="false">85d88cad-132e-40e6-a861-9a0a1076304a</guid>
+   <pubDate>Thu, 16 Apr 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-04-16-daily-halacha-electricity-on-shabbat-applications-1-85d88cad.mp3" length="4208431" type="audio/mpeg" />
+   <itunes:duration>00:04:23</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>279</itunes:episode>
+  </item>
+  <item>
    <title>An Amazing Pshat on Parshat Tazria-Metzora: "Why is Leprosy the Central Theme of the Torah?!: Immortality Through Children, Observance and Transsubstantion"</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -3411,20 +3425,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>2</itunes:season>
    <itunes:episode>236</itunes:episode>
-  </item>
-  <item>
-   <title>Daily Halacha: Electricity on Shabbat applications 1</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Daily Halacha: Electricity on Shabbat applications 1&lt;/p&gt;</description>
-   <guid isPermaLink="false">85d88cad-132e-40e6-a861-9a0a1076304a</guid>
-   <pubDate>Thu, 16 Apr 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-04-16-daily-halacha-electricity-on-shabbat-applications-1-85d88cad.mp3" length="4208431" type="audio/mpeg" />
-   <itunes:duration>00:04:23</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>279</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: V'tein bracha</title>
@@ -3539,6 +3539,20 @@
    <itunes:episode>120</itunes:episode>
   </item>
   <item>
+   <title>Daily Halacha: Nullifying Chametz 1</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Daily Halacha: Nullifying Chametz 1&lt;/p&gt;</description>
+   <guid isPermaLink="false">19cbd1c2-463d-48b0-89ff-84ac4f7c65fd</guid>
+   <pubDate>Tue, 31 Mar 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-03-31-daily-halacha-nullifying-chametz-1-19cbd1c2.mp3" length="2074331" type="audio/mpeg" />
+   <itunes:duration>00:02:09</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>5</itunes:season>
+   <itunes:episode>119</itunes:episode>
+  </item>
+  <item>
    <title>Tzurba: Getting Ready for Pesach: Tying up the loose ends of Pesach Halachos</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -3553,18 +3567,18 @@
    <itunes:episode>118</itunes:episode>
   </item>
   <item>
-   <title>Daily Halacha: Nullifying Chametz 1</title>
+   <title>Tzurba: Getting Ready for Pesach: Positive commandments of the holiday</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Daily Halacha: Nullifying Chametz 1&lt;/p&gt;</description>
-   <guid isPermaLink="false">19cbd1c2-463d-48b0-89ff-84ac4f7c65fd</guid>
-   <pubDate>Tue, 31 Mar 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-03-31-daily-halacha-nullifying-chametz-1-19cbd1c2.mp3" length="2074331" type="audio/mpeg" />
-   <itunes:duration>00:02:09</itunes:duration>
+   <description>&lt;p&gt;Tzurba: Getting Ready for Pesach: Positive commandments of the holiday&lt;/p&gt;</description>
+   <guid isPermaLink="false">6154eb56-73ff-45c4-b645-599c2b82de34</guid>
+   <pubDate>Mon, 30 Mar 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-03-30-tzurba-getting-ready-for-pesach-positive-commandments-of-the-6154eb56.m4a" length="29394732" type="audio/mp4" />
+   <itunes:duration>00:30:17</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>5</itunes:season>
-   <itunes:episode>119</itunes:episode>
+   <itunes:episode>117</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: Searching for Chametz 11</title>
@@ -3579,20 +3593,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>5</itunes:season>
    <itunes:episode>116</itunes:episode>
-  </item>
-  <item>
-   <title>Tzurba: Getting Ready for Pesach: Positive commandments of the holiday</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Tzurba: Getting Ready for Pesach: Positive commandments of the holiday&lt;/p&gt;</description>
-   <guid isPermaLink="false">6154eb56-73ff-45c4-b645-599c2b82de34</guid>
-   <pubDate>Mon, 30 Mar 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-03-30-tzurba-getting-ready-for-pesach-positive-commandments-of-the-6154eb56.m4a" length="29394732" type="audio/mp4" />
-   <itunes:duration>00:30:17</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>5</itunes:season>
-   <itunes:episode>117</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: Searching for Chametz 10</title>
@@ -3623,6 +3623,20 @@
    <itunes:episode>114</itunes:episode>
   </item>
   <item>
+   <title>Daily Halacha: Searching for chametz 8: leaving home before pesach</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Daily Halacha: Searching for chametz 8: leaving home before pesach&lt;/p&gt;</description>
+   <guid isPermaLink="false">148b804d-d5d1-4e42-bc82-1a0c803560f9</guid>
+   <pubDate>Thu, 26 Mar 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-03-26-daily-halacha-searching-for-chametz-8-leaving-home-before-pe-148b804d.mp3" length="2604303" type="audio/mpeg" />
+   <itunes:duration>00:02:42</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>5</itunes:season>
+   <itunes:episode>113</itunes:episode>
+  </item>
+  <item>
    <title>Pshat on Parshat Tzav: "The Fascinating Exception to the rule: No Chametz in Korbanot"</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -3635,20 +3649,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>2</itunes:season>
    <itunes:episode>235</itunes:episode>
-  </item>
-  <item>
-   <title>Daily Halacha: Searching for chametz 8: leaving home before pesach</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Daily Halacha: Searching for chametz 8: leaving home before pesach&lt;/p&gt;</description>
-   <guid isPermaLink="false">148b804d-d5d1-4e42-bc82-1a0c803560f9</guid>
-   <pubDate>Thu, 26 Mar 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-03-26-daily-halacha-searching-for-chametz-8-leaving-home-before-pe-148b804d.mp3" length="2604303" type="audio/mpeg" />
-   <itunes:duration>00:02:42</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>5</itunes:season>
-   <itunes:episode>113</itunes:episode>
   </item>
   <item>
    <title>Tzurba: Kashering for pesach</title>
@@ -3707,6 +3707,20 @@
    <itunes:episode>109</itunes:episode>
   </item>
   <item>
+   <title>Daily Halacha: Searching for Chametz 4</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Daily Halacha: Searching for Chametz 4&lt;/p&gt;</description>
+   <guid isPermaLink="false">8045b9e7-2d3d-4cda-8fd1-51b3f5945bbe</guid>
+   <pubDate>Thu, 19 Mar 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-03-19-daily-halacha-searching-for-chametz-4-8045b9e7.mp3" length="2598034" type="audio/mpeg" />
+   <itunes:duration>00:02:42</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>5</itunes:season>
+   <itunes:episode>108</itunes:episode>
+  </item>
+  <item>
    <title>Pshat on Parshat Vayikra: "What's the deal with animal sacrifice and pleasing aromas?!"</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -3721,18 +3735,18 @@
    <itunes:episode>234</itunes:episode>
   </item>
   <item>
-   <title>Daily Halacha: Searching for Chametz 4</title>
+   <title>Tzurba: Cleaning for Pesach</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Daily Halacha: Searching for Chametz 4&lt;/p&gt;</description>
-   <guid isPermaLink="false">8045b9e7-2d3d-4cda-8fd1-51b3f5945bbe</guid>
-   <pubDate>Thu, 19 Mar 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-03-19-daily-halacha-searching-for-chametz-4-8045b9e7.mp3" length="2598034" type="audio/mpeg" />
-   <itunes:duration>00:02:42</itunes:duration>
+   <description>&lt;p&gt;Tzurba: Cleaning for Pesach&lt;/p&gt;</description>
+   <guid isPermaLink="false">4102bfb8-0d81-4ba7-be95-5e595fe8a824</guid>
+   <pubDate>Wed, 18 Mar 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-03-18-tzurba-cleaning-for-pesach-4102bfb8.m4a" length="29296733" type="audio/mp4" />
+   <itunes:duration>00:30:11</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>5</itunes:season>
-   <itunes:episode>108</itunes:episode>
+   <itunes:episode>107</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: Searching for Chametz 3</title>
@@ -3747,20 +3761,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>5</itunes:season>
    <itunes:episode>106</itunes:episode>
-  </item>
-  <item>
-   <title>Tzurba: Cleaning for Pesach</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Tzurba: Cleaning for Pesach&lt;/p&gt;</description>
-   <guid isPermaLink="false">4102bfb8-0d81-4ba7-be95-5e595fe8a824</guid>
-   <pubDate>Wed, 18 Mar 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-03-18-tzurba-cleaning-for-pesach-4102bfb8.m4a" length="29296733" type="audio/mp4" />
-   <itunes:duration>00:30:11</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>5</itunes:season>
-   <itunes:episode>107</itunes:episode>
   </item>
   <item>
    <title>Daily Halacha: Searching for Chametz 2</title>
@@ -3819,6 +3819,20 @@
    <itunes:episode>233</itunes:episode>
   </item>
   <item>
+   <title>Tzurba: Proper order of brachos #2</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Tzurba: Proper order of brachos #2&lt;/p&gt;</description>
+   <guid isPermaLink="false">95bb3b69-69a6-49eb-9f21-90e2f07d2e23</guid>
+   <pubDate>Wed, 11 Mar 2026 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-03-11-tzurba-proper-order-of-brachos-2-95bb3b69.m4a" length="29278309" type="audio/mp4" />
+   <itunes:duration>00:30:10</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>273</itunes:episode>
+  </item>
+  <item>
    <title>Women's Halacha Shiur: Borer 7: Defining "Immediacy" and "By Hand"</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -3831,20 +3845,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>277</itunes:episode>
-  </item>
-  <item>
-   <title>Tzurba: Proper order of brachos #2</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Tzurba: Proper order of brachos #2&lt;/p&gt;</description>
-   <guid isPermaLink="false">95bb3b69-69a6-49eb-9f21-90e2f07d2e23</guid>
-   <pubDate>Wed, 11 Mar 2026 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-03-11-tzurba-proper-order-of-brachos-2-95bb3b69.m4a" length="29278309" type="audio/mp4" />
-   <itunes:duration>00:30:10</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>273</itunes:episode>
   </item>
   <item>
    <title>Sensors on Shabbat 22</title>
@@ -3903,6 +3903,20 @@
    <itunes:episode>269</itunes:episode>
   </item>
   <item>
+   <title>Electricity on Shabbat: Sensors on Shabbat 18: smart watches</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Electricity on Shabbat: Sensors on Shabbat 18: smart watches&lt;/p&gt;</description>
+   <guid isPermaLink="false">f1545c16-7b14-46fa-bb91-6e8e88ed3e75</guid>
+   <pubDate>Thu, 05 Mar 2026 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-03-05-electricity-on-shabbat-sensors-on-shabbat-18-smart-watches-f1545c16.mp3" length="4093492" type="audio/mpeg" />
+   <itunes:duration>00:04:15</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>268</itunes:episode>
+  </item>
+  <item>
    <title>Pshat on Parshat Ki Tissa</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -3915,20 +3929,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>2</itunes:season>
    <itunes:episode>232</itunes:episode>
-  </item>
-  <item>
-   <title>Electricity on Shabbat: Sensors on Shabbat 18: smart watches</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Electricity on Shabbat: Sensors on Shabbat 18: smart watches&lt;/p&gt;</description>
-   <guid isPermaLink="false">f1545c16-7b14-46fa-bb91-6e8e88ed3e75</guid>
-   <pubDate>Thu, 05 Mar 2026 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-03-05-electricity-on-shabbat-sensors-on-shabbat-18-smart-watches-f1545c16.mp3" length="4093492" type="audio/mpeg" />
-   <itunes:duration>00:04:15</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>268</itunes:episode>
   </item>
   <item>
    <title>Electricity on Shabbat: Sensors on Shabbat 17</title>
@@ -3973,6 +3973,20 @@
    <itunes:episode>263</itunes:episode>
   </item>
   <item>
+   <title>Electricity on Shabbat: Sensors on Shabbat 14</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Electricity on Shabbat: Sensors on Shabbat 14&lt;/p&gt;</description>
+   <guid isPermaLink="false">2dfd78fb-8161-49d1-8c61-e23a7216cf6f</guid>
+   <pubDate>Sun, 01 Mar 2026 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-03-01-electricity-on-shabbat-sensors-on-shabbat-14-2dfd78fb.mp3" length="3471569" type="audio/mpeg" />
+   <itunes:duration>00:03:36</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>262</itunes:episode>
+  </item>
+  <item>
    <title>Tzurba: Proper order of brachos #1</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -3985,20 +3999,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>266</itunes:episode>
-  </item>
-  <item>
-   <title>Electricity on Shabbat: Sensors on Shabbat 14</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Electricity on Shabbat: Sensors on Shabbat 14&lt;/p&gt;</description>
-   <guid isPermaLink="false">2dfd78fb-8161-49d1-8c61-e23a7216cf6f</guid>
-   <pubDate>Sun, 01 Mar 2026 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-03-01-electricity-on-shabbat-sensors-on-shabbat-14-2dfd78fb.mp3" length="3471569" type="audio/mpeg" />
-   <itunes:duration>00:03:36</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>262</itunes:episode>
   </item>
   <item>
    <title>Electricity on Shabbat: Sensors on Shabbat 13: automatic lights</title>
@@ -4029,6 +4029,20 @@
    <itunes:episode>260</itunes:episode>
   </item>
   <item>
+   <title>Electricity on Shabbat: Baby monitors 2</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Electricity on Shabbat: Baby monitors 2&lt;/p&gt;</description>
+   <guid isPermaLink="false">af5002e9-1b3a-4404-a7b4-8f7622f0c536</guid>
+   <pubDate>Wed, 25 Feb 2026 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-02-25-electricity-on-shabbat-baby-monitors-2-af5002e9.mp3" length="4211356" type="audio/mpeg" />
+   <itunes:duration>00:04:23</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>259</itunes:episode>
+  </item>
+  <item>
    <title>Women's Halacha Shiur: Borer 6: Food, Waste, Picky Eaters and Composting</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -4041,20 +4055,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>270</itunes:episode>
-  </item>
-  <item>
-   <title>Electricity on Shabbat: Baby monitors 2</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Electricity on Shabbat: Baby monitors 2&lt;/p&gt;</description>
-   <guid isPermaLink="false">af5002e9-1b3a-4404-a7b4-8f7622f0c536</guid>
-   <pubDate>Wed, 25 Feb 2026 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-02-25-electricity-on-shabbat-baby-monitors-2-af5002e9.mp3" length="4211356" type="audio/mpeg" />
-   <itunes:duration>00:04:23</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>259</itunes:episode>
   </item>
   <item>
    <title>Electricity on Shabbat: Baby monitors 1</title>
@@ -4085,6 +4085,20 @@
    <itunes:episode>257</itunes:episode>
   </item>
   <item>
+   <title>Tzurba Marabanan: Ikkar v'tafel #5</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Tzurba Marabanan:&lt;/p&gt;&lt;p&gt;Ikkar v&amp;#39;tafel #5&lt;/p&gt;</description>
+   <guid isPermaLink="false">bda22ff4-671c-4b8d-899c-230b720d2641</guid>
+   <pubDate>Sun, 22 Feb 2026 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-02-22-tzurba-marabanan-ikkar-v-tafel-5-bda22ff4.m4a" length="31306169" type="audio/mp4" />
+   <itunes:duration>00:32:15</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>254</itunes:episode>
+  </item>
+  <item>
    <title>Electricity on Shabbat: Sensors on Shabbat 11</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -4097,20 +4111,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>256</itunes:episode>
-  </item>
-  <item>
-   <title>Tzurba Marabanan: Ikkar v'tafel #5</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Tzurba Marabanan:&lt;/p&gt;&lt;p&gt;Ikkar v&amp;#39;tafel #5&lt;/p&gt;</description>
-   <guid isPermaLink="false">bda22ff4-671c-4b8d-899c-230b720d2641</guid>
-   <pubDate>Sun, 22 Feb 2026 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-02-22-tzurba-marabanan-ikkar-v-tafel-5-bda22ff4.m4a" length="31306169" type="audio/mp4" />
-   <itunes:duration>00:32:15</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>254</itunes:episode>
   </item>
   <item>
    <title>Electricity on Shabbat: Sensors on Shabbat 10</title>
@@ -4127,6 +4127,20 @@
    <itunes:episode>255</itunes:episode>
   </item>
   <item>
+   <title>Electricity on Shabbat: Sensors on Shabbat 9: the writing issue</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Electricity on Shabbat: Sensors on Shabbat 9: the writing issue&lt;/p&gt;</description>
+   <guid isPermaLink="false">c4c4a05d-5eb4-48c6-bc5f-c429f2eff2e1</guid>
+   <pubDate>Thu, 19 Feb 2026 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-02-19-electricity-on-shabbat-sensors-on-shabbat-9-the-writing-issu-c4c4a05d.mp3" length="5178096" type="audio/mpeg" />
+   <itunes:duration>00:05:23</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>252</itunes:episode>
+  </item>
+  <item>
    <title>Pshat on Parshat: Terumah: "What is the Mishkan?!" (I've got to say, R' Twersky's idea 💡here is really mind blowing  🤯. ENJOY!)</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -4141,18 +4155,18 @@
    <itunes:episode>231</itunes:episode>
   </item>
   <item>
-   <title>Electricity on Shabbat: Sensors on Shabbat 9: the writing issue</title>
+   <title>Electricity on Shabbat: Sensors on Shabbat 8</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Electricity on Shabbat: Sensors on Shabbat 9: the writing issue&lt;/p&gt;</description>
-   <guid isPermaLink="false">c4c4a05d-5eb4-48c6-bc5f-c429f2eff2e1</guid>
-   <pubDate>Thu, 19 Feb 2026 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-02-19-electricity-on-shabbat-sensors-on-shabbat-9-the-writing-issu-c4c4a05d.mp3" length="5178096" type="audio/mpeg" />
-   <itunes:duration>00:05:23</itunes:duration>
+   <description>&lt;p&gt;Electricity on Shabbat: Sensors on Shabbat 8&lt;/p&gt;</description>
+   <guid isPermaLink="false">40780243-e10a-4723-9cd3-0c4498700ad9</guid>
+   <pubDate>Wed, 18 Feb 2026 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-02-18-electricity-on-shabbat-sensors-on-shabbat-8-40780243.mp3" length="2969600" type="audio/mpeg" />
+   <itunes:duration>00:03:05</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
-   <itunes:episode>252</itunes:episode>
+   <itunes:episode>251</itunes:episode>
   </item>
   <item>
    <title>Women's Halacha Shiur: Borer 5: The good, the bad, and borer</title>
@@ -4169,18 +4183,18 @@
    <itunes:episode>264</itunes:episode>
   </item>
   <item>
-   <title>Electricity on Shabbat: Sensors on Shabbat 8</title>
+   <title>Electricity on Shabbat: Sensors on Shabbat 6: the range of positions</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Electricity on Shabbat: Sensors on Shabbat 8&lt;/p&gt;</description>
-   <guid isPermaLink="false">40780243-e10a-4723-9cd3-0c4498700ad9</guid>
-   <pubDate>Wed, 18 Feb 2026 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-02-18-electricity-on-shabbat-sensors-on-shabbat-8-40780243.mp3" length="2969600" type="audio/mpeg" />
-   <itunes:duration>00:03:05</itunes:duration>
+   <description>&lt;p&gt;Electricity on Shabbat: Sensors on Shabbat 6: the range of positions&lt;/p&gt;</description>
+   <guid isPermaLink="false">5924ef8f-dc48-4d45-b293-0c527627aa04</guid>
+   <pubDate>Tue, 17 Feb 2026 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-02-17-electricity-on-shabbat-sensors-on-shabbat-6-the-range-of-pos-5924ef8f.mp3" length="3756617" type="audio/mpeg" />
+   <itunes:duration>00:03:54</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
-   <itunes:episode>251</itunes:episode>
+   <itunes:episode>249</itunes:episode>
   </item>
   <item>
    <title>Electricity on Shabbat: Sensors on Shabbat 7</title>
@@ -4195,20 +4209,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>250</itunes:episode>
-  </item>
-  <item>
-   <title>Electricity on Shabbat: Sensors on Shabbat 6: the range of positions</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Electricity on Shabbat: Sensors on Shabbat 6: the range of positions&lt;/p&gt;</description>
-   <guid isPermaLink="false">5924ef8f-dc48-4d45-b293-0c527627aa04</guid>
-   <pubDate>Tue, 17 Feb 2026 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-02-17-electricity-on-shabbat-sensors-on-shabbat-6-the-range-of-pos-5924ef8f.mp3" length="3756617" type="audio/mpeg" />
-   <itunes:duration>00:03:54</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>249</itunes:episode>
   </item>
   <item>
    <title>Electricity on Shabbat: Sensors on Shabbat 5</title>
@@ -4253,6 +4253,34 @@
    <itunes:episode>245</itunes:episode>
   </item>
   <item>
+   <title>Sensors on Shabbat 2</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Sensors on Shabbat 2&lt;/p&gt;</description>
+   <guid isPermaLink="false">7bd6ed64-8e45-4cf9-bc07-b2dbaa711305</guid>
+   <pubDate>Wed, 11 Feb 2026 13:00:02 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-02-11-sensors-on-shabbat-2-7bd6ed64.mp3" length="3784202" type="audio/mpeg" />
+   <itunes:duration>00:03:56</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>244</itunes:episode>
+  </item>
+  <item>
+   <title>Borer 3: Definition of a mixture</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Borer 3: Definition of a mixture&lt;/p&gt;</description>
+   <guid isPermaLink="false">b8e2d4a6-f8df-4a4b-86f6-5d693eb1553a</guid>
+   <pubDate>Wed, 11 Feb 2026 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-02-11-borer-3-definition-of-a-mixture-b8e2d4a6.mp3" length="35645649" type="audio/mpeg" />
+   <itunes:duration>00:37:07</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>253</itunes:episode>
+  </item>
+  <item>
    <title>Pshat on Parshat Mishpatim: "Elokim: Of Power, Laws, and the Almighty"</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -4265,34 +4293,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>2</itunes:season>
    <itunes:episode>230</itunes:episode>
-  </item>
-  <item>
-   <title>Borer 3: Definition of a mixture</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Borer 3: Definition of a mixture&lt;/p&gt;</description>
-   <guid isPermaLink="false">b8e2d4a6-f8df-4a4b-86f6-5d693eb1553a</guid>
-   <pubDate>Wed, 11 Feb 2026 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-02-11-borer-3-definition-of-a-mixture-b8e2d4a6.mp3" length="35645649" type="audio/mpeg" />
-   <itunes:duration>00:37:07</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>253</itunes:episode>
-  </item>
-  <item>
-   <title>Sensors on Shabbat 2</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Sensors on Shabbat 2&lt;/p&gt;</description>
-   <guid isPermaLink="false">7bd6ed64-8e45-4cf9-bc07-b2dbaa711305</guid>
-   <pubDate>Wed, 11 Feb 2026 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-02-11-sensors-on-shabbat-2-7bd6ed64.mp3" length="3784202" type="audio/mpeg" />
-   <itunes:duration>00:03:56</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>244</itunes:episode>
   </item>
   <item>
    <title>Sensors on Shabbat 1</title>
@@ -4421,6 +4421,20 @@
    <itunes:episode>236</itunes:episode>
   </item>
   <item>
+   <title>Refrigerator on Shabbat 6: analyzing causality</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Refrigerator on Shabbat 6: analyzing causality&lt;/p&gt;</description>
+   <guid isPermaLink="false">0d8fef22-abba-42b2-97a6-2d1498e61339</guid>
+   <pubDate>Thu, 29 Jan 2026 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-01-29-refrigerator-on-shabbat-6-analyzing-causality-0d8fef22.mp3" length="4867134" type="audio/mpeg" />
+   <itunes:duration>00:05:04</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>229</itunes:episode>
+  </item>
+  <item>
    <title>Pshat on Parshat Beshalach "Then We Sang (Will Sing?)": Echoes of Metaphysical Reality</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -4433,20 +4447,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>2</itunes:season>
    <itunes:episode>228</itunes:episode>
-  </item>
-  <item>
-   <title>Refrigerator on Shabbat 6: analyzing causality</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Refrigerator on Shabbat 6: analyzing causality&lt;/p&gt;</description>
-   <guid isPermaLink="false">0d8fef22-abba-42b2-97a6-2d1498e61339</guid>
-   <pubDate>Thu, 29 Jan 2026 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-01-29-refrigerator-on-shabbat-6-analyzing-causality-0d8fef22.mp3" length="4867134" type="audio/mpeg" />
-   <itunes:duration>00:05:04</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>229</itunes:episode>
   </item>
   <item>
    <title>Ikkar vetafel #4</title>
@@ -4505,6 +4505,20 @@
    <itunes:episode>230</itunes:episode>
   </item>
   <item>
+   <title>Refrigerator on Shabbat 2</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Refrigerator on Shabbat 2&lt;/p&gt;</description>
+   <guid isPermaLink="false">c7938540-e56e-4ef7-a27c-e6b7e8bd807e</guid>
+   <pubDate>Thu, 22 Jan 2026 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-01-22-refrigerator-on-shabbat-2-c7938540.mp3" length="3296026" type="audio/mpeg" />
+   <itunes:duration>00:03:26</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>229</itunes:episode>
+  </item>
+  <item>
    <title>Pshat on Parshat Bo: "Expulsion from the Garden of Egypt"</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -4517,20 +4531,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>2</itunes:season>
    <itunes:episode>227</itunes:episode>
-  </item>
-  <item>
-   <title>Refrigerator on Shabbat 2</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Refrigerator on Shabbat 2&lt;/p&gt;</description>
-   <guid isPermaLink="false">c7938540-e56e-4ef7-a27c-e6b7e8bd807e</guid>
-   <pubDate>Thu, 22 Jan 2026 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-01-22-refrigerator-on-shabbat-2-c7938540.mp3" length="3296026" type="audio/mpeg" />
-   <itunes:duration>00:03:26</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>229</itunes:episode>
   </item>
   <item>
    <title>Ikkar vetafel #3</title>
@@ -4547,6 +4547,20 @@
    <itunes:episode>227</itunes:episode>
   </item>
   <item>
+   <title>Refrigerator on Shabbat 1</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Refrigerator on Shabbat 1&lt;/p&gt;</description>
+   <guid isPermaLink="false">eae80952-4ba7-4454-89ea-1766a684d7c5</guid>
+   <pubDate>Wed, 21 Jan 2026 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-01-21-refrigerator-on-shabbat-1-eae80952.mp3" length="3591941" type="audio/mpeg" />
+   <itunes:duration>00:03:44</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>228</itunes:episode>
+  </item>
+  <item>
    <title>Women's Halacha Shiur Borer 2: the essential characteristic of the prohibited labor</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -4559,20 +4573,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>231</itunes:episode>
-  </item>
-  <item>
-   <title>Refrigerator on Shabbat 1</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Refrigerator on Shabbat 1&lt;/p&gt;</description>
-   <guid isPermaLink="false">eae80952-4ba7-4454-89ea-1766a684d7c5</guid>
-   <pubDate>Wed, 21 Jan 2026 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-01-21-refrigerator-on-shabbat-1-eae80952.mp3" length="3591941" type="audio/mpeg" />
-   <itunes:duration>00:03:44</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>228</itunes:episode>
   </item>
   <item>
    <title>Electricity on Shabbat 55: The final word of part 1</title>
@@ -4617,6 +4617,20 @@
    <itunes:episode>222</itunes:episode>
   </item>
   <item>
+   <title>Electricity on Shabbat 52: a fascinating piece of meta halachic analysis</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Electricity on Shabbat 52: a fascinating piece of meta halachic analysis&lt;/p&gt;</description>
+   <guid isPermaLink="false">c0f80cc4-80bd-4c51-bc83-3adde05b978c</guid>
+   <pubDate>Thu, 15 Jan 2026 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-01-15-electricity-on-shabbat-52-a-fascinating-piece-of-meta-halach-c0f80cc4.mp3" length="3066566" type="audio/mpeg" />
+   <itunes:duration>00:03:11</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>221</itunes:episode>
+  </item>
+  <item>
    <title>Pshat on Parshat Va'era: "Say His Name"</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -4631,18 +4645,18 @@
    <itunes:episode>226</itunes:episode>
   </item>
   <item>
-   <title>Electricity on Shabbat 52: a fascinating piece of meta halachic analysis</title>
+   <title>Women's Halacha Shiur: Borer 1: the foundations of melacha and the definition of Borer - selecting, sorting, or separating</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Electricity on Shabbat 52: a fascinating piece of meta halachic analysis&lt;/p&gt;</description>
-   <guid isPermaLink="false">c0f80cc4-80bd-4c51-bc83-3adde05b978c</guid>
-   <pubDate>Thu, 15 Jan 2026 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-01-15-electricity-on-shabbat-52-a-fascinating-piece-of-meta-halach-c0f80cc4.mp3" length="3066566" type="audio/mpeg" />
-   <itunes:duration>00:03:11</itunes:duration>
+   <description>&lt;p&gt;Women&amp;#39;s Halacha Shiur: Borer 1: the foundations of melacha and the definition of Borer - selecting, sorting, or separating&lt;/p&gt;</description>
+   <guid isPermaLink="false">00bb4ec2-9279-4d45-8cfa-80b4bf479060</guid>
+   <pubDate>Wed, 14 Jan 2026 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-01-14-women-s-halacha-shiur-borer-1-the-foundations-of-melacha-and-00bb4ec2.mp3" length="41885361" type="audio/mpeg" />
+   <itunes:duration>00:43:37</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
-   <itunes:episode>221</itunes:episode>
+   <itunes:episode>223</itunes:episode>
   </item>
   <item>
    <title>Tzurba: Ikkar vetafel #2</title>
@@ -4657,20 +4671,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>226</itunes:episode>
-  </item>
-  <item>
-   <title>Women's Halacha Shiur: Borer 1: the foundations of melacha and the definition of Borer - selecting, sorting, or separating</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Women&amp;#39;s Halacha Shiur: Borer 1: the foundations of melacha and the definition of Borer - selecting, sorting, or separating&lt;/p&gt;</description>
-   <guid isPermaLink="false">00bb4ec2-9279-4d45-8cfa-80b4bf479060</guid>
-   <pubDate>Wed, 14 Jan 2026 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-01-14-women-s-halacha-shiur-borer-1-the-foundations-of-melacha-and-00bb4ec2.mp3" length="41885361" type="audio/mpeg" />
-   <itunes:duration>00:43:37</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>223</itunes:episode>
   </item>
   <item>
    <title>Electricity on Shabbat 51</title>
@@ -4953,6 +4953,20 @@
    <itunes:episode>205</itunes:episode>
   </item>
   <item>
+   <title>Electricity on Shabbat 39: the difficulty in defining the parameters of boneh</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Electricity on Shabbat 39: the difficulty in defining the parameters of boneh&lt;/p&gt;</description>
+   <guid isPermaLink="false">a43001a5-4e67-41e7-9d08-8256d2be77c5</guid>
+   <pubDate>Fri, 19 Dec 2025 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-12-19-electricity-on-shabbat-39-the-difficulty-in-defining-the-par-a43001a5.mp3" length="3274710" type="audio/mpeg" />
+   <itunes:duration>00:03:24</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>204</itunes:episode>
+  </item>
+  <item>
    <title>Publicizing the miracle 3: the presence/ reality of Hashem &amp; an explanation of uva letzion &amp; why we "comfort" mourners</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -4967,18 +4981,18 @@
    <itunes:episode>102</itunes:episode>
   </item>
   <item>
-   <title>Electricity on Shabbat 39: the difficulty in defining the parameters of boneh</title>
+   <title>Electricity on Shabbat 38: the classic parameters of building</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Electricity on Shabbat 39: the difficulty in defining the parameters of boneh&lt;/p&gt;</description>
-   <guid isPermaLink="false">a43001a5-4e67-41e7-9d08-8256d2be77c5</guid>
-   <pubDate>Fri, 19 Dec 2025 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-12-19-electricity-on-shabbat-39-the-difficulty-in-defining-the-par-a43001a5.mp3" length="3274710" type="audio/mpeg" />
-   <itunes:duration>00:03:24</itunes:duration>
+   <description>&lt;p&gt;Electricity on Shabbat 38: the classic parameters of building&lt;/p&gt;</description>
+   <guid isPermaLink="false">9c089e65-1735-4460-9694-a65a7c1abad9</guid>
+   <pubDate>Thu, 18 Dec 2025 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-12-18-electricity-on-shabbat-38-the-classic-parameters-of-building-9c089e65.mp3" length="2911503" type="audio/mpeg" />
+   <itunes:duration>00:03:01</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
-   <itunes:episode>204</itunes:episode>
+   <itunes:episode>203</itunes:episode>
   </item>
   <item>
    <title>Pshat on Parshat Miketz: "The Key to Yosef and Shlomo's Wisdom: How to Listen Truly"</title>
@@ -4995,18 +5009,18 @@
    <itunes:episode>163</itunes:episode>
   </item>
   <item>
-   <title>Electricity on Shabbat 38: the classic parameters of building</title>
+   <title>Electricity on Shabbat 37: the 2nd opinion on electricity</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Electricity on Shabbat 38: the classic parameters of building&lt;/p&gt;</description>
-   <guid isPermaLink="false">9c089e65-1735-4460-9694-a65a7c1abad9</guid>
-   <pubDate>Thu, 18 Dec 2025 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-12-18-electricity-on-shabbat-38-the-classic-parameters-of-building-9c089e65.mp3" length="2911503" type="audio/mpeg" />
-   <itunes:duration>00:03:01</itunes:duration>
+   <description>&lt;p&gt;Electricity on Shabbat 37: the 2nd opinion on electricity&lt;/p&gt;</description>
+   <guid isPermaLink="false">7123b363-6167-4f46-a02f-de99d7fed976</guid>
+   <pubDate>Wed, 17 Dec 2025 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-12-17-electricity-on-shabbat-37-the-2nd-opinion-on-electricity-7123b363.mp3" length="3276382" type="audio/mpeg" />
+   <itunes:duration>00:03:24</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
-   <itunes:episode>203</itunes:episode>
+   <itunes:episode>201</itunes:episode>
   </item>
   <item>
    <title>Public Chanukah lighting 2: reasons to light in shul</title>
@@ -5021,20 +5035,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>5</itunes:season>
    <itunes:episode>101</itunes:episode>
-  </item>
-  <item>
-   <title>Electricity on Shabbat 37: the 2nd opinion on electricity</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Electricity on Shabbat 37: the 2nd opinion on electricity&lt;/p&gt;</description>
-   <guid isPermaLink="false">7123b363-6167-4f46-a02f-de99d7fed976</guid>
-   <pubDate>Wed, 17 Dec 2025 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-12-17-electricity-on-shabbat-37-the-2nd-opinion-on-electricity-7123b363.mp3" length="3276382" type="audio/mpeg" />
-   <itunes:duration>00:03:24</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>201</itunes:episode>
   </item>
   <item>
    <title>Electricity on Shabbat 36: conclusion on the spirit vs the law</title>
@@ -5079,6 +5079,20 @@
    <itunes:episode>99</itunes:episode>
   </item>
   <item>
+   <title>Electricity on Shabbat 35: the spirit of Shabbos - is electric</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Electricity on Shabbat 35: the spirit of Shabbos - is electric&lt;/p&gt;</description>
+   <guid isPermaLink="false">4b935665-8062-494f-9c63-00b618ce5ea1</guid>
+   <pubDate>Mon, 15 Dec 2025 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-12-15-electricity-on-shabbat-35-the-spirit-of-shabbos-is-electric-4b935665.mp3" length="4711653" type="audio/mpeg" />
+   <itunes:duration>00:04:54</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>199</itunes:episode>
+  </item>
+  <item>
    <title>Mezuzah 7 (Conclusion): Direction, Height, and Relation</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -5091,20 +5105,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>206</itunes:episode>
-  </item>
-  <item>
-   <title>Electricity on Shabbat 35: the spirit of Shabbos - is electric</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Electricity on Shabbat 35: the spirit of Shabbos - is electric&lt;/p&gt;</description>
-   <guid isPermaLink="false">4b935665-8062-494f-9c63-00b618ce5ea1</guid>
-   <pubDate>Mon, 15 Dec 2025 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-12-15-electricity-on-shabbat-35-the-spirit-of-shabbos-is-electric-4b935665.mp3" length="4711653" type="audio/mpeg" />
-   <itunes:duration>00:04:54</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>199</itunes:episode>
   </item>
   <item>
    <title>(Re-release) Lighting Chanuka candles 6</title>
@@ -5121,6 +5121,34 @@
    <itunes:episode>98</itunes:episode>
   </item>
   <item>
+   <title>Electricity on Shabbat 34</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Electricity on Shabbat 34&lt;/p&gt;</description>
+   <guid isPermaLink="false">082998fe-55e6-408e-9896-708963576222</guid>
+   <pubDate>Fri, 12 Dec 2025 13:00:02 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-12-12-electricity-on-shabbat-34-082998fe.mp3" length="3435206" type="audio/mpeg" />
+   <itunes:duration>00:03:34</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>198</itunes:episode>
+  </item>
+  <item>
+   <title>Pre-Chanuka Shiur: 8 Ways to Enrich Your Chanuka</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Pre-Chanuka Shiur: 8 Ways to Enrich Your Chanuka&lt;/p&gt;</description>
+   <guid isPermaLink="false">36b31d6f-2842-49e4-8fb4-93b527c9206a</guid>
+   <pubDate>Fri, 12 Dec 2025 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-12-12-pre-chanuka-shiur-8-ways-to-enrich-your-chanuka-36b31d6f.mp3" length="46233391" type="audio/mpeg" />
+   <itunes:duration>00:48:09</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>5</itunes:season>
+   <itunes:episode>97</itunes:episode>
+  </item>
+  <item>
    <title>(Re-release) Lighting Chanuka candles 5</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -5133,34 +5161,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>5</itunes:season>
    <itunes:episode>96</itunes:episode>
-  </item>
-  <item>
-   <title>Pre-Chanuka Shiur: 8 Ways to Enrich Your Chanuka</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Pre-Chanuka Shiur: 8 Ways to Enrich Your Chanuka&lt;/p&gt;</description>
-   <guid isPermaLink="false">36b31d6f-2842-49e4-8fb4-93b527c9206a</guid>
-   <pubDate>Fri, 12 Dec 2025 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-12-12-pre-chanuka-shiur-8-ways-to-enrich-your-chanuka-36b31d6f.mp3" length="46233391" type="audio/mpeg" />
-   <itunes:duration>00:48:09</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>5</itunes:season>
-   <itunes:episode>97</itunes:episode>
-  </item>
-  <item>
-   <title>Electricity on Shabbat 34</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Electricity on Shabbat 34&lt;/p&gt;</description>
-   <guid isPermaLink="false">082998fe-55e6-408e-9896-708963576222</guid>
-   <pubDate>Fri, 12 Dec 2025 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-12-12-electricity-on-shabbat-34-082998fe.mp3" length="3435206" type="audio/mpeg" />
-   <itunes:duration>00:03:34</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>198</itunes:episode>
   </item>
   <item>
    <title>Pshat on Parshat Vayeishev: Succession, Severance and the Crown all Rolled into One</title>
@@ -5177,6 +5177,20 @@
    <itunes:episode>162</itunes:episode>
   </item>
   <item>
+   <title>Electricity on Shabbat 33: the Chelkas Yaakov's Prescient Anticipation of the Amazon Automated Grocery Store</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Electricity on Shabbat 33: the Chelkas Yaakov&amp;#39;s prescient anticipation of the Amazon automated grocery store&lt;/p&gt;</description>
+   <guid isPermaLink="false">1ecb4ffb-0d38-43e3-9a42-5f1de7666d20</guid>
+   <pubDate>Thu, 11 Dec 2025 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-12-11-electricity-on-shabbat-33-the-chelkas-yaakov-s-prescient-ant-1ecb4ffb.mp3" length="4645198" type="audio/mpeg" />
+   <itunes:duration>00:04:50</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>195</itunes:episode>
+  </item>
+  <item>
    <title>(Re-release) Lighting Chanuka candles 4</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -5191,18 +5205,18 @@
    <itunes:episode>95</itunes:episode>
   </item>
   <item>
-   <title>Electricity on Shabbat 33: the Chelkas Yaakov's Prescient Anticipation of the Amazon Automated Grocery Store</title>
+   <title>Tzurba Marabanan: Bracha of Haeitz Shiur 5</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Electricity on Shabbat 33: the Chelkas Yaakov&amp;#39;s prescient anticipation of the Amazon automated grocery store&lt;/p&gt;</description>
-   <guid isPermaLink="false">1ecb4ffb-0d38-43e3-9a42-5f1de7666d20</guid>
-   <pubDate>Thu, 11 Dec 2025 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-12-11-electricity-on-shabbat-33-the-chelkas-yaakov-s-prescient-ant-1ecb4ffb.mp3" length="4645198" type="audio/mpeg" />
-   <itunes:duration>00:04:50</itunes:duration>
+   <description>&lt;p&gt;Tzurba Marabanan: Bracha of Haeitz Shiur 5&lt;/p&gt;</description>
+   <guid isPermaLink="false">e022a6af-4dc6-4496-b88b-ad2d09a858e7</guid>
+   <pubDate>Wed, 10 Dec 2025 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-12-10-tzurba-marabanan-bracha-of-haeitz-shiur-5-e022a6af.m4a" length="24105171" type="audio/mp4" />
+   <itunes:duration>00:24:50</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
-   <itunes:episode>195</itunes:episode>
+   <itunes:episode>189</itunes:episode>
   </item>
   <item>
    <title>(Re-release) Lighting Chanuka candles 3</title>
@@ -5219,18 +5233,18 @@
    <itunes:episode>94</itunes:episode>
   </item>
   <item>
-   <title>Tzurba Marabanan: Bracha of Haeitz Shiur 5</title>
+   <title>Electricity on Shabbat 32</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Tzurba Marabanan: Bracha of Haeitz Shiur 5&lt;/p&gt;</description>
-   <guid isPermaLink="false">e022a6af-4dc6-4496-b88b-ad2d09a858e7</guid>
-   <pubDate>Wed, 10 Dec 2025 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-12-10-tzurba-marabanan-bracha-of-haeitz-shiur-5-e022a6af.m4a" length="24105171" type="audio/mp4" />
-   <itunes:duration>00:24:50</itunes:duration>
+   <description>&lt;p&gt;Electricity on Shabbat 32&lt;/p&gt;</description>
+   <guid isPermaLink="false">f9db40d3-6ce1-426d-8b93-4a8300c409a0</guid>
+   <pubDate>Tue, 09 Dec 2025 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-12-09-electricity-on-shabbat-32-f9db40d3.mp3" length="3357048" type="audio/mpeg" />
+   <itunes:duration>00:03:29</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
-   <itunes:episode>189</itunes:episode>
+   <itunes:episode>194</itunes:episode>
   </item>
   <item>
    <title>(Re-release) Lighting Chanuka candles 2</title>
@@ -5245,20 +5259,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>5</itunes:season>
    <itunes:episode>93</itunes:episode>
-  </item>
-  <item>
-   <title>Electricity on Shabbat 32</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Electricity on Shabbat 32&lt;/p&gt;</description>
-   <guid isPermaLink="false">f9db40d3-6ce1-426d-8b93-4a8300c409a0</guid>
-   <pubDate>Tue, 09 Dec 2025 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-12-09-electricity-on-shabbat-32-f9db40d3.mp3" length="3357048" type="audio/mpeg" />
-   <itunes:duration>00:03:29</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>194</itunes:episode>
   </item>
   <item>
    <title>(Re-release) Lighting Chanuka candles 1</title>
@@ -5329,6 +5329,20 @@
    <itunes:episode>192</itunes:episode>
   </item>
   <item>
+   <title>Tzurba - Bracha of Haeitz 4</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Tzurba - Bracha of Haeitz 4&lt;/p&gt;</description>
+   <guid isPermaLink="false">b903992f-ccfc-4c24-a68f-3c0ee45ed999</guid>
+   <pubDate>Wed, 03 Dec 2025 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-12-03-tzurba-bracha-of-haeitz-4-b903992f.m4a" length="28816492" type="audio/mp4" />
+   <itunes:duration>00:29:41</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>179</itunes:episode>
+  </item>
+  <item>
    <title>Electricity on Shabbat 29: Rav Shlomo Zalman's Practically Inelegant Solution</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -5341,20 +5355,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>191</itunes:episode>
-  </item>
-  <item>
-   <title>Tzurba - Bracha of Haeitz 4</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Tzurba - Bracha of Haeitz 4&lt;/p&gt;</description>
-   <guid isPermaLink="false">b903992f-ccfc-4c24-a68f-3c0ee45ed999</guid>
-   <pubDate>Wed, 03 Dec 2025 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-12-03-tzurba-bracha-of-haeitz-4-b903992f.m4a" length="28816492" type="audio/mp4" />
-   <itunes:duration>00:29:41</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>179</itunes:episode>
   </item>
   <item>
    <title>Electricity on Shabbat 28: The Practical Conflict</title>
@@ -5427,6 +5427,20 @@
    <itunes:episode>184</itunes:episode>
   </item>
   <item>
+   <title>Tzurba - Bracha of Haeitz 3</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Tzurba - Bracha of Haeitz 3&lt;/p&gt;</description>
+   <guid isPermaLink="false">fb977945-b1fd-4cd6-99e8-0a6db70c2d4b</guid>
+   <pubDate>Wed, 26 Nov 2025 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-11-26-tzurba-bracha-of-haeitz-3-fb977945.m4a" length="27268146" type="audio/mp4" />
+   <itunes:duration>00:28:05</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>176</itunes:episode>
+  </item>
+  <item>
    <title>Electricity on Shabbat 24: the case against molid</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -5439,20 +5453,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>183</itunes:episode>
-  </item>
-  <item>
-   <title>Tzurba - Bracha of Haeitz 3</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Tzurba - Bracha of Haeitz 3&lt;/p&gt;</description>
-   <guid isPermaLink="false">fb977945-b1fd-4cd6-99e8-0a6db70c2d4b</guid>
-   <pubDate>Wed, 26 Nov 2025 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-11-26-tzurba-bracha-of-haeitz-3-fb977945.m4a" length="27268146" type="audio/mp4" />
-   <itunes:duration>00:28:05</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>176</itunes:episode>
   </item>
   <item>
    <title>Electricity on Shabbat 23: and analysis of creativity</title>
@@ -5553,6 +5553,20 @@
    <itunes:episode>172</itunes:episode>
   </item>
   <item>
+   <title>Tzurba - Bracha of Haeitz 2</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Tzurba - Bracha of Haeitz 2&lt;/p&gt;</description>
+   <guid isPermaLink="false">6adcfb3b-964e-45bb-997b-0baf3c42656f</guid>
+   <pubDate>Wed, 19 Nov 2025 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-11-19-tzurba-bracha-of-haeitz-2-6adcfb3b.m4a" length="27678593" type="audio/mp4" />
+   <itunes:duration>00:28:31</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>175</itunes:episode>
+  </item>
+  <item>
    <title>Electricity on Shabbat 18: The Zomet switch</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -5565,20 +5579,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>171</itunes:episode>
-  </item>
-  <item>
-   <title>Tzurba - Bracha of Haeitz 2</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Tzurba - Bracha of Haeitz 2&lt;/p&gt;</description>
-   <guid isPermaLink="false">6adcfb3b-964e-45bb-997b-0baf3c42656f</guid>
-   <pubDate>Wed, 19 Nov 2025 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-11-19-tzurba-bracha-of-haeitz-2-6adcfb3b.m4a" length="27678593" type="audio/mp4" />
-   <itunes:duration>00:28:31</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>175</itunes:episode>
   </item>
   <item>
    <title>Electricity on Shabbat 17</title>
@@ -5595,6 +5595,20 @@
    <itunes:episode>170</itunes:episode>
   </item>
   <item>
+   <title>Electricity on Shabbat 16</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Electricity on Shabbat 16&lt;/p&gt;</description>
+   <guid isPermaLink="false">cc5ea98a-c61c-4b8f-9326-a1b04c6c592e</guid>
+   <pubDate>Mon, 17 Nov 2025 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-11-17-electricity-on-shabbat-16-cc5ea98a.m4a" length="2947317" type="audio/mp4" />
+   <itunes:duration>00:02:59</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>169</itunes:episode>
+  </item>
+  <item>
    <title>Mezuzah 2</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -5607,20 +5621,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>178</itunes:episode>
-  </item>
-  <item>
-   <title>Electricity on Shabbat 16</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Electricity on Shabbat 16&lt;/p&gt;</description>
-   <guid isPermaLink="false">cc5ea98a-c61c-4b8f-9326-a1b04c6c592e</guid>
-   <pubDate>Mon, 17 Nov 2025 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-11-17-electricity-on-shabbat-16-cc5ea98a.m4a" length="2947317" type="audio/mp4" />
-   <itunes:duration>00:02:59</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>169</itunes:episode>
   </item>
   <item>
    <title>Electricity on Shabbat 15</title>
@@ -5665,6 +5665,20 @@
    <itunes:episode>166</itunes:episode>
   </item>
   <item>
+   <title>Electricity on Shabbat 12</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Electricity on Shabbat 12&lt;/p&gt;</description>
+   <guid isPermaLink="false">f0544873-1d84-4838-a91c-fbaf5bbddb4f</guid>
+   <pubDate>Wed, 12 Nov 2025 13:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-11-12-electricity-on-shabbat-12-f0544873.m4a" length="3199187" type="audio/mp4" />
+   <itunes:duration>00:03:14</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>165</itunes:episode>
+  </item>
+  <item>
    <title>Tzurba - Bracha of Haeitz 1</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -5677,20 +5691,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>174</itunes:episode>
-  </item>
-  <item>
-   <title>Electricity on Shabbat 12</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Electricity on Shabbat 12&lt;/p&gt;</description>
-   <guid isPermaLink="false">f0544873-1d84-4838-a91c-fbaf5bbddb4f</guid>
-   <pubDate>Wed, 12 Nov 2025 13:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-11-12-electricity-on-shabbat-12-f0544873.m4a" length="3199187" type="audio/mp4" />
-   <itunes:duration>00:03:14</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>165</itunes:episode>
   </item>
   <item>
    <title>Pshat on Parshat Vayera: "Seeing is Believing...and Fearing?</title>
@@ -7639,6 +7639,20 @@
    <itunes:episode>41</itunes:episode>
   </item>
   <item>
+   <title>17th Tammuz - Cheryl Wigod a''h Yahrtzeit shiur</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;17th Tammuz - Cheryl Wigod a&amp;#39;&amp;#39;h Yahrtzeit shiur&lt;/p&gt;</description>
+   <guid isPermaLink="false">91320c44-3fe6-4ac1-be2a-2af0bf4b7e47</guid>
+   <pubDate>Thu, 10 Jul 2025 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-07-10-17th-tammuz-cheryl-wigod-a-h-yahrtzeit-shiur-91320c44.m4a" length="23822057" type="audio/mp4" />
+   <itunes:duration>00:24:20</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>5</itunes:season>
+   <itunes:episode>81</itunes:episode>
+  </item>
+  <item>
    <title>Tzurba Brachot: Zimun 5</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -7651,20 +7665,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>143</itunes:episode>
-  </item>
-  <item>
-   <title>17th Tammuz - Cheryl Wigod a''h Yahrtzeit shiur</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;17th Tammuz - Cheryl Wigod a&amp;#39;&amp;#39;h Yahrtzeit shiur&lt;/p&gt;</description>
-   <guid isPermaLink="false">91320c44-3fe6-4ac1-be2a-2af0bf4b7e47</guid>
-   <pubDate>Thu, 10 Jul 2025 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-07-10-17th-tammuz-cheryl-wigod-a-h-yahrtzeit-shiur-91320c44.m4a" length="23822057" type="audio/mp4" />
-   <itunes:duration>00:24:20</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>5</itunes:season>
-   <itunes:episode>81</itunes:episode>
   </item>
   <item>
    <title>Tzurba Brachot: Zimun 4</title>
@@ -8255,6 +8255,34 @@
    <itunes:episode>79</itunes:episode>
   </item>
   <item>
+   <title>Tzurba Brachot: Zimun 2</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Tzurba Brachot: Zimun 2&lt;/p&gt;</description>
+   <guid isPermaLink="false">eb79794e-e031-422a-aefc-2b3239c43d73</guid>
+   <pubDate>Thu, 29 May 2025 12:00:02 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-29-tzurba-brachot-zimun-2-eb79794e.mp3" length="24980493" type="audio/mpeg" />
+   <itunes:duration>00:29:54</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>137</itunes:episode>
+  </item>
+  <item>
+   <title>Rav Soloveitchik on Bamidbar</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Rav Soloveitchik on Bamidbar&lt;/p&gt;</description>
+   <guid isPermaLink="false">25da1703-69db-4916-86a1-21a53a8da32c</guid>
+   <pubDate>Thu, 29 May 2025 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-29-rav-soloveitchik-on-bamidbar-25da1703.m4a" length="27720654" type="audio/mp4" />
+   <itunes:duration>00:28:19</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>136</itunes:episode>
+  </item>
+  <item>
    <title>Shavuot 6</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -8267,34 +8295,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>5</itunes:season>
    <itunes:episode>78</itunes:episode>
-  </item>
-  <item>
-   <title>Rav Soloveitchik on Bamidbar</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Rav Soloveitchik on Bamidbar&lt;/p&gt;</description>
-   <guid isPermaLink="false">25da1703-69db-4916-86a1-21a53a8da32c</guid>
-   <pubDate>Thu, 29 May 2025 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-29-rav-soloveitchik-on-bamidbar-25da1703.m4a" length="27720654" type="audio/mp4" />
-   <itunes:duration>00:28:19</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>136</itunes:episode>
-  </item>
-  <item>
-   <title>Tzurba Brachot: Zimun 2</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Tzurba Brachot: Zimun 2&lt;/p&gt;</description>
-   <guid isPermaLink="false">eb79794e-e031-422a-aefc-2b3239c43d73</guid>
-   <pubDate>Thu, 29 May 2025 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-29-tzurba-brachot-zimun-2-eb79794e.mp3" length="24980493" type="audio/mpeg" />
-   <itunes:duration>00:29:54</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>137</itunes:episode>
   </item>
   <item>
    <title>Shavuot 4</title>
@@ -8353,6 +8353,20 @@
    <itunes:episode>79</itunes:episode>
   </item>
   <item>
+   <title>Ramban on Bamidbar pt. 1</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Ramban on Bamidbar pt. 1&lt;/p&gt;</description>
+   <guid isPermaLink="false">0e664d13-9e70-465b-8c98-2639f9ad84bc</guid>
+   <pubDate>Tue, 27 May 2025 14:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-27-ramban-on-bamidbar-pt-1-0e664d13.m4a" length="8458853" type="audio/mp4" />
+   <itunes:duration>00:08:37</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>77</itunes:episode>
+  </item>
+  <item>
    <title>Ramban on Bamidbar pt. 2</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -8365,20 +8379,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>2</itunes:season>
    <itunes:episode>78</itunes:episode>
-  </item>
-  <item>
-   <title>Ramban on Bamidbar pt. 1</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Ramban on Bamidbar pt. 1&lt;/p&gt;</description>
-   <guid isPermaLink="false">0e664d13-9e70-465b-8c98-2639f9ad84bc</guid>
-   <pubDate>Tue, 27 May 2025 14:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-27-ramban-on-bamidbar-pt-1-0e664d13.m4a" length="8458853" type="audio/mp4" />
-   <itunes:duration>00:08:37</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>77</itunes:episode>
   </item>
   <item>
    <title>Tzurba Brachot 13</title>
@@ -8395,6 +8395,20 @@
    <itunes:episode>133</itunes:episode>
   </item>
   <item>
+   <title>Tzurba Brachot 12</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Tzurba Brachot 12&lt;/p&gt;</description>
+   <guid isPermaLink="false">35327974-9b35-47f0-b687-8e32b2955f83</guid>
+   <pubDate>Mon, 26 May 2025 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-26-tzurba-brachot-12-35327974.m4a" length="26202967" type="audio/mp4" />
+   <itunes:duration>00:27:00</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>132</itunes:episode>
+  </item>
+  <item>
    <title>Shavuot 3</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -8407,20 +8421,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>5</itunes:season>
    <itunes:episode>75</itunes:episode>
-  </item>
-  <item>
-   <title>Tzurba Brachot 12</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Tzurba Brachot 12&lt;/p&gt;</description>
-   <guid isPermaLink="false">35327974-9b35-47f0-b687-8e32b2955f83</guid>
-   <pubDate>Mon, 26 May 2025 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-26-tzurba-brachot-12-35327974.m4a" length="26202967" type="audio/mp4" />
-   <itunes:duration>00:27:00</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>132</itunes:episode>
   </item>
   <item>
    <title>Rav Hirsch on Bamidbar</title>
@@ -8437,6 +8437,20 @@
    <itunes:episode>34</itunes:episode>
   </item>
   <item>
+   <title>Tzurba Brachot 11</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Tzurba Brachot 11&lt;/p&gt;</description>
+   <guid isPermaLink="false">c2114c16-6783-4cc4-b8e4-d44288a8dd91</guid>
+   <pubDate>Sun, 25 May 2025 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-25-tzurba-brachot-11-c2114c16.m4a" length="33960799" type="audio/mp4" />
+   <itunes:duration>00:34:59</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>131</itunes:episode>
+  </item>
+  <item>
    <title>Shavuot 2</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -8449,20 +8463,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>5</itunes:season>
    <itunes:episode>74</itunes:episode>
-  </item>
-  <item>
-   <title>Tzurba Brachot 11</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Tzurba Brachot 11&lt;/p&gt;</description>
-   <guid isPermaLink="false">c2114c16-6783-4cc4-b8e4-d44288a8dd91</guid>
-   <pubDate>Sun, 25 May 2025 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-25-tzurba-brachot-11-c2114c16.m4a" length="33960799" type="audio/mp4" />
-   <itunes:duration>00:34:59</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>131</itunes:episode>
   </item>
   <item>
    <title>Tzurba Brachot 10</title>
@@ -8507,6 +8507,20 @@
    <itunes:episode>128</itunes:episode>
   </item>
   <item>
+   <title>Ramban on Behar</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Ramban on Behar&lt;/p&gt;</description>
+   <guid isPermaLink="false">f7a6bc2e-3b1a-43c5-8e13-ec4178c4676b</guid>
+   <pubDate>Tue, 20 May 2025 14:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-20-ramban-on-behar-f7a6bc2e.m4a" length="17338756" type="audio/mp4" />
+   <itunes:duration>00:17:42</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>75</itunes:episode>
+  </item>
+  <item>
    <title>Ramban on Bechukotai</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -8521,18 +8535,18 @@
    <itunes:episode>76</itunes:episode>
   </item>
   <item>
-   <title>Ramban on Behar</title>
+   <title>Tzurba Brachot 7</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Ramban on Behar&lt;/p&gt;</description>
-   <guid isPermaLink="false">f7a6bc2e-3b1a-43c5-8e13-ec4178c4676b</guid>
-   <pubDate>Tue, 20 May 2025 14:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-20-ramban-on-behar-f7a6bc2e.m4a" length="17338756" type="audio/mp4" />
-   <itunes:duration>00:17:42</itunes:duration>
+   <description>&lt;p&gt;Tzurba Brachot 7&lt;/p&gt;</description>
+   <guid isPermaLink="false">d5895932-4521-4fbb-8698-9dd78923b5ea</guid>
+   <pubDate>Tue, 20 May 2025 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-20-tzurba-brachot-7-d5895932.m4a" length="31948181" type="audio/mp4" />
+   <itunes:duration>00:32:55</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>75</itunes:episode>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>127</itunes:episode>
   </item>
   <item>
    <title>Shavuot 1</title>
@@ -8549,20 +8563,6 @@
    <itunes:episode>73</itunes:episode>
   </item>
   <item>
-   <title>Tzurba Brachot 7</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Tzurba Brachot 7&lt;/p&gt;</description>
-   <guid isPermaLink="false">d5895932-4521-4fbb-8698-9dd78923b5ea</guid>
-   <pubDate>Tue, 20 May 2025 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-20-tzurba-brachot-7-d5895932.m4a" length="31948181" type="audio/mp4" />
-   <itunes:duration>00:32:55</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>127</itunes:episode>
-  </item>
-  <item>
    <title>Lag Baomer 4</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -8577,6 +8577,20 @@
    <itunes:episode>72</itunes:episode>
   </item>
   <item>
+   <title>Tzurba Brachot 6</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Tzurba Brachot 6&lt;/p&gt;</description>
+   <guid isPermaLink="false">9a78fdea-36c2-47e4-8c32-32f0fa812a4e</guid>
+   <pubDate>Mon, 19 May 2025 21:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-19-tzurba-brachot-6-9a78fdea.m4a" length="30342183" type="audio/mp4" />
+   <itunes:duration>00:31:16</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>126</itunes:episode>
+  </item>
+  <item>
    <title>Lag Baomer 3</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -8589,20 +8603,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>5</itunes:season>
    <itunes:episode>71</itunes:episode>
-  </item>
-  <item>
-   <title>Tzurba Brachot 6</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Tzurba Brachot 6&lt;/p&gt;</description>
-   <guid isPermaLink="false">9a78fdea-36c2-47e4-8c32-32f0fa812a4e</guid>
-   <pubDate>Mon, 19 May 2025 21:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-19-tzurba-brachot-6-9a78fdea.m4a" length="30342183" type="audio/mp4" />
-   <itunes:duration>00:31:16</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>126</itunes:episode>
   </item>
   <item>
    <title>Rav Hirsch on Bechukotai</title>
@@ -8633,6 +8633,62 @@
    <itunes:episode>121</itunes:episode>
   </item>
   <item>
+   <title>Chalav Yisrael 2</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Chalav Yisrael 2&lt;/p&gt;</description>
+   <guid isPermaLink="false">152843a6-849f-403b-929b-518cd78416e0</guid>
+   <pubDate>Thu, 15 May 2025 12:00:04 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-15-chalav-yisrael-2-152843a6.m4a" length="4880173" type="audio/mp4" />
+   <itunes:duration>00:04:57</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>120</itunes:episode>
+  </item>
+  <item>
+   <title>Rav Soloveitchik on Acharei Mot Kedoshim</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Rav Soloveitchik on Acharei Mot Kedoshim&lt;/p&gt;</description>
+   <guid isPermaLink="false">7808c80b-1ea3-4b56-9c82-f6aabc674df8</guid>
+   <pubDate>Thu, 15 May 2025 12:00:03 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-15-rav-soloveitchik-on-acharei-mot-kedoshim-7808c80b.m4a" length="24702539" type="audio/mp4" />
+   <itunes:duration>00:25:14</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>134</itunes:episode>
+  </item>
+  <item>
+   <title>Rav Soloveitchik on Emor</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Rav Soloveitchik on Emor&lt;/p&gt;</description>
+   <guid isPermaLink="false">66aa70df-c166-481b-ba03-8df6fbb049a9</guid>
+   <pubDate>Thu, 15 May 2025 12:00:02 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-15-rav-soloveitchik-on-emor-66aa70df.m4a" length="29365290" type="audio/mp4" />
+   <itunes:duration>00:30:00</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>135</itunes:episode>
+  </item>
+  <item>
+   <title>Lag Baomer 1</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Lag Baomer 1&lt;/p&gt;</description>
+   <guid isPermaLink="false">f510ad1c-620f-490a-853f-adfaca9347b0</guid>
+   <pubDate>Thu, 15 May 2025 12:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-15-lag-baomer-1-f510ad1c.m4a" length="4275134" type="audio/mp4" />
+   <itunes:duration>00:04:20</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>5</itunes:season>
+   <itunes:episode>70</itunes:episode>
+  </item>
+  <item>
    <title>Lag Baomer 2</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -8645,62 +8701,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>5</itunes:season>
    <itunes:episode>69</itunes:episode>
-  </item>
-  <item>
-   <title>Lag Baomer 1</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Lag Baomer 1&lt;/p&gt;</description>
-   <guid isPermaLink="false">f510ad1c-620f-490a-853f-adfaca9347b0</guid>
-   <pubDate>Thu, 15 May 2025 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-15-lag-baomer-1-f510ad1c.m4a" length="4275134" type="audio/mp4" />
-   <itunes:duration>00:04:20</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>5</itunes:season>
-   <itunes:episode>70</itunes:episode>
-  </item>
-  <item>
-   <title>Rav Soloveitchik on Emor</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Rav Soloveitchik on Emor&lt;/p&gt;</description>
-   <guid isPermaLink="false">66aa70df-c166-481b-ba03-8df6fbb049a9</guid>
-   <pubDate>Thu, 15 May 2025 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-15-rav-soloveitchik-on-emor-66aa70df.m4a" length="29365290" type="audio/mp4" />
-   <itunes:duration>00:30:00</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>135</itunes:episode>
-  </item>
-  <item>
-   <title>Rav Soloveitchik on Acharei Mot Kedoshim</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Rav Soloveitchik on Acharei Mot Kedoshim&lt;/p&gt;</description>
-   <guid isPermaLink="false">7808c80b-1ea3-4b56-9c82-f6aabc674df8</guid>
-   <pubDate>Thu, 15 May 2025 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-15-rav-soloveitchik-on-acharei-mot-kedoshim-7808c80b.m4a" length="24702539" type="audio/mp4" />
-   <itunes:duration>00:25:14</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>134</itunes:episode>
-  </item>
-  <item>
-   <title>Chalav Yisrael 2</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Chalav Yisrael 2&lt;/p&gt;</description>
-   <guid isPermaLink="false">152843a6-849f-403b-929b-518cd78416e0</guid>
-   <pubDate>Thu, 15 May 2025 12:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-05-15-chalav-yisrael-2-152843a6.m4a" length="4880173" type="audio/mp4" />
-   <itunes:duration>00:04:57</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>1</itunes:season>
-   <itunes:episode>120</itunes:episode>
   </item>
   <item>
    <title>Pesach Sheni 1</title>
@@ -8997,6 +8997,20 @@
    <itunes:episode>109</itunes:episode>
   </item>
   <item>
+   <title>Ramban on Tazria-Metzora</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Ramban on Tazria-Metzora&lt;/p&gt;</description>
+   <guid isPermaLink="false">2f155562-45dd-4bcd-962c-04cf5c8f6679</guid>
+   <pubDate>Tue, 29 Apr 2025 14:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-04-29-ramban-on-tazria-metzora-2f155562.m4a" length="34937415" type="audio/mp4" />
+   <itunes:duration>00:35:43</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>69</itunes:episode>
+  </item>
+  <item>
    <title>Chadash and Yashan 2</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -9009,20 +9023,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>108</itunes:episode>
-  </item>
-  <item>
-   <title>Ramban on Tazria-Metzora</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Ramban on Tazria-Metzora&lt;/p&gt;</description>
-   <guid isPermaLink="false">2f155562-45dd-4bcd-962c-04cf5c8f6679</guid>
-   <pubDate>Tue, 29 Apr 2025 14:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-04-29-ramban-on-tazria-metzora-2f155562.m4a" length="34937415" type="audio/mp4" />
-   <itunes:duration>00:35:43</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>69</itunes:episode>
   </item>
   <item>
    <title>Chadash and Yashan Today 1</title>
@@ -9277,6 +9277,20 @@
    <itunes:episode>55</itunes:episode>
   </item>
   <item>
+   <title>Ramban on Tzav</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Ramban on Tzav&lt;/p&gt;</description>
+   <guid isPermaLink="false">4d8206f9-94ef-4582-a022-40894724c865</guid>
+   <pubDate>Tue, 08 Apr 2025 14:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-04-08-ramban-on-tzav-4d8206f9.m4a" length="26700093" type="audio/mp4" />
+   <itunes:duration>00:27:17</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>68</itunes:episode>
+  </item>
+  <item>
    <title>Kitniyot 1</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -9289,20 +9303,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>5</itunes:season>
    <itunes:episode>54</itunes:episode>
-  </item>
-  <item>
-   <title>Ramban on Tzav</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Ramban on Tzav&lt;/p&gt;</description>
-   <guid isPermaLink="false">4d8206f9-94ef-4582-a022-40894724c865</guid>
-   <pubDate>Tue, 08 Apr 2025 14:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-04-08-ramban-on-tzav-4d8206f9.m4a" length="26700093" type="audio/mp4" />
-   <itunes:duration>00:27:17</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>68</itunes:episode>
   </item>
   <item>
    <title>Medicine on Pesach 7</title>
@@ -9403,6 +9403,20 @@
    <itunes:episode>47</itunes:episode>
   </item>
   <item>
+   <title>Rav Hirsch on Tzav</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Episode 25 of the Rav Hirsch on Parsha series.&lt;/p&gt;</description>
+   <guid isPermaLink="false">048cfa8d-dc80-4502-b126-29adaa98e93d</guid>
+   <pubDate>Sun, 06 Apr 2025 14:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-04-06-rav-hirsch-on-tzav-048cfa8d.m4a" length="32579562" type="audio/mp4" />
+   <itunes:duration>00:33:18</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>25</itunes:episode>
+  </item>
+  <item>
    <title>Cleaning for Pesach - Misc</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -9415,20 +9429,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>5</itunes:season>
    <itunes:episode>46</itunes:episode>
-  </item>
-  <item>
-   <title>Rav Hirsch on Tzav</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Episode 25 of the Rav Hirsch on Parsha series.&lt;/p&gt;</description>
-   <guid isPermaLink="false">048cfa8d-dc80-4502-b126-29adaa98e93d</guid>
-   <pubDate>Sun, 06 Apr 2025 14:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-04-06-rav-hirsch-on-tzav-048cfa8d.m4a" length="32579562" type="audio/mp4" />
-   <itunes:duration>00:33:18</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>25</itunes:episode>
   </item>
   <item>
    <title>Cleaning for Pesach - Example</title>
@@ -9541,6 +9541,20 @@
    <itunes:episode>42</itunes:episode>
   </item>
   <item>
+   <title>Ramban on Vayikra</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Ramban on Vayikra&lt;/p&gt;</description>
+   <guid isPermaLink="false">8558651c-4220-4157-8127-d8f592f25259</guid>
+   <pubDate>Tue, 01 Apr 2025 14:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-04-01-ramban-on-vayikra-8558651c.m4a" length="30667828" type="audio/mp4" />
+   <itunes:duration>00:31:21</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>67</itunes:episode>
+  </item>
+  <item>
    <title>Cleaning for Pesach - Dishwashers 1</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -9553,20 +9567,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>5</itunes:season>
    <itunes:episode>41</itunes:episode>
-  </item>
-  <item>
-   <title>Ramban on Vayikra</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Ramban on Vayikra&lt;/p&gt;</description>
-   <guid isPermaLink="false">8558651c-4220-4157-8127-d8f592f25259</guid>
-   <pubDate>Tue, 01 Apr 2025 14:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-04-01-ramban-on-vayikra-8558651c.m4a" length="30667828" type="audio/mp4" />
-   <itunes:duration>00:31:21</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>67</itunes:episode>
   </item>
   <item>
    <title>Cleaning for Pesach - Grates</title>
@@ -9583,6 +9583,20 @@
    <itunes:episode>40</itunes:episode>
   </item>
   <item>
+   <title>Rav Hirsch on Vayikra</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Episode 24 of the Rav Hirsch on Parsha series.&lt;/p&gt;</description>
+   <guid isPermaLink="false">ea0659fb-8d6a-406c-88eb-7a926814499a</guid>
+   <pubDate>Sun, 30 Mar 2025 14:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-03-30-rav-hirsch-on-vayikra-ea0659fb.m4a" length="41842092" type="audio/mp4" />
+   <itunes:duration>00:42:46</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>24</itunes:episode>
+  </item>
+  <item>
    <title>Cleaning for Pesach 6</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -9595,20 +9609,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>5</itunes:season>
    <itunes:episode>39</itunes:episode>
-  </item>
-  <item>
-   <title>Rav Hirsch on Vayikra</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Episode 24 of the Rav Hirsch on Parsha series.&lt;/p&gt;</description>
-   <guid isPermaLink="false">ea0659fb-8d6a-406c-88eb-7a926814499a</guid>
-   <pubDate>Sun, 30 Mar 2025 14:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-03-30-rav-hirsch-on-vayikra-ea0659fb.m4a" length="41842092" type="audio/mp4" />
-   <itunes:duration>00:42:46</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>24</itunes:episode>
   </item>
   <item>
    <title>Cleaning for Pesach 5</title>
@@ -9821,6 +9821,20 @@
    <itunes:episode>26</itunes:episode>
   </item>
   <item>
+   <title>Pre-Pesach 15</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Pre-Pesach 15&lt;/p&gt;</description>
+   <guid isPermaLink="false">cfc54c8a-d837-42f4-8555-9d43ed0fc2a2</guid>
+   <pubDate>Mon, 17 Mar 2025 14:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-03-17-pre-pesach-15-cfc54c8a.m4a" length="4068249" type="audio/mp4" />
+   <itunes:duration>00:04:07</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>5</itunes:season>
+   <itunes:episode>25</itunes:episode>
+  </item>
+  <item>
    <title>Pre-Pesach 16</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -9835,18 +9849,32 @@
    <itunes:episode>24</itunes:episode>
   </item>
   <item>
-   <title>Pre-Pesach 15</title>
+   <title>Rav Hirsch on Vayakhel</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Pre-Pesach 15&lt;/p&gt;</description>
-   <guid isPermaLink="false">cfc54c8a-d837-42f4-8555-9d43ed0fc2a2</guid>
-   <pubDate>Mon, 17 Mar 2025 14:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-03-17-pre-pesach-15-cfc54c8a.m4a" length="4068249" type="audio/mp4" />
-   <itunes:duration>00:04:07</itunes:duration>
+   <description>&lt;p&gt;Episode 22 of the Rav Hirsch on Parsha series.&lt;/p&gt;</description>
+   <guid isPermaLink="false">e1373e1e-b994-45af-98d0-0165d765e786</guid>
+   <pubDate>Sun, 16 Mar 2025 14:00:02 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-03-16-rav-hirsch-on-vayakhel-e1373e1e.m4a" length="30803155" type="audio/mp4" />
+   <itunes:duration>00:31:29</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>22</itunes:episode>
+  </item>
+  <item>
+   <title>Pre-Pesach 13</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Pre-Pesach 13&lt;/p&gt;</description>
+   <guid isPermaLink="false">9cc52032-1dc2-4dba-b3b9-48ce4060d493</guid>
+   <pubDate>Sun, 16 Mar 2025 14:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-03-16-pre-pesach-13-9cc52032.m4a" length="3132643" type="audio/mp4" />
+   <itunes:duration>00:03:10</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>5</itunes:season>
-   <itunes:episode>25</itunes:episode>
+   <itunes:episode>23</itunes:episode>
   </item>
   <item>
    <title>Pre-Pesach 14</title>
@@ -9860,34 +9888,6 @@
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>5</itunes:season>
-   <itunes:episode>22</itunes:episode>
-  </item>
-  <item>
-   <title>Pre-Pesach 13</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Pre-Pesach 13&lt;/p&gt;</description>
-   <guid isPermaLink="false">9cc52032-1dc2-4dba-b3b9-48ce4060d493</guid>
-   <pubDate>Sun, 16 Mar 2025 14:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-03-16-pre-pesach-13-9cc52032.m4a" length="3132643" type="audio/mp4" />
-   <itunes:duration>00:03:10</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>5</itunes:season>
-   <itunes:episode>23</itunes:episode>
-  </item>
-  <item>
-   <title>Rav Hirsch on Vayakhel</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Episode 22 of the Rav Hirsch on Parsha series.&lt;/p&gt;</description>
-   <guid isPermaLink="false">e1373e1e-b994-45af-98d0-0165d765e786</guid>
-   <pubDate>Sun, 16 Mar 2025 14:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-03-16-rav-hirsch-on-vayakhel-e1373e1e.m4a" length="30803155" type="audio/mp4" />
-   <itunes:duration>00:31:29</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
    <itunes:episode>22</itunes:episode>
   </item>
   <item>
@@ -9933,6 +9933,20 @@
    <itunes:episode>19</itunes:episode>
   </item>
   <item>
+   <title>Pre-Pesach 9</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Pre-Pesach 9&lt;/p&gt;</description>
+   <guid isPermaLink="false">33962b16-caf2-4a0a-8b50-f286903a9abf</guid>
+   <pubDate>Thu, 13 Mar 2025 14:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-03-13-pre-pesach-9-33962b16.m4a" length="3125829" type="audio/mp4" />
+   <itunes:duration>00:03:09</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>5</itunes:season>
+   <itunes:episode>18</itunes:episode>
+  </item>
+  <item>
    <title>Rav Soloveitchik on Ki Tisa</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -9945,20 +9959,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>2</itunes:season>
    <itunes:episode>125</itunes:episode>
-  </item>
-  <item>
-   <title>Pre-Pesach 9</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Pre-Pesach 9&lt;/p&gt;</description>
-   <guid isPermaLink="false">33962b16-caf2-4a0a-8b50-f286903a9abf</guid>
-   <pubDate>Thu, 13 Mar 2025 14:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-03-13-pre-pesach-9-33962b16.m4a" length="3125829" type="audio/mp4" />
-   <itunes:duration>00:03:09</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>5</itunes:season>
-   <itunes:episode>18</itunes:episode>
   </item>
   <item>
    <title>Pre-Pesach 8</title>
@@ -9989,6 +9989,34 @@
    <itunes:episode>16</itunes:episode>
   </item>
   <item>
+   <title>Ramban on Ki Tisa, Vayak'hel, and Pekudei</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Ramban on Ki Tisa, Vayak'hel, and Pekudei&lt;/p&gt;</description>
+   <guid isPermaLink="false">0fa62c39-bb4f-4aad-a1b6-b7f66e295b9a</guid>
+   <pubDate>Tue, 11 Mar 2025 14:00:02 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-03-11-ramban-on-ki-tisa-vayak-hel-and-pekudei-0fa62c39.m4a" length="29001567" type="audio/mp4" />
+   <itunes:duration>00:29:38</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>66</itunes:episode>
+  </item>
+  <item>
+   <title>Pre-Pesach 5</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Pre-Pesach 5&lt;/p&gt;</description>
+   <guid isPermaLink="false">13069c63-b895-4f56-8c94-c8f0ffb9dbb0</guid>
+   <pubDate>Tue, 11 Mar 2025 14:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-03-11-pre-pesach-5-13069c63.m4a" length="3876106" type="audio/mp4" />
+   <itunes:duration>00:03:56</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>5</itunes:season>
+   <itunes:episode>15</itunes:episode>
+  </item>
+  <item>
    <title>Pre-Pesach 6</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -10001,34 +10029,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>5</itunes:season>
    <itunes:episode>14</itunes:episode>
-  </item>
-  <item>
-   <title>Pre-Pesach 5</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Pre-Pesach 5&lt;/p&gt;</description>
-   <guid isPermaLink="false">13069c63-b895-4f56-8c94-c8f0ffb9dbb0</guid>
-   <pubDate>Tue, 11 Mar 2025 14:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-03-11-pre-pesach-5-13069c63.m4a" length="3876106" type="audio/mp4" />
-   <itunes:duration>00:03:56</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>5</itunes:season>
-   <itunes:episode>15</itunes:episode>
-  </item>
-  <item>
-   <title>Ramban on Ki Tisa, Vayak'hel, and Pekudei</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Ramban on Ki Tisa, Vayak'hel, and Pekudei&lt;/p&gt;</description>
-   <guid isPermaLink="false">0fa62c39-bb4f-4aad-a1b6-b7f66e295b9a</guid>
-   <pubDate>Tue, 11 Mar 2025 14:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-03-11-ramban-on-ki-tisa-vayak-hel-and-pekudei-0fa62c39.m4a" length="29001567" type="audio/mp4" />
-   <itunes:duration>00:29:38</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>66</itunes:episode>
   </item>
   <item>
    <title>Pre-Pesach 4</title>
@@ -10213,6 +10213,20 @@
    <itunes:episode>5</itunes:episode>
   </item>
   <item>
+   <title>Ramban on Tetzaveh</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Ramban on Tetzaveh&lt;/p&gt;</description>
+   <guid isPermaLink="false">eba60645-25cb-4940-a9af-5d2c0590a84b</guid>
+   <pubDate>Tue, 04 Mar 2025 15:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-03-04-ramban-on-tetzaveh-eba60645.m4a" length="31755068" type="audio/mp4" />
+   <itunes:duration>00:32:27</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>65</itunes:episode>
+  </item>
+  <item>
    <title>The Chazan's Repetition 1</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -10225,20 +10239,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>4</itunes:season>
    <itunes:episode>79</itunes:episode>
-  </item>
-  <item>
-   <title>Ramban on Tetzaveh</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Ramban on Tetzaveh&lt;/p&gt;</description>
-   <guid isPermaLink="false">eba60645-25cb-4940-a9af-5d2c0590a84b</guid>
-   <pubDate>Tue, 04 Mar 2025 15:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-03-04-ramban-on-tetzaveh-eba60645.m4a" length="31755068" type="audio/mp4" />
-   <itunes:duration>00:32:27</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>65</itunes:episode>
   </item>
   <item>
    <title>5782 (2021) Pre-Purim 2 Why Joy</title>
@@ -10269,6 +10269,20 @@
    <itunes:episode>3</itunes:episode>
   </item>
   <item>
+   <title>Rav Hirsch on Tetzaveh</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Episode 20 of the Rav Hirsch on Parsha series.&lt;/p&gt;</description>
+   <guid isPermaLink="false">e9604f08-bd3e-4a0d-9ee3-b3a843bf5971</guid>
+   <pubDate>Sun, 02 Mar 2025 15:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-03-02-rav-hirsch-on-tetzaveh-e9604f08.m4a" length="34986190" type="audio/mp4" />
+   <itunes:duration>00:35:46</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>20</itunes:episode>
+  </item>
+  <item>
    <title>Tefila b_tzibbur 19</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -10281,20 +10295,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>4</itunes:season>
    <itunes:episode>78</itunes:episode>
-  </item>
-  <item>
-   <title>Rav Hirsch on Tetzaveh</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Episode 20 of the Rav Hirsch on Parsha series.&lt;/p&gt;</description>
-   <guid isPermaLink="false">e9604f08-bd3e-4a0d-9ee3-b3a843bf5971</guid>
-   <pubDate>Sun, 02 Mar 2025 15:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-03-02-rav-hirsch-on-tetzaveh-e9604f08.m4a" length="34986190" type="audio/mp4" />
-   <itunes:duration>00:35:46</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>20</itunes:episode>
   </item>
   <item>
    <title>Tefila b_tzibbur 18</title>
@@ -10353,6 +10353,20 @@
    <itunes:episode>75</itunes:episode>
   </item>
   <item>
+   <title>Ramban on Terumah</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Ramban on Terumah&lt;/p&gt;</description>
+   <guid isPermaLink="false">3b3bf564-7e11-4cd5-a1a1-6af0d0391d1e</guid>
+   <pubDate>Tue, 25 Feb 2025 15:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-02-25-ramban-on-terumah-3b3bf564.m4a" length="30101283" type="audio/mp4" />
+   <itunes:duration>00:30:46</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>64</itunes:episode>
+  </item>
+  <item>
    <title>Tefila b_tzibbur 15</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -10365,20 +10379,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>4</itunes:season>
    <itunes:episode>74</itunes:episode>
-  </item>
-  <item>
-   <title>Ramban on Terumah</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Ramban on Terumah&lt;/p&gt;</description>
-   <guid isPermaLink="false">3b3bf564-7e11-4cd5-a1a1-6af0d0391d1e</guid>
-   <pubDate>Tue, 25 Feb 2025 15:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-02-25-ramban-on-terumah-3b3bf564.m4a" length="30101283" type="audio/mp4" />
-   <itunes:duration>00:30:46</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>64</itunes:episode>
   </item>
   <item>
    <title>Tefila b_tzibbur 14</title>
@@ -10395,6 +10395,20 @@
    <itunes:episode>73</itunes:episode>
   </item>
   <item>
+   <title>Rav Hirsch on Teruma</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Episode 19 of the Rav Hirsch on Parsha series.&lt;/p&gt;</description>
+   <guid isPermaLink="false">b5bd99ab-4f12-4cd4-8985-31c93165d3d8</guid>
+   <pubDate>Sun, 23 Feb 2025 15:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-02-23-rav-hirsch-on-teruma-b5bd99ab.m4a" length="31844682" type="audio/mp4" />
+   <itunes:duration>00:32:33</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>19</itunes:episode>
+  </item>
+  <item>
    <title>Tefila b_tzibbur 13</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -10407,20 +10421,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>4</itunes:season>
    <itunes:episode>72</itunes:episode>
-  </item>
-  <item>
-   <title>Rav Hirsch on Teruma</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Episode 19 of the Rav Hirsch on Parsha series.&lt;/p&gt;</description>
-   <guid isPermaLink="false">b5bd99ab-4f12-4cd4-8985-31c93165d3d8</guid>
-   <pubDate>Sun, 23 Feb 2025 15:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-02-23-rav-hirsch-on-teruma-b5bd99ab.m4a" length="31844682" type="audio/mp4" />
-   <itunes:duration>00:32:33</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>19</itunes:episode>
   </item>
   <item>
    <title>Tefila b_tzibbur 12</title>
@@ -10563,6 +10563,20 @@
    <itunes:episode>80</itunes:episode>
   </item>
   <item>
+   <title>Rav Soloveitchik on Beshalach</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Rav Soloveitchik on Beshalach&lt;/p&gt;</description>
+   <guid isPermaLink="false">7ec28721-34d6-44ae-8802-ad0a09d66f53</guid>
+   <pubDate>Thu, 06 Feb 2025 15:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-02-06-rav-soloveitchik-on-beshalach-7ec28721.m4a" length="26057504" type="audio/mp4" />
+   <itunes:duration>00:26:37</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>123</itunes:episode>
+  </item>
+  <item>
    <title>Tzurba Brachot 4</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -10575,20 +10589,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>1</itunes:season>
    <itunes:episode>79</itunes:episode>
-  </item>
-  <item>
-   <title>Rav Soloveitchik on Beshalach</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Rav Soloveitchik on Beshalach&lt;/p&gt;</description>
-   <guid isPermaLink="false">7ec28721-34d6-44ae-8802-ad0a09d66f53</guid>
-   <pubDate>Thu, 06 Feb 2025 15:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-02-06-rav-soloveitchik-on-beshalach-7ec28721.m4a" length="26057504" type="audio/mp4" />
-   <itunes:duration>00:26:37</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>123</itunes:episode>
   </item>
   <item>
    <title>Tzurba Brachot 3</title>
@@ -10619,6 +10619,20 @@
    <itunes:episode>62</itunes:episode>
   </item>
   <item>
+   <title>Rav Hirsch on Beshalach</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Episode 16 of the Rav Hirsch on Parsha series.&lt;/p&gt;</description>
+   <guid isPermaLink="false">86a4c3b5-d82c-45d4-b3a0-7499081fdee3</guid>
+   <pubDate>Sun, 02 Feb 2025 15:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-02-02-rav-hirsch-on-beshalach-86a4c3b5.m4a" length="31684761" type="audio/mp4" />
+   <itunes:duration>00:32:23</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>16</itunes:episode>
+  </item>
+  <item>
    <title>Tefila b_tzibbur 8</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -10631,20 +10645,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>4</itunes:season>
    <itunes:episode>67</itunes:episode>
-  </item>
-  <item>
-   <title>Rav Hirsch on Beshalach</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Episode 16 of the Rav Hirsch on Parsha series.&lt;/p&gt;</description>
-   <guid isPermaLink="false">86a4c3b5-d82c-45d4-b3a0-7499081fdee3</guid>
-   <pubDate>Sun, 02 Feb 2025 15:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-02-02-rav-hirsch-on-beshalach-86a4c3b5.m4a" length="31684761" type="audio/mp4" />
-   <itunes:duration>00:32:23</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>16</itunes:episode>
   </item>
   <item>
    <title>Tefila b_tzibbur 7</title>
@@ -10703,6 +10703,20 @@
    <itunes:episode>64</itunes:episode>
   </item>
   <item>
+   <title>Ramban on Bo</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Ramban on Bo&lt;/p&gt;</description>
+   <guid isPermaLink="false">7d1f75aa-8c48-4ee9-9f27-c17bfac9eef3</guid>
+   <pubDate>Tue, 28 Jan 2025 15:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-01-28-ramban-on-bo-7d1f75aa.m4a" length="33616799" type="audio/mp4" />
+   <itunes:duration>00:34:22</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>61</itunes:episode>
+  </item>
+  <item>
    <title>Tefila b_tzibbur 4</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -10715,20 +10729,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>4</itunes:season>
    <itunes:episode>63</itunes:episode>
-  </item>
-  <item>
-   <title>Ramban on Bo</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Ramban on Bo&lt;/p&gt;</description>
-   <guid isPermaLink="false">7d1f75aa-8c48-4ee9-9f27-c17bfac9eef3</guid>
-   <pubDate>Tue, 28 Jan 2025 15:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-01-28-ramban-on-bo-7d1f75aa.m4a" length="33616799" type="audio/mp4" />
-   <itunes:duration>00:34:22</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>61</itunes:episode>
   </item>
   <item>
    <title>Tefila b_tzibbur 3</title>
@@ -10745,6 +10745,20 @@
    <itunes:episode>62</itunes:episode>
   </item>
   <item>
+   <title>Rav Hirsch on Bo</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Episode 15 of the Rav Hirsch on Parsha series.&lt;/p&gt;</description>
+   <guid isPermaLink="false">d7724a09-eef8-4f1e-a44c-6fd3c3b97ef1</guid>
+   <pubDate>Sun, 26 Jan 2025 15:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-01-26-rav-hirsch-on-bo-d7724a09.m4a" length="30181075" type="audio/mp4" />
+   <itunes:duration>00:30:51</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>15</itunes:episode>
+  </item>
+  <item>
    <title>Tefila b_tzibbur 2</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -10757,20 +10771,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>4</itunes:season>
    <itunes:episode>61</itunes:episode>
-  </item>
-  <item>
-   <title>Rav Hirsch on Bo</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Episode 15 of the Rav Hirsch on Parsha series.&lt;/p&gt;</description>
-   <guid isPermaLink="false">d7724a09-eef8-4f1e-a44c-6fd3c3b97ef1</guid>
-   <pubDate>Sun, 26 Jan 2025 15:00:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-01-26-rav-hirsch-on-bo-d7724a09.m4a" length="30181075" type="audio/mp4" />
-   <itunes:duration>00:30:51</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>15</itunes:episode>
   </item>
   <item>
    <title>Tefila b_tzibbur 1</title>
@@ -11165,6 +11165,20 @@
    <itunes:episode>31</itunes:episode>
   </item>
   <item>
+   <title>Rav Soloveitchik on Vayeishev</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Rav Soloveitchik on Vayeishev&lt;/p&gt;</description>
+   <guid isPermaLink="false">5963b60b-bfa0-46d0-9a35-dc9ffee27036</guid>
+   <pubDate>Mon, 06 Jan 2025 22:46:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-01-06-rav-soloveitchik-on-vayeishev-5963b60b.m4a" length="33685228" type="audio/mp4" />
+   <itunes:duration>00:34:26</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>115</itunes:episode>
+  </item>
+  <item>
    <title>Rav Soloveitchik on Miketz</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -11177,20 +11191,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>2</itunes:season>
    <itunes:episode>116</itunes:episode>
-  </item>
-  <item>
-   <title>Rav Soloveitchik on Vayeishev</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Rav Soloveitchik on Vayeishev&lt;/p&gt;</description>
-   <guid isPermaLink="false">5963b60b-bfa0-46d0-9a35-dc9ffee27036</guid>
-   <pubDate>Mon, 06 Jan 2025 22:46:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-01-06-rav-soloveitchik-on-vayeishev-5963b60b.m4a" length="33685228" type="audio/mp4" />
-   <itunes:duration>00:34:26</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>2</itunes:season>
-   <itunes:episode>115</itunes:episode>
   </item>
   <item>
    <title>Tzurba Brachot 2</title>
@@ -11389,6 +11389,20 @@
    <itunes:episode>32</itunes:episode>
   </item>
   <item>
+   <title>Pesukei d'zimra 6</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Pesukei d'zimra 6&lt;/p&gt;</description>
+   <guid isPermaLink="false">bc94b200-da23-4395-8f7e-beab5db6b938</guid>
+   <pubDate>Mon, 06 Jan 2025 11:25:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-01-06-pesukei-d-zimra-6-bc94b200.m4a" length="3811868" type="audio/mp4" />
+   <itunes:duration>00:03:52</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>4</itunes:season>
+   <itunes:episode>29</itunes:episode>
+  </item>
+  <item>
    <title>Pesukei d'zimra 7</title>
    <link>https://www.ahavatachim.org/</link>
    <itunes:author>Ahavat Achim</itunes:author>
@@ -11401,20 +11415,6 @@
    <itunes:episodeType>full</itunes:episodeType>
    <itunes:season>2</itunes:season>
    <itunes:episode>30</itunes:episode>
-  </item>
-  <item>
-   <title>Pesukei d'zimra 6</title>
-   <link>https://www.ahavatachim.org/</link>
-   <itunes:author>Ahavat Achim</itunes:author>
-   <description>&lt;p&gt;Pesukei d'zimra 6&lt;/p&gt;</description>
-   <guid isPermaLink="false">bc94b200-da23-4395-8f7e-beab5db6b938</guid>
-   <pubDate>Mon, 06 Jan 2025 11:25:00 +0000</pubDate>
-   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2025-01-06-pesukei-d-zimra-6-bc94b200.m4a" length="3811868" type="audio/mp4" />
-   <itunes:duration>00:03:52</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-   <itunes:season>4</itunes:season>
-   <itunes:episode>29</itunes:episode>
   </item>
   <item>
    <title>Pesukei d'zimra 5</title>
