@@ -6,7 +6,7 @@
   <link>https://www.sephardicteaneck.org</link>
   <language>en</language>
   <copyright>Rabbi Chaim Jachter</copyright>
-  <lastBuildDate>Fri, 18 Dec 2026 17:26:57 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 05:01:03 +0000</lastBuildDate>
   <atom:link href="https://rashi-to-go.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://rashi-to-go.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Chaim Jachter</itunes:author>
@@ -26,6 +26,19 @@
    <title>Rashi Highlight To Go</title>
    <link>https://www.sephardicteaneck.org</link>
   </image>
+  <item>
+   <title>Vayigash: הראה להם שהוא מהול?</title>
+   <link>https://www.sephardicteaneck.org</link>
+   <itunes:author>Rabbi Chaim Jachter</itunes:author>
+   <description>&lt;p&gt;הראה להם שהוא מהול?&lt;/p&gt;&lt;p&gt;Rabbi Jachter's new sefer, &lt;a href="https://www.amazon.com/dp/B0HVW8G9T1"&gt;Torat Chaim Dov: Shemot&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
+   <guid isPermaLink="false">b644c304-571f-40af-9685-84f1b5bbe209</guid>
+   <pubDate>Sun, 20 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://rashi-to-go.nudeltech-torah.workers.dev/ep/2026-12-20-vayigash-b644c304.mp3" length="279794" type="audio/mpeg" />
+   <itunes:duration>00:00:35</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://rashi-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
+  </item>
   <item>
    <title>Vayigash: הבאים מצרימה</title>
    <link>https://www.sephardicteaneck.org</link>
