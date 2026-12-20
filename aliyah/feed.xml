@@ -6,7 +6,7 @@
   <link>https://dailyaliyah.org</link>
   <language>en</language>
   <copyright>Rabbi Shlomo Ressler</copyright>
-  <lastBuildDate>Fri, 18 Dec 2026 17:04:01 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 05:04:32 +0000</lastBuildDate>
   <atom:link href="https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
@@ -27,6 +27,18 @@
    <link>https://dailyaliyah.org</link>
   </image>
   <item>
+   <title>Vayigash: 7th Aliyah</title>
+   <link>https://dailyaliyah.org</link>
+   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
+   <description>&lt;p&gt;As the famine devastates the entire land, Egyptians run out of money to buy food and grain from Yosef. They desperately offer their farmland and even themselves in exchange for food. We read that Yosef loyally collects and delivers the riches to Pharaoh’s house (47:14). What is the significance of the Torah’s pointing out that Yosef brought Pharaoh’s payments to him?&lt;br&gt;&lt;br&gt;The Ramban explains that Yosef did not secretly hoard anything for himself, maintaining the principles that initially helped him reach his position. Yosef’s integrity was especially notable because it was based on Torah values, a trait worthy of imitating.&lt;br&gt;&lt;br&gt;The text of the aliyah: https://tinyurl.com/y2ecrsy8&lt;/p&gt;</description>
+   <guid isPermaLink="false">021bf0fb-1f2e-411b-8f3d-340d1386e2c3</guid>
+   <pubDate>Fri, 18 Dec 2026 17:00:01 +0000</pubDate>
+   <enclosure url="https://daily-aliyah.nudeltech-torah.workers.dev/ep/2026-12-18-vayigash-7th-aliyah-021bf0fb.mp3" length="670955" type="audio/mpeg" />
+   <itunes:duration>00:01:24</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
    <title>Vayigash: 6th Aliyah</title>
    <link>https://dailyaliyah.org</link>
    <itunes:author>Rabbi Shlomo Ressler</itunes:author>
@@ -35,18 +47,6 @@
    <pubDate>Fri, 18 Dec 2026 17:00:00 +0000</pubDate>
    <enclosure url="https://daily-aliyah.nudeltech-torah.workers.dev/ep/2026-12-18-vayigash-6th-aliyah-424a2710.mp3" length="660297" type="audio/mpeg" />
    <itunes:duration>00:01:22</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Vayigash: 7th Aliyah</title>
-   <link>https://dailyaliyah.org</link>
-   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
-   <description>&lt;p&gt;As the famine devastates the entire land, Egyptians run out of money to buy food and grain from Yosef. They desperately offer their farmland and even themselves in exchange for food. We read that Yosef loyally collects and delivers the riches to Pharaoh’s house (47:14). What is the significance of the Torah’s pointing out that Yosef brought Pharaoh’s payments to him?&lt;br&gt;&lt;br&gt;The Ramban explains that Yosef did not secretly hoard anything for himself, maintaining the principles that initially helped him reach his position. Yosef’s integrity was especially notable because it was based on Torah values, a trait worthy of imitating.&lt;br&gt;&lt;br&gt;The text of the aliyah: https://tinyurl.com/y2ecrsy8&lt;/p&gt;</description>
-   <guid isPermaLink="false">021bf0fb-1f2e-411b-8f3d-340d1386e2c3</guid>
-   <pubDate>Fri, 18 Dec 2026 17:00:00 +0000</pubDate>
-   <enclosure url="https://daily-aliyah.nudeltech-torah.workers.dev/ep/2026-12-18-vayigash-7th-aliyah-021bf0fb.mp3" length="670955" type="audio/mpeg" />
-   <itunes:duration>00:01:24</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
