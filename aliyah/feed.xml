@@ -6,7 +6,7 @@
   <link>https://dailyaliyah.org</link>
   <language>en</language>
   <copyright>Rabbi Shlomo Ressler</copyright>
-  <lastBuildDate>Sun, 20 Dec 2026 05:04:32 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 17:04:01 +0000</lastBuildDate>
   <atom:link href="https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
@@ -26,6 +26,18 @@
    <title>Daily Aliyah</title>
    <link>https://dailyaliyah.org</link>
   </image>
+  <item>
+   <title>Vayechi: 1st Aliyah</title>
+   <link>https://dailyaliyah.org</link>
+   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
+   <description>&lt;p&gt;When Yaakov senses that his end is near, he summons Yosef and makes him swear to bury him in Israel, after which “Yaakov then prostrated himself at the head of the bed” (47:31). Rashi explains that Yaakov prostrated himself in gratitude that all his children were righteous. But what prompted Yaakov to feel this so powerfully at that moment?&lt;br&gt;&lt;br&gt;Rabbi Shimon Schwab suggests that Yosef was so profoundly modest about his righteousness that even his own father was unaware of the depth of his spiritual life. Yet when Yosef invoked God’s Name while taking the oath, the commentators note that his entire body trembled. In that instant, Yaakov caught a rare glimpse of Yosef’s inner world—his awe of Heaven, his sincerity, his quiet greatness—and he immediately bowed in gratitude to God.&lt;br&gt;&lt;br&gt;True refinement does not clamor for attention. It reveals itself only in moments of truth, when no performance is needed. Yosef teaches us that the most enduring greatness is not what others see every day, but what surfaces naturally when it matters most.&lt;br&gt;&lt;br&gt;The text of the aliyah: https://tinyurl.com/2nks344a&lt;/p&gt;</description>
+   <guid isPermaLink="false">bc0f003b-493f-4ab8-89ba-2bbf61e37fb7</guid>
+   <pubDate>Sun, 20 Dec 2026 17:00:00 +0000</pubDate>
+   <enclosure url="https://daily-aliyah.nudeltech-torah.workers.dev/ep/2026-12-20-vayechi-1st-aliyah-bc0f003b.mp3" length="573987" type="audio/mpeg" />
+   <itunes:duration>00:01:12</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Vayigash: 7th Aliyah</title>
    <link>https://dailyaliyah.org</link>
