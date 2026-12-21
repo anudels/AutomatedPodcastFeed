@@ -6,7 +6,7 @@
   <link>https://www.sephardicteaneck.org</link>
   <language>en</language>
   <copyright>Rabbi Chaim Jachter</copyright>
-  <lastBuildDate>Sun, 20 Dec 2026 05:06:02 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 05:01:02 +0000</lastBuildDate>
   <atom:link href="https://rashi-to-go.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://rashi-to-go.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Chaim Jachter</itunes:author>
@@ -26,6 +26,19 @@
    <title>Rashi Highlight To Go</title>
    <link>https://www.sephardicteaneck.org</link>
   </image>
+  <item>
+   <title>Vayechi: Yaakov Avinu’s love for Eretz Yisrael</title>
+   <link>https://www.sephardicteaneck.org</link>
+   <itunes:author>Rabbi Chaim Jachter</itunes:author>
+   <description>&lt;p&gt;Yaakov Avinu’s love for Eretz Yisrael&lt;/p&gt;&lt;p&gt;Rabbi Jachter's new sefer, &lt;a href="https://www.amazon.com/dp/B0HVW8G9T1"&gt;Torat Chaim Dov: Shemot&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
+   <guid isPermaLink="false">8b1bee50-b62c-4124-9602-19aa61f30dbf</guid>
+   <pubDate>Mon, 21 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://rashi-to-go.nudeltech-torah.workers.dev/ep/2026-12-21-vayechi-yaakov-avinu-s-love-for-eretz-yisrael-8b1bee50.mp3" length="209193" type="audio/mpeg" />
+   <itunes:duration>00:00:26</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://rashi-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
+  </item>
   <item>
    <title>Vayigash: הראה להם שהוא מהול?</title>
    <link>https://www.sephardicteaneck.org</link>
