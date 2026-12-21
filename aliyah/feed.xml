@@ -6,7 +6,7 @@
   <link>https://dailyaliyah.org</link>
   <language>en</language>
   <copyright>Rabbi Shlomo Ressler</copyright>
-  <lastBuildDate>Sun, 20 Dec 2026 17:04:01 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 17:04:01 +0000</lastBuildDate>
   <atom:link href="https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
@@ -26,6 +26,18 @@
    <title>Daily Aliyah</title>
    <link>https://dailyaliyah.org</link>
   </image>
+  <item>
+   <title>Vayechi: 2nd Aliyah</title>
+   <link>https://dailyaliyah.org</link>
+   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
+   <description>&lt;p&gt;Yaakov blesses his children and grandchildren, including the famous “Ha’malach Ha’goel” berachah (blessing) for Yosef’s two children, Ephraim and Menasheh, to be protected (48:15–16). Curiously, Yaakov’s berachah starts by acknowledging the God of his father and grandfather, but the blessing itself is for the angel that protected Yaakov to protect the children. Why would Yaakov’s blessing call for an angel to protect the children when God’s protection would presumably be preferable?&lt;br&gt;&lt;br&gt;The Limudei Nissan (Rav Nissan Alpert) explains that while God’s intervention typically involves open miracles, the children headed to exile would benefit from subtle influence. Throughout Yaakov’s life, he struggled with Eisav, Lavan, Dinah, Yosef, and others. While each circumstance’s resolution was positive, achieving that fruitful result often seemed stressful and traumatic.&lt;br&gt;&lt;br&gt;Seeing God’s indirect influence in our lives requires patience and focus on the silver lining that can sometimes be hiding in difficult situations. It could also be why the blessing itself is for us to multiply like fish—we are to grow naturally, with hidden guidance from conduits of God, namely angels, nature, and the world around us. If we recognize the positives in our lives, we will merit a life filled with personal and communal redemption.&lt;br&gt;&lt;br&gt;The text of the aliyah: https://tinyurl.com/2p9k2w2b&lt;/p&gt;</description>
+   <guid isPermaLink="false">476d0705-ff8a-4259-a4ab-1acd619832dc</guid>
+   <pubDate>Mon, 21 Dec 2026 17:00:00 +0000</pubDate>
+   <enclosure url="https://daily-aliyah.nudeltech-torah.workers.dev/ep/2026-12-21-vayechi-2nd-aliyah-476d0705.mp3" length="747650" type="audio/mpeg" />
+   <itunes:duration>00:01:33</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Vayechi: 1st Aliyah</title>
    <link>https://dailyaliyah.org</link>
