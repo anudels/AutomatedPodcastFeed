@@ -6,7 +6,7 @@
   <link>https://dailyaliyah.org</link>
   <language>en</language>
   <copyright>Rabbi Shlomo Ressler</copyright>
-  <lastBuildDate>Mon, 21 Dec 2026 17:04:01 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 17:04:01 +0000</lastBuildDate>
   <atom:link href="https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
@@ -26,6 +26,18 @@
    <title>Daily Aliyah</title>
    <link>https://dailyaliyah.org</link>
   </image>
+  <item>
+   <title>Vayechi: 3rd Aliyah</title>
+   <link>https://dailyaliyah.org</link>
+   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
+   <description>&lt;p&gt;Parashas Vayechi contains many blessings that Yaakov bestowed on his family, a few of which are widely used today. One of the popular ones is, “May God make you like Ephraim and Menasheh” (48:20), ironically given to Ephraim and Menasheh. What makes Ephraim and Menasheh special? Furthermore, Yaakov crossed his arms when blessing them, such that the younger one (Ephraim) got Yaakov’s right hand while his left hand rested on the older one (Menasheh). After having experienced sibling jealousy with his own brother Eisav and the brothers’ jealousy of Yosef, one would think that Yaakov would be sensitive about showing favoritism toward a younger sibling. Why would he risk creating more sibling resentment?&lt;br&gt;&lt;br&gt;The answer lies in the timing of this blessing. Yaakov places his crossed hands on Ephraim and Menasheh (48:14), blesses them (48:15–16), Yosef tries to correct Yaakov (48:18), Yaakov refuses (48:19), and then Yaakov blesses his grandchildren. As the B’nei Yissaschar explains, the fact that the two brothers accepted their fate without complaint or harboring any ill feelings in the future is what made them great—and is the reason why it is the very blessing that we bestow on our children today. Accepting our roles without letting jealousy or ego get in the way is a true blessing, not just for our own well-being, but for our family and community as well.&lt;br&gt;&lt;br&gt;The text of the aliyah: https://tinyurl.com/32m3596y&lt;/p&gt;</description>
+   <guid isPermaLink="false">c95f92c7-ca9a-4686-9df3-9955a5913bdd</guid>
+   <pubDate>Tue, 22 Dec 2026 17:00:00 +0000</pubDate>
+   <enclosure url="https://daily-aliyah.nudeltech-torah.workers.dev/ep/2026-12-22-vayechi-3rd-aliyah-c95f92c7.mp3" length="780041" type="audio/mpeg" />
+   <itunes:duration>00:01:37</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Vayechi: 2nd Aliyah</title>
    <link>https://dailyaliyah.org</link>
