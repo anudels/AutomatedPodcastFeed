@@ -6,7 +6,7 @@
   <link>https://dailyaliyah.org</link>
   <language>en</language>
   <copyright>Rabbi Shlomo Ressler</copyright>
-  <lastBuildDate>Tue, 22 Dec 2026 17:04:01 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 17:04:01 +0000</lastBuildDate>
   <atom:link href="https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
@@ -26,6 +26,18 @@
    <title>Daily Aliyah</title>
    <link>https://dailyaliyah.org</link>
   </image>
+  <item>
+   <title>Vayechi: 4th Aliyah</title>
+   <link>https://dailyaliyah.org</link>
+   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
+   <description>&lt;p&gt;As Yaakov feels that his time on earth is nearing an end, he calls for his children to bless them. Yaakov’s blessing to Yehudah is the longest, spanning five pesukim, and mostly acknowledges Yehudah as the leader (49:8–12). Among the blessings Yehudah receives is that he will be “white toothed from milk” (49:12). Rabbi Yochanan Zweig asks why having white teeth is a blessing, especially for a future leader.&lt;br&gt;&lt;br&gt;Rabbi Zweig explains that white teeth represent the smiles that permeate our interactions with others. Yaakov gives Yehudah the blessing that his smiles toward family, friends, work, and community be genuine. Our smiles affect those around us, and even when we are having a bad stretch in life—whether it be a moment or longer—a gesture as small as a smile can change someone’s world or orientation toward it. Yaakov’s blessings to Yehudah are that he (and we) uplift each other whenever and however we can.&lt;br&gt;&lt;br&gt;The text of the aliyah: https://tinyurl.com/yjnx88bx&lt;/p&gt;</description>
+   <guid isPermaLink="false">9976af29-ac51-4f48-895b-dc7cafefe904</guid>
+   <pubDate>Wed, 23 Dec 2026 17:00:00 +0000</pubDate>
+   <enclosure url="https://daily-aliyah.nudeltech-torah.workers.dev/ep/2026-12-23-vayechi-4th-aliyah-9976af29.mp3" length="586317" type="audio/mpeg" />
+   <itunes:duration>00:01:13</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Vayechi: 3rd Aliyah</title>
    <link>https://dailyaliyah.org</link>
