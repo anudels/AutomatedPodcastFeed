@@ -6,7 +6,7 @@
   <link>https://www.sephardicteaneck.org</link>
   <language>en</language>
   <copyright>Rabbi Chaim Jachter</copyright>
-  <lastBuildDate>Wed, 23 Dec 2026 05:03:02 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 05:03:02 +0000</lastBuildDate>
   <atom:link href="https://halacha-to-go.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://halacha-to-go.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Chaim Jachter</itunes:author>
@@ -26,6 +26,19 @@
    <title>R' Jachter Halacha To Go</title>
    <link>https://www.sephardicteaneck.org</link>
   </image>
+  <item>
+   <title>December 25 questions</title>
+   <link>https://www.sephardicteaneck.org</link>
+   <itunes:author>Rabbi Chaim Jachter</itunes:author>
+   <description>&lt;p&gt;December 25 questions&lt;/p&gt;&lt;p&gt;Rabbi Jachter's new sefer, &lt;a href="https://www.amazon.com/dp/B0HVW8G9T1"&gt;Torat Chaim Dov: Shemot&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
+   <guid isPermaLink="false">feff06ea-ff4a-42d9-a448-0d6c5b06091c</guid>
+   <pubDate>Thu, 24 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2026-12-24-december-25-questions-feff06ea.mp3" length="467003" type="audio/mpeg" />
+   <itunes:duration>00:00:58</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
+  </item>
   <item>
    <title>Pancakes might be pat habaah bkisnin!</title>
    <link>https://www.sephardicteaneck.org</link>
