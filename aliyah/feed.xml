@@ -6,7 +6,7 @@
   <link>https://dailyaliyah.org</link>
   <language>en</language>
   <copyright>Rabbi Shlomo Ressler</copyright>
-  <lastBuildDate>Wed, 23 Dec 2026 17:04:01 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 17:04:02 +0000</lastBuildDate>
   <atom:link href="https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
@@ -26,6 +26,18 @@
    <title>Daily Aliyah</title>
    <link>https://dailyaliyah.org</link>
   </image>
+  <item>
+   <title>Vayechi: 5th Aliyah</title>
+   <link>https://dailyaliyah.org</link>
+   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
+   <description>&lt;p&gt;After Yaakov dies, Yosef’s brothers fear that his anger toward them will make him seek retribution for their selling him years before. They fabricate a story that Yaakov instructed Yosef to forgive them (50:16–17). What prompts their fear if none of Yosef’s actions indicated that he continued to harbor ill will?&lt;br&gt;&lt;br&gt;The Targum Yonasan ben Uziel offers insight into what prompted the brothers’ fears. Whenever the family ate together, Yaakov insisted that Yosef sit at the head, so he agreed out of respect for his father’s wishes. However, now that Yaakov had passed away, Yosef no longer considered it appropriate to sit at the head of the table when his older brothers were present. Yosef’s reluctance to continue as their “leader” was disquieting to his brothers—as they thought he was bearing unresolved anger toward them—but it’s clear that the motive for his actions was righteous. As the brothers adjust to a life without their father, explicit expressions of sentiments would have easily clarified potential misunderstandings, a lesson we can all internalize.&lt;br&gt;&lt;br&gt;The text of the aliyah: https://tinyurl.com/5n72mrs8&lt;/p&gt;</description>
+   <guid isPermaLink="false">89834a52-1fd2-4149-afcb-2a22a638251f</guid>
+   <pubDate>Thu, 24 Dec 2026 17:00:00 +0000</pubDate>
+   <enclosure url="https://daily-aliyah.nudeltech-torah.workers.dev/ep/2026-12-24-vayechi-5th-aliyah-89834a52.mp3" length="642324" type="audio/mpeg" />
+   <itunes:duration>00:01:20</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Vayechi: 4th Aliyah</title>
    <link>https://dailyaliyah.org</link>
