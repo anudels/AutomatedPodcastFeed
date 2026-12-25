@@ -6,7 +6,7 @@
   <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
   <language>en</language>
   <copyright>Rabbi Bergstein</copyright>
-  <lastBuildDate>Thu, 24 Dec 2026 05:02:01 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 05:02:01 +0000</lastBuildDate>
   <atom:link href="https://anshei.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://anshei.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Bergstein</itunes:author>
@@ -26,6 +26,20 @@
    <title>Torah Classes @ Anshei Lubavitch Fair Lawn with Rabbi Bergstein</title>
    <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
   </image>
+  <item>
+   <title>Chassidus: Despite the disparity between the human intellect and the highest level of known divine intellect</title>
+   <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
+   <itunes:author>Rabbi Bergstein</itunes:author>
+   <description>&lt;p&gt;Despite the disparity between the human intellect and the highest level of known divine intellect, both are regarded equally by the Infinite One.&lt;/p&gt;</description>
+   <guid isPermaLink="false">12ad31d1-6582-4a7f-865a-9edfb1677d72</guid>
+   <pubDate>Fri, 25 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://anshei.nudeltech-torah.workers.dev/ep/2026-12-25-chassidus-despite-the-disparity-between-the-human-intellect--12ad31d1.mp3" length="10367952" type="audio/mpeg" />
+   <itunes:duration>00:21:36</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>28</itunes:episode>
+  </item>
   <item>
    <title>Chassidus: The emergence of intellect from that which is above it can be described as a creation “from…</title>
    <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
