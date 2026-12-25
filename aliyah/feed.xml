@@ -6,7 +6,7 @@
   <link>https://dailyaliyah.org</link>
   <language>en</language>
   <copyright>Rabbi Shlomo Ressler</copyright>
-  <lastBuildDate>Thu, 24 Dec 2026 17:04:02 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 17:04:02 +0000</lastBuildDate>
   <atom:link href="https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
@@ -26,6 +26,30 @@
    <title>Daily Aliyah</title>
    <link>https://dailyaliyah.org</link>
   </image>
+  <item>
+   <title>Vayechi: 7th Aliyah</title>
+   <link>https://dailyaliyah.org</link>
+   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
+   <description>&lt;p&gt;Our parashah and the book of Bereishis conclude with Yosef&amp;#x27;s death. We are told that he was embalmed, not buried, and placed in a box in Egypt, with a promise to one day be buried with his forefathers (50:26). How is this state of limbo a fitting end to Yosef&amp;#x27;s story?&lt;br&gt;&lt;br&gt;Rabbi Mordechai Kamenetzky explains that Yosef knew the troubles that would befall his family and the Jewish people and declared that as long as his people were to be exiled in Egypt, he, too, would remain in exile. This act of solidarity was meant to inspire hope as he waited with his family and looked forward to leaving with them for the Promised Land. When facing troubles and challenges, focusing on a resolution gives us hope and enables us to persevere through the darkest times.&lt;br&gt;&lt;br&gt;The text of the aliyah: https://tinyurl.com/yjt5a34h&lt;/p&gt;</description>
+   <guid isPermaLink="false">08e5c08a-10ce-4f4e-a1f7-f5338cbdcea6</guid>
+   <pubDate>Fri, 25 Dec 2026 17:00:01 +0000</pubDate>
+   <enclosure url="https://daily-aliyah.nudeltech-torah.workers.dev/ep/2026-12-25-vayechi-7th-aliyah-08e5c08a.mp3" length="760397" type="audio/mpeg" />
+   <itunes:duration>00:01:35</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Vayechi: 6th Aliyah</title>
+   <link>https://dailyaliyah.org</link>
+   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
+   <description>&lt;p&gt;After Yaakov passes away, Yosef’s brothers fear revenge for what they did to him. Yosef reassures them that what happened was all part of God’s plan, “In order to do like this day, to keep the people alive” (50:20). “Like this day” doesn’t seem to fit into Yosef’s sentence; what do those few words add to his point?&lt;br&gt;&lt;br&gt;The Be’er Moshe suggests that “like this day” alludes to Yosef being tempted by Potiphar’s wife because the Torah used a similar phrase to describe Yosef’s situation. Yosef reassures his brothers that their actions resulted in saving many lives and were part of a greater plan.&lt;br&gt;&lt;br&gt;One could suggest a deeper connection between the repeated phrase and difficult situations: One way to overcome challenges is to be in the present moment (alluded to by the term “like this day”), embrace the circumstance, and do the best we can within the parameters we’re given. This approach is what enabled Yosef to overcome his temptations with Potiphar’s wife, is what made him an exceptional leader, and is how he imparted this message to his brothers and us.&lt;br&gt;&lt;br&gt;The text of the aliyah: https://tinyurl.com/3xdkx3ew&lt;/p&gt;</description>
+   <guid isPermaLink="false">73f8a692-a2c3-4ca2-9c9e-99d2fb0bc663</guid>
+   <pubDate>Fri, 25 Dec 2026 17:00:00 +0000</pubDate>
+   <enclosure url="https://daily-aliyah.nudeltech-torah.workers.dev/ep/2026-12-25-vayechi-6th-aliyah-73f8a692.mp3" length="692688" type="audio/mpeg" />
+   <itunes:duration>00:01:27</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Vayechi: 5th Aliyah</title>
    <link>https://dailyaliyah.org</link>
