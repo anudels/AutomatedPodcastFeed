@@ -6,7 +6,7 @@
   <link>https://www.sephardicteaneck.org</link>
   <language>en</language>
   <copyright>Rabbi Chaim Jachter</copyright>
-  <lastBuildDate>Fri, 25 Dec 2026 05:03:02 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 17:03:02 +0000</lastBuildDate>
   <atom:link href="https://halacha-to-go.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://halacha-to-go.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Chaim Jachter</itunes:author>
@@ -26,6 +26,19 @@
    <title>R' Jachter Halacha To Go</title>
    <link>https://www.sephardicteaneck.org</link>
   </image>
+  <item>
+   <title>Medicine on Shabbat</title>
+   <link>https://www.sephardicteaneck.org</link>
+   <itunes:author>Rabbi Chaim Jachter</itunes:author>
+   <description>&lt;p&gt;Medicine on Shabbat&lt;/p&gt;&lt;p&gt;Rabbi Jachter's new sefer, &lt;a href="https://www.amazon.com/dp/B0HVW8G9T1"&gt;Torat Chaim Dov: Shemot&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
+   <guid isPermaLink="false">85cf11a2-5d4c-4539-a12f-54a7a8f487b6</guid>
+   <pubDate>Fri, 25 Dec 2026 17:00:00 +0000</pubDate>
+   <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2026-12-25-medicine-on-shabbat-85cf11a2.mp3" length="603674" type="audio/mpeg" />
+   <itunes:duration>00:01:15</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
+  </item>
   <item>
    <title>Mayim aharonim</title>
    <link>https://www.sephardicteaneck.org</link>
