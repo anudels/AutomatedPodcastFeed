@@ -6,7 +6,7 @@
   <link>https://dailyaliyah.org</link>
   <language>en</language>
   <copyright>Rabbi Shlomo Ressler</copyright>
-  <lastBuildDate>Fri, 25 Dec 2026 17:04:02 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 17:04:01 +0000</lastBuildDate>
   <atom:link href="https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
@@ -26,6 +26,18 @@
    <title>Daily Aliyah</title>
    <link>https://dailyaliyah.org</link>
   </image>
+  <item>
+   <title>Shemos: 1st Aliyah</title>
+   <link>https://dailyaliyah.org</link>
+   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
+   <description>&lt;p&gt;Parashas Shemos documents all the Jews, by their names, that ended up in Egypt. As the name of Sefer Shemos (Book of Names) suggests, names recorded in the Torah serve the function of defining the essence of that person, place, or object. That’s why we begin not with a counting of people, but with names of people. With this introduction, it’s curious to find that the names of the midwives who helped keep the male newborns alive were recorded as Shifrah and Puah. Rashi explains that although these women’s names were actually Yocheved and Miriam, they were called Shifrah (שפרה) and Puah (פועה) because they beautified (מְשַׁפֶּרֶת) and cooed (פּוֹעָה) to the babies as they were born. Why would those actions warrant a name change when their more virtuous action was saving these babies’ lives?&lt;br&gt;&lt;br&gt;Rav Ruderman explains that the greatness of a person is represented not in their grand actions but in the little things they do. The women undoubtedly saved babies and were rewarded for that with the priesthood and royal family, but their true greatness was in the way they cared for the children when no one noticed. Their private actions became what truly defined them, and likewise, they are what truly define us.&lt;br&gt;&lt;br&gt;The text of the aliyah: https://tinyurl.com/4whb3dkp&lt;/p&gt;</description>
+   <guid isPermaLink="false">09397a53-85e3-44ec-b679-f7362d10ea99</guid>
+   <pubDate>Sun, 27 Dec 2026 17:00:00 +0000</pubDate>
+   <enclosure url="https://daily-aliyah.nudeltech-torah.workers.dev/ep/2026-12-27-shemos-1st-aliyah-09397a53.mp3" length="709405" type="audio/mpeg" />
+   <itunes:duration>00:01:29</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Vayechi: 7th Aliyah</title>
    <link>https://dailyaliyah.org</link>
