@@ -6,7 +6,7 @@
   <link>https://dailyaliyah.org</link>
   <language>en</language>
   <copyright>Rabbi Shlomo Ressler</copyright>
-  <lastBuildDate>Sun, 27 Dec 2026 17:04:01 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 17:04:02 +0000</lastBuildDate>
   <atom:link href="https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
@@ -26,6 +26,18 @@
    <title>Daily Aliyah</title>
    <link>https://dailyaliyah.org</link>
   </image>
+  <item>
+   <title>Shemos: 2nd Aliyah</title>
+   <link>https://dailyaliyah.org</link>
+   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
+   <description>&lt;p&gt;When the midwives refused to kill the baby boys, the pasuk tells us that God “benefited” them and that the people continued to procreate (1:20). The next pasuk says that they were rewarded with “houses” because the midwives feared God (1:21). Which was the midwives’ reward? God benefiting them, or having (eternal) houses built for them?&lt;br&gt;&lt;br&gt;The Ohr Hachaim explains that God benefiting the midwives by having the Jews multiply, as stated in the first pasuk, was not the reward for their actions, but that the midwives saw it as a reward. The women loved their role so much that they saw an increase in responsibility as its own reward. They were rewarded with eternal houses because of their attitude toward their work.&lt;br&gt;&lt;br&gt;The midwives experienced giving in its most selfless form: the act of giving life. As the midwives showed us, giving is its own reward, to the point where by giving, we are receiving something in return.&lt;br&gt;&lt;br&gt;The text of the aliyah: https://tinyurl.com/3ktezvhc&lt;/p&gt;</description>
+   <guid isPermaLink="false">ca74ce90-26f3-442e-a2e7-f3952d7deb4b</guid>
+   <pubDate>Mon, 28 Dec 2026 17:00:00 +0000</pubDate>
+   <enclosure url="https://daily-aliyah.nudeltech-torah.workers.dev/ep/2026-12-28-shemos-2nd-aliyah-ca74ce90.mp3" length="565836" type="audio/mpeg" />
+   <itunes:duration>00:01:11</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Shemos: 1st Aliyah</title>
    <link>https://dailyaliyah.org</link>
