@@ -6,7 +6,7 @@
   <link>https://dailyaliyah.org</link>
   <language>en</language>
   <copyright>Rabbi Shlomo Ressler</copyright>
-  <lastBuildDate>Mon, 28 Dec 2026 17:04:02 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 17:04:02 +0000</lastBuildDate>
   <atom:link href="https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
@@ -26,6 +26,18 @@
    <title>Daily Aliyah</title>
    <link>https://dailyaliyah.org</link>
   </image>
+  <item>
+   <title>Shemos: 3rd Aliyah</title>
+   <link>https://dailyaliyah.org</link>
+   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
+   <description>&lt;p&gt;The second perek (chapter) of Shemos tells of a nameless couple having an unnamed baby (spoiler alert: Moshe). The baby grows up and one day witnesses an Egyptian strike a fellow Hebrew. Moshe kills the Egyptian, revealing himself as a Hebrew sympathizer. News of this incident eventually travels to Pharaoh, so Moshe, now vulnerable to Pharaoh’s wrath, flees Egypt to Midyan. After Moshe saves Yisro’s daughters from shepherds and waters their flock, they report to their father that “an Egyptian man saved us,” which prompts an invitation to their home and a marriage to one of the daughters, Tziporah. Rabbi Yochanan Zweig asks: Why does the Torah refrain from naming Moshe’s parents when the very name of this book is “Names”? In contrast, why does Tziporah merit being mentioned by name in this story, and why do Tziporah and Moshe merit each other?&lt;br&gt;&lt;br&gt;Rabbi Zweig explains that there is one theme woven throughout this story. When Yisro’s daughters told their father that an Egyptian man saved them, they were not referring to Moshe but rather to the Egyptian man that Moshe killed. The Egyptian man indirectly rescued the daughters by causing Moshe to flee and end up at their well. This recognition that it is God Who orchestrates events for our benefit is the reason Moshe and Tziporah married. God’s backstage direction is also evident during the story of Moshe’s birth. When recounting the events that led to our emancipation, the characters’ names are less important than the roles they play.&lt;br&gt;&lt;br&gt;This awareness and understanding of God’s efforts behind the scenes is what reminds us to be grateful to God when things go our way and to remain hopeful when they might not—trusting that God knows what lies ahead for us. It is essential to express our gratitude for the gifts we have been given, whether we call them gifts or not.&lt;br&gt;&lt;br&gt;The text of the aliyah: https://tinyurl.com/4wjak88u&lt;/p&gt;</description>
+   <guid isPermaLink="false">246fca1a-8c2e-4159-9938-bc56e6a1d584</guid>
+   <pubDate>Tue, 29 Dec 2026 17:00:00 +0000</pubDate>
+   <enclosure url="https://daily-aliyah.nudeltech-torah.workers.dev/ep/2026-12-29-shemos-3rd-aliyah-246fca1a.mp3" length="1041474" type="audio/mpeg" />
+   <itunes:duration>00:02:10</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Shemos: 2nd Aliyah</title>
    <link>https://dailyaliyah.org</link>
