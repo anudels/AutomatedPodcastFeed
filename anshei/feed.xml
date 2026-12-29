@@ -6,7 +6,7 @@
   <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
   <language>en</language>
   <copyright>Rabbi Bergstein</copyright>
-  <lastBuildDate>Fri, 25 Dec 2026 05:02:01 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 05:02:01 +0000</lastBuildDate>
   <atom:link href="https://anshei.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://anshei.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Bergstein</itunes:author>
@@ -26,6 +26,34 @@
    <title>Torah Classes @ Anshei Lubavitch Fair Lawn with Rabbi Bergstein</title>
    <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
   </image>
+  <item>
+   <title>Jewish Insights: The Test of a True Leader - Jewish Insights on the Portion of the Week</title>
+   <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
+   <itunes:author>Rabbi Bergstein</itunes:author>
+   <description>&lt;p&gt;Jewish Insights: The Test of a True Leader - Jewish Insights on the Portion of the Week&lt;/p&gt;</description>
+   <guid isPermaLink="false">432ff8dd-11b0-42a7-abf1-4e451f74f3d7</guid>
+   <pubDate>Tue, 29 Dec 2026 05:00:01 +0000</pubDate>
+   <enclosure url="https://anshei.nudeltech-torah.workers.dev/ep/2026-12-29-jewish-insights-the-test-of-a-true-leader-jewish-insights-on-432ff8dd.mp3" length="27172423" type="audio/mpeg" />
+   <itunes:duration>00:56:36</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>9</itunes:episode>
+  </item>
+  <item>
+   <title>Chassidus: The novelty of each day is that a fresh transmission of divine light from the infinite</title>
+   <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
+   <itunes:author>Rabbi Bergstein</itunes:author>
+   <description>&lt;p&gt;The novelty of each day is that a fresh transmission of divine light from the infinite, transcendent realm, can be drawn forth within our lives. The vehicle that best transmits this light is the attribute of “Chochmah” because of its lack of self-awareness (ישות). It then makes its way through the remaining attributes.&lt;/p&gt;</description>
+   <guid isPermaLink="false">9c411b40-4117-4ac7-9348-45d151150e67</guid>
+   <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://anshei.nudeltech-torah.workers.dev/ep/2026-12-29-chassidus-the-novelty-of-each-day-is-that-a-fresh-transmissi-9c411b40.mp3" length="9330566" type="audio/mpeg" />
+   <itunes:duration>00:19:26</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>29</itunes:episode>
+  </item>
   <item>
    <title>Chassidus: Despite the disparity between the human intellect and the highest level of known divine intellect</title>
    <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
