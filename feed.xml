@@ -6,7 +6,7 @@
   <link>https://www.ahavatachim.org/</link>
   <language>en</language>
   <copyright>Ahavat Achim</copyright>
-  <lastBuildDate>Tue, 29 Dec 2026 05:00:04 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 05:00:02 +0000</lastBuildDate>
   <atom:link href="https://aa-podcast.ahavat-achim.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://aa-podcast.ahavat-achim.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Ahavat Achim</itunes:author>
@@ -26,6 +26,48 @@
    <title>Torah Podcast for Your Commute</title>
    <link>https://www.ahavatachim.org/</link>
   </image>
+  <item>
+   <title>New Facets on Shemot: Yosef's Premature Demise &amp; Israelite midwives: righteous gentiles or brave Jews?</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;New Facets on Shemot: Yosef&amp;#x27;s Premature Demise &amp;amp; Israelite midwives: righteous gentiles or brave Jews?&lt;/p&gt;</description>
+   <guid isPermaLink="false">75d572bf-c603-4c11-83d7-6f00d95ccae3</guid>
+   <pubDate>Wed, 30 Dec 2026 05:00:02 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-30-new-facets-on-shemot-yosef-s-premature-demise-israelite-midw-75d572bf.mp3" length="13170500" type="audio/mpeg" />
+   <itunes:duration>00:27:26</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>2</itunes:season>
+   <itunes:episode>267</itunes:episode>
+  </item>
+  <item>
+   <title>Tzurba: Marabanan: Tochein #8</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Tzurba: Marabanan: Tochein #8&lt;/p&gt;</description>
+   <guid isPermaLink="false">1d1bc923-20a1-4024-a36e-59a165412123</guid>
+   <pubDate>Wed, 30 Dec 2026 05:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-30-tzurba-marabanan-tochein-8-1d1bc923.mp3" length="4455385" type="audio/mpeg" />
+   <itunes:duration>00:09:17</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>458</itunes:episode>
+  </item>
+  <item>
+   <title>Daily Halacha: Cooking on Shabbat #38</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Daily Halacha: Cooking on Shabbat #38&lt;/p&gt;</description>
+   <guid isPermaLink="false">e230d987-a65a-49f1-ba61-1e1f19b6a166</guid>
+   <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-30-daily-halacha-cooking-on-shabbat-38-e230d987.mp3" length="1745521" type="audio/mpeg" />
+   <itunes:duration>00:03:38</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>457</itunes:episode>
+  </item>
   <item>
    <title>Daily Halacha: Cooking on Shabbat #37</title>
    <link>https://www.ahavatachim.org/</link>
