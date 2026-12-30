@@ -6,7 +6,7 @@
   <link>https://dailyaliyah.org</link>
   <language>en</language>
   <copyright>Rabbi Shlomo Ressler</copyright>
-  <lastBuildDate>Tue, 29 Dec 2026 17:04:02 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 17:04:01 +0000</lastBuildDate>
   <atom:link href="https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
@@ -26,6 +26,18 @@
    <title>Daily Aliyah</title>
    <link>https://dailyaliyah.org</link>
   </image>
+  <item>
+   <title>Shemos: 4th Aliyah</title>
+   <link>https://dailyaliyah.org</link>
+   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
+   <description>&lt;p&gt;In Parashas Shemos, the Torah recounts Moshe’s beginnings and his rise to become the leader who guided the Jews out of Egypt. During his first exchange with God, Moshe asks, “Who am I that I should go to Pharaoh…” (3:11), and God replies, “Eheyeh imach—For I will be with you” (3:12). How does this answer address Moshe’s concern? If God’s presence is the only qualification, then anyone He chooses to accompany could serve in this role. In the very next pasuk, Moshe asks for God’s name in case the people inquire, and God responds, “Eheyeh asher Eheyeh—I will be what I will be,” instructing Moshe to tell them that “Eheyeh” sent him (3:14). How can we understand this name in these contexts?&lt;br&gt;&lt;br&gt;One explanation is that “Eheyeh” conveys God’s presence in the future. God revealed that He would be with the Jewish people in this crisis, just as He would be in all future hardships. God is defined by looking forward rather than dwelling on the past—much like repentance, which focuses on future actions instead of lingering on previous sins. In this light, God’s answer to Moshe was that the mission was not about Moshe’s past or even his present, but about what he would ultimately achieve with divine help. The name “Eheyeh” carries the same message to an enslaved nation—or to anyone facing difficulty: the focus is not on the past or even the present, but on the future, which can be brighter and more beautiful with God’s guidance.&lt;br&gt;&lt;br&gt;The text of the aliyah: https://tinyurl.com/bdd8par9&lt;/p&gt;</description>
+   <guid isPermaLink="false">dca8c524-f7f5-42c8-b4de-ba35e907be86</guid>
+   <pubDate>Wed, 30 Dec 2026 17:00:00 +0000</pubDate>
+   <enclosure url="https://daily-aliyah.nudeltech-torah.workers.dev/ep/2026-12-30-shemos-4th-aliyah-dca8c524.mp3" length="926326" type="audio/mpeg" />
+   <itunes:duration>00:01:56</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Shemos: 3rd Aliyah</title>
    <link>https://dailyaliyah.org</link>
