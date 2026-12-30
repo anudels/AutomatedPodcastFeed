@@ -6,7 +6,7 @@
   <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
   <language>en</language>
   <copyright>Rabbi Bergstein</copyright>
-  <lastBuildDate>Tue, 29 Dec 2026 05:02:01 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 05:02:01 +0000</lastBuildDate>
   <atom:link href="https://anshei.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://anshei.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Bergstein</itunes:author>
@@ -26,6 +26,20 @@
    <title>Torah Classes @ Anshei Lubavitch Fair Lawn with Rabbi Bergstein</title>
    <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
   </image>
+  <item>
+   <title>Chassidus: The mystical sequence of the words in the opening statement of the Shema prayer</title>
+   <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
+   <itunes:author>Rabbi Bergstein</itunes:author>
+   <description>&lt;p&gt;The mystical sequence of the words in the opening statement of the Shema prayer:&lt;br&gt;Shema .. Havayeh הוי״ה (Chochmah), followed by Elokeinu אלוקינו (Binah), followed by Havayeh הוי״ה (Z”A, the six emotional attributes), then Echad אחד (Malchus), ending with a large letter Daled.&lt;/p&gt;</description>
+   <guid isPermaLink="false">a91aaef6-7775-46fd-b742-0ad99ec225f9</guid>
+   <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://anshei.nudeltech-torah.workers.dev/ep/2026-12-30-chassidus-the-mystical-sequence-of-the-words-in-the-opening--a91aaef6.mp3" length="10502726" type="audio/mpeg" />
+   <itunes:duration>00:21:53</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>30</itunes:episode>
+  </item>
   <item>
    <title>Jewish Insights: The Test of a True Leader - Jewish Insights on the Portion of the Week</title>
    <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
