@@ -6,7 +6,7 @@
   <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
   <language>en</language>
   <copyright>Rabbi Bergstein</copyright>
-  <lastBuildDate>Wed, 30 Dec 2026 05:02:01 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 05:02:01 +0000</lastBuildDate>
   <atom:link href="https://anshei.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://anshei.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Bergstein</itunes:author>
@@ -26,6 +26,20 @@
    <title>Torah Classes @ Anshei Lubavitch Fair Lawn with Rabbi Bergstein</title>
    <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
   </image>
+  <item>
+   <title>Chassidus: Malchus, divine articulation, happens at both the level of thought and actual speech</title>
+   <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
+   <itunes:author>Rabbi Bergstein</itunes:author>
+   <description>&lt;p&gt;Malchus, divine articulation, happens at both the level of thought (words and sentences you think of using) and actual speech (words you actually use). The higher level is more intense and voluminous while the lower level is greatly contracted and concrete. The higher level is alluded to by the large ד at the end of אחד in Shema, the lower level is alluded to by the statement of ברוך שם כבוד מלכותו.&lt;/p&gt;</description>
+   <guid isPermaLink="false">5f712dd9-fc66-46d8-a74c-147fa380af17</guid>
+   <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://anshei.nudeltech-torah.workers.dev/ep/2026-12-31-chassidus-malchus-divine-articulation-happens-at-both-the-le-5f712dd9.mp3" length="9046561" type="audio/mpeg" />
+   <itunes:duration>00:18:51</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>31</itunes:episode>
+  </item>
   <item>
    <title>Chassidus: The mystical sequence of the words in the opening statement of the Shema prayer</title>
    <link>https://podcasters.spotify.com/pod/show/avrohom55</link>
