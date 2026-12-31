@@ -6,7 +6,7 @@
   <link>https://www.ahavatachim.org/</link>
   <language>en</language>
   <copyright>Ahavat Achim</copyright>
-  <lastBuildDate>Wed, 30 Dec 2026 05:00:02 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 05:00:02 +0000</lastBuildDate>
   <atom:link href="https://aa-podcast.ahavat-achim.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://aa-podcast.ahavat-achim.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Ahavat Achim</itunes:author>
@@ -26,6 +26,34 @@
    <title>Torah Podcast for Your Commute</title>
    <link>https://www.ahavatachim.org/</link>
   </image>
+  <item>
+   <title>Tzurba: Marabanan: Tochein #9</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Tzurba: Marabanan: Tochein #9&lt;/p&gt;</description>
+   <guid isPermaLink="false">02613a97-93d7-42b6-b6bb-67568cd13595</guid>
+   <pubDate>Thu, 31 Dec 2026 05:00:01 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-31-tzurba-marabanan-tochein-9-02613a97.mp3" length="3409652" type="audio/mpeg" />
+   <itunes:duration>00:07:06</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>460</itunes:episode>
+  </item>
+  <item>
+   <title>Daily Halacha: Cooking on Shabbat #39: "The status of a ladle"</title>
+   <link>https://www.ahavatachim.org/</link>
+   <itunes:author>Ahavat Achim</itunes:author>
+   <description>&lt;p&gt;Daily Halacha: Cooking on Shabbat #39: &amp;quot;The status of a ladle&amp;quot;&lt;/p&gt;</description>
+   <guid isPermaLink="false">785accff-6062-438a-9f77-1fe77f2e9973</guid>
+   <pubDate>Thu, 31 Dec 2026 05:00:00 +0000</pubDate>
+   <enclosure url="https://aa-podcast.ahavat-achim.workers.dev/ep/2026-12-31-daily-halacha-cooking-on-shabbat-39-the-status-of-a-ladle-785accff.mp3" length="2020354" type="audio/mpeg" />
+   <itunes:duration>00:04:12</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:season>1</itunes:season>
+   <itunes:episode>459</itunes:episode>
+  </item>
   <item>
    <title>New Facets on Shemot: Yosef's Premature Demise &amp; Israelite midwives: righteous gentiles or brave Jews?</title>
    <link>https://www.ahavatachim.org/</link>
