@@ -6,7 +6,7 @@
   <link>https://dailyaliyah.org</link>
   <language>en</language>
   <copyright>Rabbi Shlomo Ressler</copyright>
-  <lastBuildDate>Wed, 30 Dec 2026 17:04:01 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 17:04:01 +0000</lastBuildDate>
   <atom:link href="https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
@@ -26,6 +26,18 @@
    <title>Daily Aliyah</title>
    <link>https://dailyaliyah.org</link>
   </image>
+  <item>
+   <title>Shemos: 5th Aliyah</title>
+   <link>https://dailyaliyah.org</link>
+   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
+   <description>&lt;p&gt;God instructs Moshe on how to go about freeing the Jews from Egypt. The first directive is to approach the elders of Israel and remind them of the promise made to their forefathers Avraham, Yitzchak, and Yaakov, and to inform them that God sees what is being done to His people in Egypt (3:16). What is the significance of identifying the forefathers by name at this point? Also, why is the first step of redemption to speak to the Jews about the logistics of their emancipation and not approach Pharaoh directly to request permission to make the journey?&lt;br&gt;&lt;br&gt;The Lekach Tov explains that the first step in changing the Jews’ circumstances is to have faith that things will improve, and only then can God do His part in saving them. Rav Samson Rafael Hirsch adds that God references the forefathers at this point to indicate that our relationship with God is not dependent on social status. While Avraham, Yitzchak, and Yaakov were wealthy and prominent members of society, the Jews were, in stark contrast, currently slaves. It is only natural for the people to feel inferior and unworthy. Thus, Moshe’s first message is directly to his people, reaffirming their value as individuals and as a people. Knowing our self-worth liberates us so that we may pursue the happiness we deserve.&lt;br&gt;&lt;br&gt;The text of the aliyah: https://tinyurl.com/4jspfdhs&lt;/p&gt;</description>
+   <guid isPermaLink="false">423b13e6-5033-4017-b4d6-679712461bca</guid>
+   <pubDate>Thu, 31 Dec 2026 17:00:00 +0000</pubDate>
+   <enclosure url="https://daily-aliyah.nudeltech-torah.workers.dev/ep/2026-12-31-shemos-5th-aliyah-423b13e6.mp3" length="781294" type="audio/mpeg" />
+   <itunes:duration>00:01:38</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Shemos: 4th Aliyah</title>
    <link>https://dailyaliyah.org</link>
