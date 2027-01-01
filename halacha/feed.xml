@@ -6,7 +6,7 @@
   <link>https://www.sephardicteaneck.org</link>
   <language>en</language>
   <copyright>Rabbi Chaim Jachter</copyright>
-  <lastBuildDate>Fri, 01 Jan 2027 02:58:03 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 17:03:02 +0000</lastBuildDate>
   <atom:link href="https://halacha-to-go.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://halacha-to-go.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Chaim Jachter</itunes:author>
@@ -26,6 +26,19 @@
    <title>R' Jachter Halacha To Go</title>
    <link>https://www.sephardicteaneck.org</link>
   </image>
+  <item>
+   <title>Bracha on pineapple</title>
+   <link>https://www.sephardicteaneck.org</link>
+   <itunes:author>Rabbi Chaim Jachter</itunes:author>
+   <description>&lt;p&gt;Bracha on pineapple&lt;/p&gt;&lt;p&gt;Rabbi Jachter's new sefer, &lt;a href="https://www.amazon.com/dp/B0HVW8G9T1"&gt;Torat Chaim Dov: Shemot&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
+   <guid isPermaLink="false">6cecd63b-aeeb-4410-9c56-4d3a2c1bc722</guid>
+   <pubDate>Fri, 01 Jan 2027 17:00:00 +0000</pubDate>
+   <enclosure url="https://halacha-to-go.nudeltech-torah.workers.dev/ep/2027-01-01-bracha-on-pineapple-6cecd63b.mp3" length="675145" type="audio/mpeg" />
+   <itunes:duration>00:01:24</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://halacha-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
+  </item>
   <item>
    <title>Hilchot Brachot</title>
    <link>https://www.sephardicteaneck.org</link>
