@@ -6,7 +6,7 @@
   <link>https://dailyaliyah.org</link>
   <language>en</language>
   <copyright>Rabbi Shlomo Ressler</copyright>
-  <lastBuildDate>Thu, 31 Dec 2026 17:04:01 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 17:04:02 +0000</lastBuildDate>
   <atom:link href="https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://daily-aliyah.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
@@ -26,6 +26,30 @@
    <title>Daily Aliyah</title>
    <link>https://dailyaliyah.org</link>
   </image>
+  <item>
+   <title>Shemos: 7th Aliyah</title>
+   <link>https://dailyaliyah.org</link>
+   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
+   <description>&lt;p&gt;Moshe requested that Pharaoh free the Jewish people exactly as God instructed. Pharaoh not only denies Moshe’s request but increases the workload for the people. Moshe asks God to explain their increased suffering (5:22), a request that is criticized in the Gemara and compared to Avraham’s offering his son as a sacrifice without question. How is this incident at all similar to Avraham’s sacrifice? Was Moshe correct in questioning God?&lt;br&gt;&lt;br&gt;Rabbi Henoch Leibowitz suggests that a prerequisite of leadership is sensitivity to the pain of others. Moshe cared so much for his people, even at this early stage of his role, that it pained him to watch them suffer, so much that the pain was comparable to Avraham offering his son. While questioning God was inappropriate, Moshe’s caring was commendable, underscoring the importance of balance between acceptance and advocacy. While we may not always act perfectly, we will never be faulted for caring.&lt;br&gt;&lt;br&gt;The text of the aliyah: https://tinyurl.com/2v7dw4ct&lt;/p&gt;</description>
+   <guid isPermaLink="false">ba874f48-0535-4fd7-b54c-304aa5a12f79</guid>
+   <pubDate>Fri, 01 Jan 2027 17:00:01 +0000</pubDate>
+   <enclosure url="https://daily-aliyah.nudeltech-torah.workers.dev/ep/2027-01-01-shemos-7th-aliyah-ba874f48.mp3" length="847332" type="audio/mpeg" />
+   <itunes:duration>00:01:46</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
+   <title>Shemos: 6th Aliyah</title>
+   <link>https://dailyaliyah.org</link>
+   <itunes:author>Rabbi Shlomo Ressler</itunes:author>
+   <description>&lt;p&gt;After Moshe receives instructions to confront Pharaoh, he returns to his father-in-law Yisro and asks for permission to return to Egypt, which is granted (4:18). Why did Moshe feel the need to get the green light from Yisro when he obtained specific instructions from God to head back to Egypt?&lt;br&gt;&lt;br&gt;Rav Chaim Shmulevitz submits that because Yisro opened up his home when Moshe was a fugitive and treated him with dignity, Moshe could not leave without asking permission. This example of derech eretz (proper conduct) is the basis upon which the Torah was given. While the Torah consists of six hundred and thirteen mitzvos (commandments/laws) or building blocks, proper conduct (morals and ethics) is the mortar that keeps the blocks together, which is a concept that Moshe highlights for us with his honorable actions.&lt;br&gt;&lt;br&gt;The text of the aliyah: https://tinyurl.com/yh5dzb8c&lt;/p&gt;</description>
+   <guid isPermaLink="false">c7c359ff-c28f-4f53-b42b-9d7d9a91db55</guid>
+   <pubDate>Fri, 01 Jan 2027 17:00:00 +0000</pubDate>
+   <enclosure url="https://daily-aliyah.nudeltech-torah.workers.dev/ep/2027-01-01-shemos-6th-aliyah-c7c359ff.mp3" length="525085" type="audio/mpeg" />
+   <itunes:duration>00:01:06</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
   <item>
    <title>Shemos: 5th Aliyah</title>
    <link>https://dailyaliyah.org</link>
