@@ -6,7 +6,7 @@
   <link>https://www.sephardicteaneck.org</link>
   <language>en</language>
   <copyright>Rabbi Chaim Jachter</copyright>
-  <lastBuildDate>Thu, 31 Dec 2026 05:01:02 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 17:01:02 +0000</lastBuildDate>
   <atom:link href="https://rashi-to-go.nudeltech-torah.workers.dev/feed.xml" rel="self" type="application/rss+xml" />
   <itunes:new-feed-url>https://rashi-to-go.nudeltech-torah.workers.dev/feed.xml</itunes:new-feed-url>
   <itunes:author>Rabbi Chaim Jachter</itunes:author>
@@ -26,6 +26,19 @@
    <title>Rashi Highlight To Go</title>
    <link>https://www.sephardicteaneck.org</link>
   </image>
+  <item>
+   <title>Shemot: Geulah when Jews don't fight among ourselves</title>
+   <link>https://www.sephardicteaneck.org</link>
+   <itunes:author>Rabbi Chaim Jachter</itunes:author>
+   <description>&lt;p&gt;Geulah when Jews don&amp;#x27;t fight among ourselves&lt;/p&gt;&lt;p&gt;Rabbi Jachter's new sefer, &lt;a href="https://www.amazon.com/dp/B0HVW8G9T1"&gt;Torat Chaim Dov: Shemot&lt;/a&gt;, is available on Amazon.&lt;/p&gt;</description>
+   <guid isPermaLink="false">4b14ecdd-a51e-4236-80ab-2122fdfb3522</guid>
+   <pubDate>Fri, 01 Jan 2027 17:00:00 +0000</pubDate>
+   <enclosure url="https://rashi-to-go.nudeltech-torah.workers.dev/ep/2027-01-01-shemot-geulah-when-jews-don-t-fight-among-ourselves-4b14ecdd.mp3" length="971926" type="audio/mpeg" />
+   <itunes:duration>00:02:01</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+   <itunes:image href="https://rashi-to-go.nudeltech-torah.workers.dev/art-torat-chaim-dov-shemot-square.jpg" />
+  </item>
   <item>
    <title>Shemot: Mesorah!</title>
    <link>https://www.sephardicteaneck.org</link>
